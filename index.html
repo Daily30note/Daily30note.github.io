@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>일상생활 30초 노트 (@daily30note) — 생활꿀팁 · 가성비 꿀템 · 생활 혜택</title>
+  <meta name="description" content="하루 30초, 몰라서 놓치는 생활 혜택부터 검증된 생활꿀팁과 가성비 꿀템까지 핵심만 짧고 정확하게 정리합니다." />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --bg-subtle: #fafafa;
+      --ink: #111111;
+      --ink-secondary: #555555;
+      --ink-muted: #888888;
+      --line: #e4e4e7;
+      --line-strong: #111111;
+      --accent: #d9381e;
+      --accent-hover: #b82b14;
+      --container: 1120px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+      line-height: 1.55;
+      letter-spacing: -0.015em;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .header-inner {
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      font-weight: 800;
+      font-size: 16px;
+      letter-spacing: -0.025em;
+    }
+
+    .brand-handle {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-muted);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+    }
+
+    .nav-links a:hover {
+      color: var(--ink);
+    }
+
+    /* 1. Hero Section */
+    .hero {
+      padding: 80px 0 88px;
+    }
+
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      margin-bottom: 18px;
+    }
+
+    .hero-dot {
+      width: 7px;
+      height: 7px;
+      background-color: var(--accent);
+      display: inline-block;
+    }
+
+    .hero-title {
+      font-size: clamp(2.25rem, 5.4vw, 4rem);
+      font-weight: 800;
+      line-height: 1.14;
+      letter-spacing: -0.035em;
+      color: var(--ink);
+      max-width: 18ch;
+      word-break: keep-all;
+    }
+
+    .hero-title .accent-text {
+      color: var(--accent);
+    }
+
+    .hero-desc {
+      margin-top: 18px;
+      font-size: clamp(1rem, 1.5vw, 1.125rem);
+      color: var(--ink-secondary);
+      max-width: 48ch;
+      word-break: keep-all;
+    }
+
+    .hero-cta-wrap {
+      margin-top: 32px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background-color: var(--accent);
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 15px 28px;
+      border: 1px solid var(--accent);
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    .hero-metrics {
+      margin-top: 64px;
+      padding-top: 32px;
+      border-top: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .metric-value {
+      font-size: clamp(1.85rem, 3.4vw, 2.75rem);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink);
+    }
+
+    .metric-label {
+      margin-top: 4px;
+      font-size: 13px;
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+
+    /* Section Common */
+    .section {
+      padding: 88px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+
+    .section-index {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      font-size: clamp(1.5rem, 2.6vw, 2rem);
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.025em;
+    }
+
+    .section-sub {
+      margin-top: 4px;
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+
+    /* 2. Channel Hub Grid (Hairline Grid, Zero Rounded Gray Boxes) */
+    .channel-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+
+    .channel-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 28px 24px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background-color: var(--bg);
+      transition: background-color 0.15s ease;
+      min-height: 188px;
+    }
+
+    .channel-card:hover {
+      background-color: var(--bg-subtle);
+    }
+
+    .channel-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 24px;
+    }
+
+    .channel-no {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .channel-arrow {
+      font-size: 16px;
+      color: var(--ink-muted);
+      transition: transform 0.15s ease, color 0.15s ease;
+    }
+
+    .channel-card:hover .channel-arrow {
+      color: var(--accent);
+      transform: translate(2px, -2px);
+    }
+
+    .channel-name {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .channel-handle {
+      font-size: 13px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    .channel-desc {
+      margin-top: 10px;
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      line-height: 1.45;
+      word-break: keep-all;
+    }
+
+    /* 3. Showcase Section */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .filter-btn {
+      background: none;
+      border: none;
+      border-bottom: 2px solid transparent;
+      padding: 4px 0;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .filter-btn:hover {
+      color: var(--ink);
+    }
+
+    .filter-btn.active {
+      color: var(--ink);
+      border-bottom-color: var(--accent);
+    }
+
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 36px 32px;
+    }
+
+    .showcase-item {
+      display: flex;
+      flex-direction: column;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 24px;
+    }
+
+    .showcase-item.hidden {
+      display: none;
+    }
+
+    .showcase-thumb {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border: 1px solid var(--line);
+      background-color: var(--bg-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      margin-bottom: 16px;
+    }
+
+    .showcase-thumb svg {
+      width: 44px;
+      height: 44px;
+      stroke: var(--ink);
+      stroke-width: 1.4;
+      fill: none;
+      transition: transform 0.2s ease;
+    }
+
+    .showcase-item:hover .showcase-thumb svg {
+      transform: scale(1.06);
+    }
+
+    .thumb-duration {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      font-size: 11px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink);
+      background: var(--bg);
+      border: 1px solid var(--line);
+      padding: 2px 7px;
+    }
+
+    .item-meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .item-meta span.sep {
+      color: var(--line);
+      font-weight: 400;
+    }
+
+    .item-meta span.tag-sub {
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+
+    .item-title {
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.35;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      word-break: keep-all;
+    }
+
+    .item-desc {
+      margin-top: 5px;
+      font-size: 14px;
+      color: var(--ink-secondary);
+      line-height: 1.5;
+      word-break: keep-all;
+    }
+
+    .item-point {
+      margin-top: 12px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    /* 4. Contact & Sponsorship Footer */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .contact-lead {
+      font-size: clamp(1.35rem, 2.4vw, 1.75rem);
+      font-weight: 800;
+      line-height: 1.3;
+      letter-spacing: -0.025em;
+      word-break: keep-all;
+    }
+
+    .contact-desc {
+      margin-top: 8px;
+      font-size: 14.5px;
+      color: var(--ink-secondary);
+      max-width: 44ch;
+      word-break: keep-all;
+    }
+
+    .contact-scope {
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .contact-box {
+      border-top: 1px solid var(--line-strong);
+      padding-top: 20px;
+    }
+
+    .contact-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      letter-spacing: 0.04em;
+    }
+
+    .contact-email-row {
+      margin-top: 6px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .contact-email {
+      font-size: clamp(1.15rem, 2vw, 1.4rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      border-bottom: 1px solid var(--ink);
+      padding-bottom: 2px;
+    }
+
+    .btn-copy {
+      background: var(--bg);
+      color: var(--ink);
+      border: 1px solid var(--line-strong);
+      padding: 8px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .btn-copy:hover {
+      background: var(--ink);
+      color: var(--bg);
+    }
+
+    .contact-note {
+      margin-top: 10px;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .footer-bottom {
+      margin-top: 72px;
+      padding: 24px 0 40px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .channel-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 0 20px;
+      }
+
+      .brand-handle {
+        display: none;
+      }
+
+      .nav-links {
+        gap: 16px;
+        font-size: 13px;
+      }
+
+      .hero {
+        padding: 56px 0 64px;
+      }
+
+      .hero-metrics {
+        margin-top: 48px;
+        padding-top: 24px;
+        gap: 16px;
+      }
+
+      .section {
+        padding: 64px 0;
+      }
+
+      .channel-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .channel-card {
+        min-height: auto;
+        padding: 22px 20px;
+      }
+
+      .showcase-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <span>일상생활 30초 노트</span>
+        <span class="brand-handle">@daily30note</span>
+      </a>
+      <nav class="nav-links" aria-label="주요 섹션 이동">
+        <a href="#channels">운영 채널</a>
+        <a href="#showcase">인기 노트</a>
+        <a href="#contact">협찬·문의</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-kicker">
+          <span class="hero-dot" aria-hidden="true"></span>
+          <span>생활꿀팁 · 가성비 꿀템 · 돈되는 혜택</span>
+        </div>
+
+        <h1 id="hero-heading" class="hero-title">
+          하루 <span class="accent-text">30초</span>, 놓치면 손해 보는 일상의 기준을 기록합니다.
+        </h1>
+
+        <p class="hero-desc">
+          긴 설명 대신 바로 써먹는 살림 팁, 직접 검증한 가성비 생활템, 신청 기한이 있는 생활 혜택만 짧고 정확하게 정리합니다.
+        </p>
+
+        <div class="hero-cta-wrap">
+          <a
+            href="https://www.youtube.com/@daily30note"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-primary"
+          >
+            <span>유튜브 바로가기</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="hero-metrics" aria-label="채널 주요 지표">
+          <div>
+            <div class="metric-value">4곳</div>
+            <div class="metric-label">통합 운영 공식 채널</div>
+          </div>
+          <div>
+            <div class="metric-value">30초</div>
+            <div class="metric-label">핵심 요약 숏폼 러닝타임</div>
+          </div>
+          <div>
+            <div class="metric-value">100%</div>
+            <div class="metric-label">실생활 검증·체감 기준 선별</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Connected Channel Hub -->
+    <section id="channels" class="section" aria-labelledby="channels-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index">01 / CHANNELS</span>
+            <h2 id="channels-heading" class="section-title">연결 채널 허브</h2>
+            <p class="section-sub">플랫폼별 성격에 맞춰 영상 요약과 상세 텍스트 노트를 함께 발행합니다.</p>
+          </div>
+        </div>
+
+        <div class="channel-grid">
+          <a
+            href="https://www.youtube.com/@daily30note"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="channel-card"
+          >
+            <div class="channel-top">
+              <span class="channel-no">01</span>
+              <span class="channel-arrow" aria-hidden="true">↗</span>
+            </div>
+            <div>
+              <h3 class="channel-name">유튜브 쇼츠</h3>
+              <div class="channel-handle">@daily30note</div>
+              <p class="channel-desc">30초 안에 핵심만 보여주는 메인 세로형 영상 아카이브</p>
+            </div>
+          </a>
+
+          <a
+            href="https://www.instagram.com/daily30note"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="channel-card"
+          >
+            <div class="channel-top">
+              <span class="channel-no">02</span>
+              <span class="channel-arrow" aria-hidden="true">↗</span>
+            </div>
+            <div>
+              <h3 class="channel-name">인스타그램</h3>
+              <div class="channel-handle">@daily30note</div>
+              <p class="channel-desc">릴스 요약 클립 및 저장해두고 꺼내 보는 생활 카드 노트</p>
+            </div>
+          </a>
+
+          <a
+            href="https://www.threads.net/@daily30note"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="channel-card"
+          >
+            <div class="channel-top">
+              <span class="channel-no">03</span>
+              <span class="channel-arrow" aria-hidden="true">↗</span>
+            </div>
+            <div>
+              <h3 class="channel-name">스레드</h3>
+              <div class="channel-handle">@daily30note</div>
+              <p class="channel-desc">마감 임박 혜택 알림과 구독자 실사용 질문·답변 피드</p>
+            </div>
+          </a>
+
+          <a
+            href="https://blog.naver.com/kimmyungbae"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="channel-card"
+          >
+            <div class="channel-top">
+              <span class="channel-no">04</span>
+              <span class="channel-arrow" aria-hidden="true">↗</span>
+            </div>
+            <div>
+              <h3 class="channel-name">네이버 블로그</h3>
+              <div class="channel-handle">일상생활 30초 노트</div>
+              <p class="channel-desc">영상에 다 못 담은 신청 경로, 비교표, 제품 상세 정리</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Popular Content & Recommended Items Showcase -->
+    <section id="showcase" class="section" aria-labelledby="showcase-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index">02 / ARCHIVE</span>
+            <h2 id="showcase-heading" class="section-title">인기 콘텐츠 &amp; 추천템</h2>
+            <p class="section-sub">조회수와 저장 반응이 높았던 대표 노트 4편을 추렸습니다.</p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="콘텐츠 카테고리 필터">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">전체 (4)</button>
+            <button class="filter-btn" data-filter="benefit" role="tab" aria-selected="false">돈되는 혜택</button>
+            <button class="filter-btn" data-filter="tip" role="tab" aria-selected="false">30초 생활팁</button>
+            <button class="filter-btn" data-filter="item" role="tab" aria-selected="false">가성비 꿀템</button>
+          </div>
+        </div>
+
+        <div class="showcase-grid">
+          <!-- Card 1 -->
+          <article class="showcase-item" data-category="benefit">
+            <a href="https://www.youtube.com/@daily30note" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-thumb">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                </svg>
+                <span class="thumb-duration">0:24</span>
+              </div>
+              <div class="item-meta">
+                <span>돈되는 혜택</span>
+                <span class="sep">/</span>
+                <span class="tag-sub">생활비 환급</span>
+              </div>
+              <h3 class="item-title">신청 안 하면 그대로 날아가는 도시가스 캐시백 1분 조회법</h3>
+              <p class="item-desc">작년 겨울보다 사용량만 줄여도 현금으로 돌려받는 절약 캐시백 조건과 신청 순서를 정리했습니다.</p>
+              <div class="item-point">핵심 포인트 · 전년도 동기간 대비 3% 이상 절감 시 현금 지급</div>
+            </a>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="showcase-item" data-category="tip">
+            <a href="https://www.youtube.com/@daily30note" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-thumb">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z" />
+                </svg>
+                <span class="thumb-duration">0:22</span>
+              </div>
+              <div class="item-meta">
+                <span>30초 생활팁</span>
+                <span class="sep">/</span>
+                <span class="tag-sub">겨울 난방비</span>
+              </div>
+              <h3 class="item-title">보일러 외출모드, 출근할 때 누르면 오히려 난방비 폭탄 맞습니다</h3>
+              <p class="item-desc">단열 상태와 외출 시간에 따라 실내 온도 유지와 외출모드를 어떻게 나눠 써야 효율적인지 비교했습니다.</p>
+              <div class="item-point">핵심 포인트 · 반나절 외출 시 현재 온도에서 2~3도 낮춰 유지</div>
+            </a>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="showcase-item" data-category="item">
+            <a href="https://www.youtube.com/@daily30note" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-thumb">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="16" rx="1" />
+                  <path d="M7 8h10M7 12h10M7 16h6" />
+                </svg>
+                <span class="thumb-duration">0:25</span>
+              </div>
+              <div class="item-meta">
+                <span>가성비 꿀템</span>
+                <span class="sep">/</span>
+                <span class="tag-sub">7만 원대 실사용</span>
+              </div>
+              <h3 class="item-title">전자파 걱정 줄이고 세탁기 통세척까지 되는 워셔블 탄소 전기매트</h3>
+              <p class="item-desc">열선 배김 없이 얇게 접어 보관 가능하고 물세탁 관리까지 편한 7만 원대 가성비 난방 매트 리뷰입니다.</p>
+              <div class="item-point">핵심 포인트 · 무자계 탄소 열선 + 분리형 온도조절기 물세탁 지원</div>
+            </a>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="showcase-item" data-category="benefit">
+            <a href="https://www.youtube.com/@daily30note" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-thumb">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="2" y="5" width="20" height="14" rx="1" />
+                  <path d="M2 10h20" />
+                </svg>
+                <span class="thumb-duration">0:20</span>
+              </div>
+              <div class="item-meta">
+                <span>돈되는 혜택</span>
+                <span class="sep">/</span>
+                <span class="tag-sub">숨은 자산 찾기</span>
+              </div>
+              <h3 class="item-title">매달 자동 소멸되는 카드 포인트, 30초 만에 내 계좌로 현금 입금하기</h3>
+              <p class="item-desc">카드사별로 흩어진 잔여 포인트를 한 번에 조회해 수수료 없이 본인 계좌로 즉시 이체하는 방법입니다.</p>
+              <div class="item-point">핵심 포인트 · 여신금융협회 통합조회로 전 카드사 일괄 계좌 입금</div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Bottom Inquiry / Sponsorship -->
+    <footer id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <span class="section-index">03 / CONTACT</span>
+        <div class="contact-grid">
+          <div>
+            <h2 id="contact-heading" class="contact-lead">콘텐츠 협업 및 제품 협찬 안내</h2>
+            <p class="contact-desc">
+              일상생활에 실질적인 도움이 되는 생활용품, 소형 가전, 생활 금융·혜택 서비스 제안을 받습니다.
+              시청자 입장에서 직접 써보고 납득되는 포인트만 30초 노트로 제작합니다.
+            </p>
+            <div class="contact-scope">
+              <span>• 브랜디드 숏폼(유튜브·릴스)</span>
+              <span>• 실사용 리뷰 및 블로그 연계</span>
+              <span>• 생활 혜택 캠페인 안내</span>
+            </div>
+          </div>
+
+          <div class="contact-box">
+            <div class="contact-label">BUSINESS INQUIRY EMAIL</div>
+            <div class="contact-email-row">
+              <a href="mailto:Daily30note@gmail.com" class="contact-email" id="email-text">
+                Daily30note@gmail.com
+              </a>
+              <button type="button" class="btn-copy" id="copy-btn">이메일 복사</button>
+            </div>
+            <p class="contact-note" id="copy-status">
+              제품명(또는 서비스 링크)과 희망 일정을 함께 보내주시면 영업일 기준 24시간 이내 회신드립니다.
+            </p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 일상생활 30초 노트 (@daily30note). All rights reserved.</span>
+          <span>30-Second Practical Life Notes</span>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // Category Filter
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const showcaseItems = document.querySelectorAll('.showcase-item');
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const target = btn.dataset.filter;
+
+        filterButtons.forEach((b) => {
+          b.classList.remove('active');
+          b.setAttribute('aria-selected', 'false');
+        });
+        btn.classList.add('active');
+        btn.setAttribute('aria-selected', 'true');
+
+        showcaseItems.forEach((item) => {
+          if (target === 'all' || item.dataset.category === target) {
+            item.classList.remove('hidden');
+          } else {
+            item.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Email Copy Helper
+    const copyBtn = document.getElementById('copy-btn');
+    const emailText = document.getElementById('email-text').textContent.trim();
+    const copyStatus = document.getElementById('copy-status');
+    const defaultNote = copyStatus.textContent.trim();
+
+    copyBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(emailText);
+        copyBtn.textContent = '복사 완료';
+        copyStatus.textContent = '이메일 주소가 클립보드에 복사되었습니다.';
+        setTimeout(() => {
+          copyBtn.textContent = '이메일 복사';
+          copyStatus.textContent = defaultNote;
+        }, 2500);
+      } catch (err) {
+        copyStatus.textContent = '주소 선택 후 복사해 주세요: ' + emailText;
+      }
+    });
+  </script>
+</body>
+</html>
