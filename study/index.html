@@ -1061,8 +1061,9 @@
         border-right: 0;
         border-bottom: 1px solid var(--line);
         display: flex;
+        flex-wrap: wrap;
         justify-content: space-between;
-        gap: 16px;
+        gap: 2px 16px;
         white-space: normal;
         padding: 10px 14px;
       }
@@ -1076,7 +1077,13 @@
       }
 
       table.schedule td small {
-        display: none;
+        display: block;
+        flex: 0 0 auto;
+        width: 100%;
+        text-align: right;
+        color: var(--ink-muted);
+        font-size: 12px;
+        margin-top: 0;
       }
 
       table.schedule tbody tr td:last-child {
