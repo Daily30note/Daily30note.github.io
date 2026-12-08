@@ -795,10 +795,10 @@
           </div>
 
           <div class="filter-bar" role="tablist" aria-label="콘텐츠 카테고리 필터">
-            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">전체 (27)</button>
-            <button class="filter-btn" data-filter="tip" role="tab" aria-selected="false">생활꿀팁 (11)</button>
-            <button class="filter-btn" data-filter="item" role="tab" aria-selected="false">가성비 꿀템 (6)</button>
-            <button class="filter-btn" data-filter="benefit" role="tab" aria-selected="false">생활 혜택 (10)</button>
+            <button class="filter-btn active" data-filter="all" data-label="전체" role="tab" aria-selected="true">전체 (27)</button>
+            <button class="filter-btn" data-filter="tip" data-label="생활꿀팁" role="tab" aria-selected="false">생활꿀팁 (11)</button>
+            <button class="filter-btn" data-filter="item" data-label="가성비 꿀템" role="tab" aria-selected="false">가성비 꿀템 (6)</button>
+            <button class="filter-btn" data-filter="benefit" data-label="생활 혜택" role="tab" aria-selected="false">생활 혜택 (10)</button>
           </div>
         </div>
 
@@ -1527,6 +1527,26 @@
     // Category Filter
     const filterButtons = document.querySelectorAll('.filter-btn');
     const showcaseItems = document.querySelectorAll('.showcase-item');
+
+    // Keep the filter labels and archive note in sync with the number of cards
+    const categoryCount = {};
+    showcaseItems.forEach((item) => {
+      const key = item.dataset.category;
+      categoryCount[key] = (categoryCount[key] || 0) + 1;
+    });
+    categoryCount.all = showcaseItems.length;
+
+    filterButtons.forEach((btn) => {
+      const n = categoryCount[btn.dataset.filter];
+      if (typeof n === 'number') {
+        btn.textContent = btn.dataset.label + ' (' + n + ')';
+      }
+    });
+
+    const archiveNote = document.querySelector('.archive-note');
+    if (archiveNote) {
+      archiveNote.textContent = '@daily30note 유튜브 채널 공개 영상 ' + showcaseItems.length + '편 · 최신순';
+    }
 
     filterButtons.forEach((btn) => {
       btn.addEventListener('click', () => {
