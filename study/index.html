@@ -1,0 +1,2429 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>전기기사 공부방 — 2027 시험일정 · 무료강의 · 공식노트 | 일상생활 30초 노트</title>
+  <meta
+    name="description"
+    content="2027년 전기기사 필기 시험일정, 과목별 무료 유튜브 강의, 핵심 공식 노트, 진도 체크리스트, 기출문제 사이트를 한 페이지에 정리한 공부방입니다."
+  />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+  />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --bg-subtle: #fafafa;
+      --ink: #111111;
+      --ink-secondary: #555555;
+      --ink-muted: #888888;
+      --line: #e4e4e7;
+      --line-strong: #111111;
+      --accent: #d9381e;
+      --accent-hover: #b82b14;
+      --accent-soft: #fdf3f1;
+      --container: 1120px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+      scroll-padding-top: 76px;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo',
+        'Noto Sans KR', sans-serif;
+      line-height: 1.55;
+      letter-spacing: -0.015em;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .header-inner {
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      font-weight: 800;
+      font-size: 16px;
+      letter-spacing: -0.025em;
+      white-space: nowrap;
+    }
+
+    .brand-handle {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-muted);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+    }
+
+    .nav-links a:hover {
+      color: var(--ink);
+    }
+
+    .nav-links a.is-current {
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 76px 0 64px;
+    }
+
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      margin-bottom: 18px;
+    }
+
+    .hero-dot {
+      width: 7px;
+      height: 7px;
+      background-color: var(--accent);
+      display: inline-block;
+    }
+
+    .hero-title {
+      font-size: clamp(2.1rem, 5.2vw, 3.5rem);
+      font-weight: 800;
+      line-height: 1.14;
+      letter-spacing: -0.035em;
+      color: var(--ink);
+      max-width: 20ch;
+      word-break: keep-all;
+    }
+
+    .hero-title .accent-text {
+      color: var(--accent);
+    }
+
+    .hero-desc {
+      margin-top: 18px;
+      font-size: clamp(1rem, 1.5vw, 1.0625rem);
+      color: var(--ink-secondary);
+      max-width: 56ch;
+      word-break: keep-all;
+    }
+
+    .hero-cta-wrap {
+      margin-top: 30px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background-color: var(--accent);
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 15px 26px;
+      border: 1px solid var(--accent);
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background-color: transparent;
+      color: var(--ink);
+      font-size: 15px;
+      font-weight: 700;
+      padding: 15px 26px;
+      border: 1px solid var(--line-strong);
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-ghost:hover {
+      background-color: var(--bg-subtle);
+    }
+
+    .hero-metrics {
+      margin-top: 56px;
+      padding-top: 28px;
+      border-top: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .metric-value {
+      font-size: clamp(1.5rem, 3vw, 2.25rem);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink);
+    }
+
+    .metric-value small {
+      font-size: 0.5em;
+      font-weight: 700;
+      letter-spacing: 0;
+      color: var(--ink-secondary);
+    }
+
+    .metric-label {
+      margin-top: 6px;
+      font-size: 13px;
+      color: var(--ink-muted);
+      font-weight: 500;
+      word-break: keep-all;
+    }
+
+    /* Section common */
+    .section {
+      padding: 80px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+
+    .section-index {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      font-size: clamp(1.5rem, 2.6vw, 2rem);
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.025em;
+    }
+
+    .section-sub {
+      margin-top: 6px;
+      font-size: 14px;
+      color: var(--ink-secondary);
+      max-width: 60ch;
+      word-break: keep-all;
+    }
+
+    .section-source {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    .section-source a {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* Info cards */
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+
+    .info-card {
+      padding: 26px 24px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: var(--bg);
+    }
+
+    .info-card h3 {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+
+    .info-card p {
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      word-break: keep-all;
+    }
+
+    .info-card strong {
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    /* Schedule table */
+    .table-wrap {
+      border: 1px solid var(--line);
+      overflow-x: auto;
+    }
+
+    table.schedule {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      min-width: 760px;
+    }
+
+    table.schedule caption {
+      text-align: left;
+      padding: 14px 16px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      border-bottom: 1px solid var(--line);
+      background: var(--bg-subtle);
+    }
+
+    table.schedule th,
+    table.schedule td {
+      padding: 14px 14px;
+      border-bottom: 1px solid var(--line);
+      border-right: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+      white-space: nowrap;
+    }
+
+    table.schedule th:last-child,
+    table.schedule td:last-child {
+      border-right: 0;
+    }
+
+    table.schedule thead th {
+      background: var(--bg);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--ink-secondary);
+    }
+
+    table.schedule tbody tr:last-child td {
+      border-bottom: 0;
+    }
+
+    table.schedule tbody th {
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    table.schedule td .now[hidden] {
+      display: none;
+    }
+
+    table.schedule td .now {
+      display: inline-block;
+      margin-left: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #ffffff;
+      background: var(--accent);
+      padding: 1px 6px;
+      vertical-align: 1px;
+    }
+
+    table.schedule td small {
+      display: block;
+      color: var(--ink-muted);
+      font-size: 12px;
+      margin-top: 2px;
+    }
+
+    .schedule-note {
+      margin-top: 14px;
+      font-size: 13px;
+      color: var(--ink-secondary);
+      word-break: keep-all;
+    }
+
+    .schedule-note strong {
+      color: var(--ink);
+    }
+
+    /* Strategy */
+    .plan-grid {
+      margin-top: 36px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0;
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+
+    .plan-card {
+      padding: 24px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .plan-step {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+    }
+
+    .plan-title {
+      margin-top: 4px;
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .plan-body {
+      margin-top: 8px;
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      word-break: keep-all;
+    }
+
+    /* Lecture cards */
+    .lecture-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+
+    .lecture-card {
+      display: flex;
+      flex-direction: column;
+      padding: 26px 24px 22px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: var(--bg);
+      transition: background-color 0.15s ease;
+    }
+
+    .lecture-card:hover {
+      background: var(--bg-subtle);
+    }
+
+    .lecture-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+    }
+
+    .lecture-no {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .lecture-tag {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      padding: 1px 6px;
+      letter-spacing: 0.02em;
+    }
+
+    .lecture-subject {
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      word-break: keep-all;
+    }
+
+    .lecture-teacher {
+      margin-top: 3px;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .lecture-desc {
+      margin-top: 12px;
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      word-break: keep-all;
+      flex: 1 1 auto;
+    }
+
+    .lecture-meta {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .lecture-links {
+      margin-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .lecture-links a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink);
+      border-bottom: 1px solid transparent;
+      padding-bottom: 2px;
+    }
+
+    .lecture-links a:hover {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    .lecture-links a span.arrow {
+      color: var(--ink-muted);
+      font-weight: 400;
+    }
+
+    .lecture-links a:hover span.arrow {
+      color: var(--accent);
+    }
+
+    .lecture-note {
+      margin-top: 6px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      word-break: keep-all;
+    }
+
+    .lecture-footnote {
+      margin-top: 18px;
+      padding: 16px 18px;
+      border: 1px solid var(--line);
+      background: var(--bg-subtle);
+      font-size: 13px;
+      color: var(--ink-secondary);
+      word-break: keep-all;
+    }
+
+    .lecture-footnote strong {
+      color: var(--ink);
+    }
+
+    /* Tabs */
+    .tabs {
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+      margin-bottom: 26px;
+    }
+
+    .tab {
+      background: none;
+      border: none;
+      border-bottom: 2px solid transparent;
+      padding: 0 0 10px;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .tab:hover {
+      color: var(--ink);
+    }
+
+    .tab[aria-selected='true'] {
+      color: var(--ink);
+      border-bottom-color: var(--accent);
+      font-weight: 800;
+    }
+
+    .tab-panel[hidden] {
+      display: none;
+    }
+
+    .note-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+
+    .note-block {
+      padding: 22px 22px 20px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .note-block.is-wide {
+      grid-column: 1 / -1;
+    }
+
+    .note-block h4 {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .formula {
+      padding: 9px 0;
+      border-bottom: 1px dashed var(--line);
+    }
+
+    .formula:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .formula-expr {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0;
+      color: var(--ink);
+      word-break: break-word;
+    }
+
+    .formula-desc {
+      margin-top: 3px;
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+      word-break: keep-all;
+    }
+
+    .mini-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      margin-top: 4px;
+    }
+
+    .mini-table th,
+    .mini-table td {
+      border: 1px solid var(--line);
+      padding: 8px 10px;
+      text-align: left;
+      white-space: nowrap;
+    }
+
+    .mini-table th {
+      background: var(--bg-subtle);
+      font-size: 12px;
+      color: var(--ink-secondary);
+      font-weight: 700;
+    }
+
+    .mini-table td.num {
+      font-variant-numeric: tabular-nums;
+      font-weight: 600;
+    }
+
+    .note-caution {
+      margin-top: 18px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      word-break: keep-all;
+    }
+
+    /* Progress */
+    .progress-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 20px 22px;
+      border: 1px solid var(--line);
+      background: var(--bg-subtle);
+      margin-bottom: 26px;
+    }
+
+    .progress-summary {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .progress-value {
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      font-variant-numeric: tabular-nums;
+      color: var(--accent);
+    }
+
+    .progress-label {
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+    }
+
+    .progress-bar {
+      flex: 1 1 240px;
+      height: 6px;
+      background: #ececee;
+      position: relative;
+      min-width: 180px;
+    }
+
+    .progress-bar span {
+      position: absolute;
+      inset: 0 auto 0 0;
+      width: 0%;
+      background: var(--accent);
+      transition: width 0.25s ease;
+    }
+
+    .btn-reset {
+      background: none;
+      border: 1px solid var(--line-strong);
+      padding: 9px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-reset:hover {
+      background: #ffffff;
+    }
+
+    .check-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+
+    .check-group {
+      padding: 22px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .check-group-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .check-group h4 {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .check-count {
+      font-size: 12px;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .check-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 6px 0;
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      cursor: pointer;
+      word-break: keep-all;
+    }
+
+    .check-item input {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 16px;
+      height: 16px;
+      flex: 0 0 16px;
+      margin-top: 2px;
+      border: 1px solid #c9c9cf;
+      background: #ffffff;
+      position: relative;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .check-item input:checked {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .check-item input:checked::after {
+      content: '';
+      position: absolute;
+      left: 5px;
+      top: 1px;
+      width: 4px;
+      height: 9px;
+      border: solid #ffffff;
+      border-width: 0 2px 2px 0;
+      transform: rotate(45deg);
+    }
+
+    .check-item input:checked + span {
+      color: var(--ink-muted);
+      text-decoration: line-through;
+    }
+
+    /* Resources */
+    .resource-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+
+    .resource {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding: 24px 22px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      transition: background-color 0.15s ease;
+    }
+
+    .resource:hover {
+      background: var(--bg-subtle);
+    }
+
+    .resource-flag {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+    }
+
+    .resource-name {
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .resource-name span.arrow {
+      color: var(--ink-muted);
+      font-weight: 400;
+    }
+
+    .resource:hover .resource-name span.arrow {
+      color: var(--accent);
+    }
+
+    .resource-desc {
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      word-break: keep-all;
+    }
+
+    .resource-url {
+      font-size: 12px;
+      color: var(--ink-muted);
+      word-break: break-all;
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--line);
+      padding: 40px 0 56px;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    .footer-inner a {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .lecture-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .hero-metrics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 820px) {
+      .info-grid,
+      .plan-grid,
+      .note-grid,
+      .check-grid,
+      .resource-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .note-block.is-wide {
+        grid-column: auto;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 0 20px;
+      }
+
+      .brand-handle {
+        display: none;
+      }
+
+      .nav-links {
+        gap: 14px;
+        font-size: 13px;
+      }
+
+      .nav-links a.optional {
+        display: none;
+      }
+
+      .hero {
+        padding: 48px 0 52px;
+      }
+
+      .hero-metrics {
+        margin-top: 40px;
+        gap: 20px 16px;
+      }
+
+      .section {
+        padding: 56px 0;
+      }
+
+      .lecture-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .table-wrap {
+        border: 0;
+        overflow: visible;
+      }
+
+      table.schedule {
+        min-width: 0;
+        font-size: 13.5px;
+      }
+
+      table.schedule caption {
+        padding: 0 0 12px;
+        border-bottom: 0;
+        background: transparent;
+      }
+
+      table.schedule thead {
+        display: none;
+      }
+
+      table.schedule,
+      table.schedule tbody,
+      table.schedule tr,
+      table.schedule td,
+      table.schedule tbody th {
+        display: block;
+        width: 100%;
+      }
+
+      table.schedule tbody tr {
+        border: 1px solid var(--line);
+        margin-bottom: 12px;
+      }
+
+      table.schedule tbody th {
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+        background: var(--bg-subtle);
+        font-size: 14px;
+      }
+
+      table.schedule td {
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        white-space: normal;
+        padding: 10px 14px;
+      }
+
+      table.schedule td::before {
+        content: attr(data-label);
+        flex: 0 0 92px;
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--ink-muted);
+      }
+
+      table.schedule td small {
+        display: none;
+      }
+
+      table.schedule tbody tr td:last-child {
+        border-bottom: 0;
+      }
+
+      .tabs {
+        gap: 16px;
+      }
+
+      .tab {
+        font-size: 13.5px;
+      }
+
+      .progress-head {
+        padding: 16px;
+      }
+
+      .progress-value {
+        font-size: 26px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      * {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../" class="brand">
+        <span>일상생활 30초 노트</span>
+        <span class="brand-handle">@daily30note</span>
+      </a>
+      <nav class="nav-links" aria-label="공부방 섹션 이동">
+        <a href="#schedule">시험일정</a>
+        <a href="#lectures">무료강의</a>
+        <a href="#notes">공식노트</a>
+        <a href="#progress">진도체크</a>
+        <a href="#papers" class="optional">기출자료</a>
+        <a href="../" class="optional">홈</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-kicker">
+          <span class="hero-dot" aria-hidden="true"></span>
+          <span>전기기사 필기 · 직장인 독학 스터디룸</span>
+        </div>
+
+        <h1 id="hero-heading" class="hero-title">
+          2027년 <span class="accent-text">전기기사</span> 한 번에 끝내는 공부방
+        </h1>
+
+        <p class="hero-desc">
+          시험일정부터 과목별 무료 인강, 핵심 공식, 기출문제 사이트까지 한 페이지에 모았습니다.
+          퇴근 후 하루 1강, 체크리스트로 진도만 따라오면 됩니다.
+        </p>
+
+        <div class="hero-cta-wrap">
+          <a href="#lectures" class="btn-primary">
+            <span>무료 강의부터 보기</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+          <a href="#schedule" class="btn-ghost">
+            <span>2027 시험일정</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="hero-metrics" aria-label="전기기사 필기 핵심 지표">
+          <div>
+            <div class="metric-value" id="dday-value">D-41</div>
+            <div class="metric-label" id="dday-label">2027년 1회 필기 원서접수까지</div>
+          </div>
+          <div>
+            <div class="metric-value">5<small>과목</small></div>
+            <div class="metric-label">전기자기학 · 전력공학 · 전기기기 · 회로이론·제어공학 · 전기설비기술기준</div>
+          </div>
+          <div>
+            <div class="metric-value">100<small>문항</small></div>
+            <div class="metric-label">과목당 20문항 × 30분, 총 2시간 30분 CBT</div>
+          </div>
+          <div>
+            <div class="metric-value">60<small>점</small></div>
+            <div class="metric-label">평균 60점 이상 + 과목별 40점 이상(과락 주의)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 일정 -->
+    <section id="schedule" class="section" aria-labelledby="schedule-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index">01 / SCHEDULE</span>
+            <h2 id="schedule-heading" class="section-title">2027년 전기기사 시험일정</h2>
+            <p class="section-sub">
+              정기 1·2·3회 모두 시행됩니다. 원서접수는 첫날 10:00부터 마지막 날 18:00까지, 큐넷에서만 접수합니다.
+            </p>
+          </div>
+          <p class="section-source">
+            출처: 한국산업인력공단
+            <a
+              href="https://www.q-net.or.kr/man004.do?ARTL_SEQ=5283125&amp;BOARD_ID=Q001&amp;fileCode=R001&amp;fileSeq=2271874&amp;filePath=bbs%2FQ001%2FQ001_2271874&amp;gSite=Q&amp;id=man00402s01"
+              target="_blank"
+              rel="noopener noreferrer"
+              >2027년도 국가기술자격검정 시행공고</a
+            >
+            (공고 제2026-195호 · 2026.11.27)
+          </p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="schedule">
+            <caption>
+              기사(산업기사·서비스분야) 공통 일정 · 전기기사 실기는 필답형으로 회차별 지정일에 전국 동시 시행
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">회차</th>
+                <th scope="col">필기 원서접수</th>
+                <th scope="col">필기시험</th>
+                <th scope="col">필기 발표</th>
+                <th scope="col">실기 원서접수</th>
+                <th scope="col">실기시험</th>
+                <th scope="col">최종 발표</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">제1회</th>
+                <td data-label="필기 접수">1.18(월)~1.21(목)<span class="now" id="now-1" hidden>접수중</span></td>
+                <td data-label="필기시험">2.12(금)~3.2(화)<small>기간 중 시험일 선택</small></td>
+                <td data-label="필기 발표">3.10(수)</td>
+                <td data-label="실기 접수">3.22(월)~3.25(목)</td>
+                <td data-label="실기시험">4.17(토)~5.4(화)<small>전기기사 필답 4.18(일)</small></td>
+                <td data-label="최종 발표">6.4(금) / 6.11(금)</td>
+              </tr>
+              <tr>
+                <th scope="row">제2회</th>
+                <td data-label="필기 접수">4.12(월)~4.15(목)</td>
+                <td data-label="필기시험">5.7(금)~5.26(수)</td>
+                <td data-label="필기 발표">6.2(수)</td>
+                <td data-label="실기 접수">6.15(화)~6.18(금)</td>
+                <td data-label="실기시험">7.10(토)~7.28(수)<small>전기기사 필답 7.10(토)</small></td>
+                <td data-label="최종 발표">9.3(금) / 9.10(금)</td>
+              </tr>
+              <tr>
+                <th scope="row">제3회</th>
+                <td data-label="필기 접수">7.20(화)~7.23(금)</td>
+                <td data-label="필기시험">8.13(금)~9.1(수)</td>
+                <td data-label="필기 발표">9.8(수)</td>
+                <td data-label="실기 접수">9.21(화)~9.24(금)</td>
+                <td data-label="실기시험">10.30(토)~11.19(금)<small>전기기사 필답 11.6(토) 1부 09:30</small></td>
+                <td data-label="최종 발표">12.24(금) / 12.31(금)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="schedule-note">
+          <strong>최종 발표일이 두 개인 이유</strong> — 현지 채점 종목은 1차 발표일, 중앙 채점(복합형 포함) 종목은 2차
+          발표일에 나옵니다. 필기 합격자는 발표일부터 2년간 필기가 면제되니, 실기는 다음 회차로 미뤄도 됩니다.
+        </p>
+
+        <div class="info-grid" style="margin-top: 28px">
+          <div class="info-card">
+            <h3>필기 — 객관식 4지, CBT</h3>
+            <p>
+              5과목 각 20문항, <strong>과목당 30분</strong>(총 2시간 30분). 문제은행에서 사람마다 다르게 출제되어
+              기출문제를 그대로 외우는 방식은 통하지 않습니다.
+            </p>
+          </div>
+          <div class="info-card">
+            <h3>실기 — 필답형 2시간 30분</h3>
+            <p>
+              과목은 <strong>전기설비설계 및 관리</strong> 하나입니다. 100점 만점에 60점 이상이면 합격, 작업형은 없습니다.
+              답안은 검은색 필기구로만 작성합니다.
+            </p>
+          </div>
+          <div class="info-card">
+            <h3>합격 기준 — 과락이 먼저</h3>
+            <p>
+              <strong>과목당 40점 이상 + 전 과목 평균 60점 이상</strong>을 모두 채워야 합니다. 평균이 70점이어도 한
+              과목이 39점이면 불합격입니다.
+            </p>
+          </div>
+        </div>
+
+        <div class="plan-grid" aria-label="직장인 3단계 학습 전략">
+          <div class="plan-card">
+            <span class="plan-step">STEP 1 · 12월</span>
+            <div class="plan-title">기초수학 + 회로이론</div>
+            <p class="plan-body">
+              계산기 사용법과 기초수학으로 발을 맞춘 뒤 회로이론을 한 바퀴. 회로이론은 4과목(회로이론 및 제어공학)의
+              절반이라 여기서 막히면 뒤가 전부 밀립니다.
+            </p>
+          </div>
+          <div class="plan-card">
+            <span class="plan-step">STEP 2 · 1월</span>
+            <div class="plan-title">전력공학 + 전기기기</div>
+            <p class="plan-body">
+              암기 비중이 큰 두 과목을 강의 1회독 + 기출 3회분으로 묶습니다. 출퇴근 시간에는 강의 대신 공식 노트를
+              소리 내어 읽는 정도로 충분합니다.
+            </p>
+          </div>
+          <div class="plan-card">
+            <span class="plan-step">STEP 3 · 2월</span>
+            <div class="plan-title">KEC + 전기자기학 + 기출</div>
+            <p class="plan-body">
+              전기설비기술기준(KEC)은 최신 고시 기준으로 훑고, 전기자기학은 계산 위주 문제만 골라 마무리. 마지막
+              2주는 CBT 기출을 실제 시간으로 풀어 과락 과목을 찾습니다.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 무료강의 -->
+    <section id="lectures" class="section" aria-labelledby="lectures-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index">02 / FREE LECTURES</span>
+            <h2 id="lectures-heading" class="section-title">과목별 무료 유튜브 강의</h2>
+            <p class="section-sub">
+              공부 순서(기초수학 → 회로이론 → 전력공학 → 전기기기 → KEC → 전기자기학)대로 배치했습니다. 모두 유튜브에
+              공개된 무료 강의이며, 강의별 재생목록과 한 편으로 몰아보는 통합본을 함께 걸어 두었습니다.
+            </p>
+          </div>
+        </div>
+
+        <div class="lecture-grid">
+          <!-- 01 기초수학 -->
+          <article class="lecture-card">
+            <div class="lecture-top">
+              <span class="lecture-no">01</span>
+              <span class="lecture-tag">START</span>
+            </div>
+            <h3 class="lecture-subject">기초수학</h3>
+            <div class="lecture-teacher">권동성 DASAN · 수포자를 위한 전기기사 기초수학</div>
+            <p class="lecture-desc">
+              실수 연산부터 분수·거듭제곱·로그·삼각함수·복소수·미분·적분까지, 전기 이론에 필요한 수학만 모은 4시간
+              과정입니다. 수학에서 막혔다면 여기부터.
+            </p>
+            <div class="lecture-meta">11강 · 통합 4시간 09분 · 무료 공개</div>
+            <div class="lecture-links">
+              <a
+                href="https://www.youtube.com/playlist?list=PLZsGs5-1w2jrmeyS95SupSKEYzTkcwF_i"
+                target="_blank"
+                rel="noopener noreferrer"
+                >강의 재생목록 <span class="arrow" aria-hidden="true">↗</span></a
+              >
+              <a
+                href="https://www.youtube.com/watch?v=ho_rouxj3lU"
+                target="_blank"
+                rel="noopener noreferrer"
+                >공학용 계산기 사용법(합본 19차시) <span class="arrow" aria-hidden="true">↗</span></a
+              >
+            </div>
+          </article>
+
+          <!-- 02 회로이론 -->
+          <article class="lecture-card">
+            <div class="lecture-top">
+              <span class="lecture-no">02</span>
+              <span class="lecture-tag">CORE</span>
+            </div>
+            <h3 class="lecture-subject">회로이론</h3>
+            <div class="lecture-teacher">전병칠 · 다산에듀 2027 속전속결</div>
+            <p class="lecture-desc">
+              옴의 법칙부터 정현파 교류, R-L-C 회로, 교류전력, 3상까지. 4과목(회로이론 및 제어공학)의 절반이라 가장
+              먼저 손대야 하는 과목입니다.
+            </p>
+            <div class="lecture-meta">14강 · 통합본 8시간 43분 · 무료 공개</div>
+            <div class="lecture-links">
+              <a
+                href="https://www.youtube.com/playlist?list=PLbidroQ-XPhM"
+                target="_blank"
+                rel="noopener noreferrer"
+                >강의 재생목록 <span class="arrow" aria-hidden="true">↗</span></a
+              >
+              <a
+                href="https://www.youtube.com/watch?v=lShoo8ttK-s"
+                target="_blank"
+                rel="noopener noreferrer"
+                >통합본 한 편으로 보기 <span class="arrow" aria-hidden="true">↗</span></a
+              >
+              <a
+                href="https://www.youtube.com/playlist?list=PLRM4-Ne7dhdw"
+                target="_blank"
+                rel="noopener noreferrer"
+                >제어공학 재생목록(9강) <span class="arrow" aria-hidden="true">↗</span></a
+              >
+            </div>
+            <p class="lecture-note">※ 4과목은 회로이론 + 제어공학 두 과목이 묶여 출제됩니다.</p>
+          </article>
+
+          <!-- 03 전력공학 -->
+          <article class="lecture-card">
+            <div class="lecture-top">
+              <span class="lecture-no">03</span>
+              <span class="lecture-tag">MEMO</span>
+            </div>
+            <h3 class="lecture-subject">전력공학</h3>
+            <div class="lecture-teacher">전병칠 · 다산에듀 2027 속전속결</div>
+            <p class="lecture-desc">
+              전선로·선로정수·코로나·송전특성·고장계산·중성점 접지·변전소·배전·수력/화력/원자력발전까지 13장. 계산과
+              암기가 반반입니다.
+            </p>
+            <div class="lecture-meta">14강 · 통합본 10시간 15분 · 무료 공개</div>
+            <div class="lecture-links">
+              <a
+                href="https://www.youtube.com/playlist?list=PLaoQW73OnOag"
+                target="_blank"
+                rel="noopener noreferrer"
+                >강의 재생목록 <span class="arrow" aria-hidden="true">↗</span></a
+              >
+              <a
+                href="https://www.youtube.com/watch?v=nzKurkU_Bso"
+                target="_blank"
+                rel="noopener noreferrer"
+                >통합본 한 편으로 보기 <span class="arrow" aria-hidden="true">↗</span></a
+              >
+            </div>
+          </article>
+
+          <!-- 04 전기기기 -->
+          <article class="lecture-card">
+            <div class="lecture-top">
+              <span class="lecture-no">04</span>
+              <span class="lecture-tag">MEMO</span>
+            </div>
+            <h3 class="lecture-subject">전기기기</h3>
+            <div class="lecture-teacher">전병칠 · 다산에듀 2027 속전속결</div>
+            <p class="lecture-desc">
+              직류기·동기기·변압기·유도기·정류기 5장. 변압기 등가회로와 유도전동기 슬립 계산이 매회 나오니 여기만
+              확실히 잡아도 40점은 넘습니다.
+            </p>
+            <div class="lecture-meta">11강 · 통합본 8시간 01분 · 무료 공개</div>
+            <div class="lecture-links">
+              <a
+                href="https://www.youtube.com/playlist?list=PLHg1O9JfoBZo"
+                target="_blank"
+                rel="noopener noreferrer"
+                >강의 재생목록 <span class="arrow" aria-hidden="true">↗</span></a
+              >
+              <a
+                href="https://www.youtube.com/watch?v=2tK8P8CNFUY"
+                target="_blank"
+                rel="noopener noreferrer"
+                >통합본 한 편으로 보기 <span class="arrow" aria-hidden="true">↗</span></a
+              >
+            </div>
+          </article>
+
+          <!-- 05 KEC -->
+          <article class="lecture-card">
+            <div class="lecture-top">
+              <span class="lecture-no">05</span>
+              <span class="lecture-tag">LAW</span>
+            </div>
+            <h3 class="lecture-subject">전기설비기술기준 (KEC)</h3>
+            <div class="lecture-teacher">전병칠 · 다산에듀 2027 속전속결</div>
+            <p class="lecture-desc">
+              전기설비기술기준과 한국전기설비규정(KEC)을 한 번에. 조문 숫자가 답인 문제가 많아, 강의를 들으며 기준
+              숫자를 표로 따로 적어 두는 것이 좋습니다.
+            </p>
+            <div class="lecture-meta">7강 · 통합본 6시간 07분 · 무료 공개</div>
+            <div class="lecture-links">
+              <a
+                href="https://www.youtube.com/playlist?list=PLOs97jLip7Ak"
+                target="_blank"
+                rel="noopener noreferrer"
+                >강의 재생목록 <span class="arrow" aria-hidden="true">↗</span></a
+              >
+              <a
+                href="https://www.youtube.com/watch?v=Fg_7XlHwMIo"
+                target="_blank"
+                rel="noopener noreferrer"
+                >통합본 한 편으로 보기 <span class="arrow" aria-hidden="true">↗</span></a
+              >
+            </div>
+          </article>
+
+          <!-- 06 전기자기학 -->
+          <article class="lecture-card">
+            <div class="lecture-top">
+              <span class="lecture-no">06</span>
+              <span class="lecture-tag">FINISH</span>
+            </div>
+            <h3 class="lecture-subject">전기자기학</h3>
+            <div class="lecture-teacher">이재현 · 다산에듀 2027 속전속결</div>
+            <p class="lecture-desc">
+              벡터 해석·정전계·도체계와 정전용량·유전체·정자계·자성체와 자기회로·전자유도·전자계. 처음 보면 낯설지만
+              공식 수가 적어 마무리 과목으로 적합합니다.
+            </p>
+            <div class="lecture-meta">21강 · 통합본 11시간 46분 · 무료 공개</div>
+            <div class="lecture-links">
+              <a
+                href="https://www.youtube.com/playlist?list=PLL3WnO64PaRw"
+                target="_blank"
+                rel="noopener noreferrer"
+                >강의 재생목록 <span class="arrow" aria-hidden="true">↗</span></a
+              >
+              <a
+                href="https://www.youtube.com/watch?v=c-hD8PK840k"
+                target="_blank"
+                rel="noopener noreferrer"
+                >통합본 한 편으로 보기 <span class="arrow" aria-hidden="true">↗</span></a
+              >
+            </div>
+          </article>
+        </div>
+
+        <div class="lecture-footnote">
+          <strong>한 번에 받아 두기</strong> — 위 6과목 통합본이 한 재생목록에 7편으로 묶여 있습니다.
+          <a
+            href="https://www.youtube.com/playlist?list=PLJBhubhqnxJ8"
+            target="_blank"
+            rel="noopener noreferrer"
+            style="text-decoration: underline; text-underline-offset: 3px"
+            >2027 속전속결 통합본 재생목록 ↗</a
+          ><br />
+          계산기가 처음이라면
+          <a
+            href="https://www.youtube.com/watch?v=mElMRW3xM_U"
+            target="_blank"
+            rel="noopener noreferrer"
+            style="text-decoration: underline; text-underline-offset: 3px"
+            >초보자용 공학용 계산기 사용법(핵심 예제 10가지) ↗</a
+          >
+          를 20분만 먼저 보세요. 복소수(CMPLX)·각도(DEG) 설정만 익혀도 회로이론 계산 속도가 달라집니다.
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 공식 노트 -->
+    <section id="notes" class="section" aria-labelledby="notes-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index">03 / FORMULA NOTES</span>
+            <h2 id="notes-heading" class="section-title">과목별 핵심 공식·암기 노트</h2>
+            <p class="section-sub">
+              시험 직전에 훑는 용도로 과목별 필수 식만 추렸습니다. 탭을 눌러 바로 펼쳐 보세요.
+            </p>
+          </div>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="과목별 공식 노트">
+          <button
+            type="button"
+            class="tab"
+            role="tab"
+            id="tab-circuit"
+            aria-controls="panel-circuit"
+            aria-selected="true"
+            tabindex="0"
+          >
+            회로이론
+          </button>
+          <button
+            type="button"
+            class="tab"
+            role="tab"
+            id="tab-power"
+            aria-controls="panel-power"
+            aria-selected="false"
+            tabindex="-1"
+          >
+            전력공학
+          </button>
+          <button
+            type="button"
+            class="tab"
+            role="tab"
+            id="tab-machine"
+            aria-controls="panel-machine"
+            aria-selected="false"
+            tabindex="-1"
+          >
+            전기기기
+          </button>
+          <button
+            type="button"
+            class="tab"
+            role="tab"
+            id="tab-mag"
+            aria-controls="panel-mag"
+            aria-selected="false"
+            tabindex="-1"
+          >
+            전기자기학
+          </button>
+          <button
+            type="button"
+            class="tab"
+            role="tab"
+            id="tab-kec"
+            aria-controls="panel-kec"
+            aria-selected="false"
+            tabindex="-1"
+          >
+            KEC · 기술기준
+          </button>
+        </div>
+
+        <!-- 회로이론 -->
+        <div class="tab-panel" role="tabpanel" id="panel-circuit" aria-labelledby="tab-circuit" tabindex="0">
+          <div class="note-grid">
+            <div class="note-block">
+              <h4>직류 회로</h4>
+              <div class="formula">
+                <div class="formula-expr">V = I R</div>
+                <p class="formula-desc">옴의 법칙. 단위는 V, I[A], R[Ω].</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">P = V I = I²R = V²/R</div>
+                <p class="formula-desc">전력[W]. 전력량은 W = P t [Wh·J].</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">직렬 R = R₁ + R₂ … / 병렬 1/R = 1/R₁ + 1/R₂ …</div>
+                <p class="formula-desc">저항 2개 병렬은 R = R₁R₂/(R₁+R₂).</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">V₁ = V · R₁/(R₁+R₂)</div>
+                <p class="formula-desc">분압. 분류는 I₁ = I · R₂/(R₁+R₂) 로 저항이 반대로 들어갑니다.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">ΣI = 0 (KCL) · ΣV = 0 (KVL)</div>
+                <p class="formula-desc">키르히호프 법칙. 들어온 전류의 합 = 나간 전류의 합.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">R = ρ l / S</div>
+                <p class="formula-desc">고유저항 ρ[Ω·m], 길이 l[m], 단면적 S[m²].</p>
+              </div>
+            </div>
+
+            <div class="note-block">
+              <h4>교류 기본</h4>
+              <div class="formula">
+                <div class="formula-expr">실효값 V = V<sub>m</sub>/√2 · 평균값 V<sub>av</sub> = 2V<sub>m</sub>/π</div>
+                <p class="formula-desc">정현파 기준. 계기와 문제의 전압·전류는 대부분 실효값입니다.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">파고율 = V<sub>m</sub>/V = √2 (1.414)</div>
+                <p class="formula-desc">파형률 = V/V<sub>av</sub> = π/(2√2) ≈ 1.11 (사인파).</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">Z = R + jX, |Z| = √(R² + X²), θ = tan⁻¹(X/R)</div>
+                <p class="formula-desc">X<sub>L</sub> = 2πfL, X<sub>C</sub> = 1/(2πfC).</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">f₀ = 1/(2π√(LC))</div>
+                <p class="formula-desc">직렬 공진 주파수. 공진 시 Z = R(최소), 전류 최대.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">Q = ω₀L/R = 1/(ω₀CR)</div>
+                <p class="formula-desc">선택도(공진의 예리함). Q가 클수록 예리합니다.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">τ = RC (RC 회로) · τ = L/R (RL 회로)</div>
+                <p class="formula-desc">시정수. 약 5τ면 정상상태의 99%에 도달합니다.</p>
+              </div>
+            </div>
+
+            <div class="note-block">
+              <h4>교류 전력</h4>
+              <div class="formula">
+                <div class="formula-expr">P = V I cosθ [W] · Q = V I sinθ [var] · S = V I [VA]</div>
+                <p class="formula-desc">피상전력 S = √(P² + Q²), 역률 cosθ = P/S.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">최대전력 전송 R = |Z| (내부임피던스의 크기)</div>
+                <p class="formula-desc">정합 조건. 이때 효율은 50%입니다.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">콘덴서 용량 Q<sub>C</sub> = P(tanθ₁ − tanθ₂)</div>
+                <p class="formula-desc">역률 개선에 필요한 무효전력. C = Q<sub>C</sub>/(2πfV²)로 정전용량 환산.</p>
+              </div>
+            </div>
+
+            <div class="note-block">
+              <h4>3상 회로</h4>
+              <div class="formula">
+                <div class="formula-expr">Y결선 V<sub>L</sub> = √3 V<sub>p</sub>, I<sub>L</sub> = I<sub>p</sub></div>
+                <p class="formula-desc">선간전압 = √3 × 상전압, 선전류 = 상전류.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">Δ결선 V<sub>L</sub> = V<sub>p</sub>, I<sub>L</sub> = √3 I<sub>p</sub></div>
+                <p class="formula-desc">Y와 정반대. 문제에서 결선도를 먼저 확인하세요.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">3상 전력 P = √3 V<sub>L</sub> I<sub>L</sub> cosθ</div>
+                <p class="formula-desc">평형 부하 기준. Y·Δ 모두 선간값으로 계산하면 같은 식입니다.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">Δ → Y 변환 Z<sub>Δ</sub> = 3 Z<sub>Y</sub> (Z<sub>Y</sub> = Z<sub>Δ</sub>/3)</div>
+                <p class="formula-desc">변환 후에는 결선이 바뀌었으니 전류 계산도 다시.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 전력공학 -->
+        <div class="tab-panel" role="tabpanel" id="panel-power" aria-labelledby="tab-power" tabindex="0" hidden>
+          <div class="note-grid">
+            <div class="note-block">
+              <h4>송전 특성</h4>
+              <div class="formula">
+                <div class="formula-expr">P = √3 V<sub>L</sub> I<sub>L</sub> cosθ</div>
+                <p class="formula-desc">3상 송전전력. 같은 전력이면 전압이 높을수록 전류가 작습니다.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">전력손실 P<sub>l</sub> = 3 I² R</div>
+                <p class="formula-desc">승압하면 전류가 1/n, 손실은 1/n²로 줄어듭니다(승압 효과).</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">전압강하 e = √3 I (R cosθ + X sinθ)</div>
+                <p class="formula-desc">3상 단거리 송전선로 기준. 1상당으로 계산하면 e = I(R cosθ + X sinθ).</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">조상설비 Q<sub>C</sub> = P(tanθ₁ − tanθ₂)</div>
+                <p class="formula-desc">역률 개선용 전력용 콘덴서 용량.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">코로나 임계전압 E₀ = 24.3 m₀ δ d log₁₀(D/r) [kV]</div>
+                <p class="formula-desc">δ = 3.92b/(273+t). 표고가 높고 습하면 코로나가 쉽게 생깁니다.</p>
+              </div>
+            </div>
+
+            <div class="note-block">
+              <h4>고장계산 · 보호</h4>
+              <div class="formula">
+                <div class="formula-expr">I<sub>s</sub> = (100/%Z) × I<sub>n</sub></div>
+                <p class="formula-desc">%Z법 단락전류. 기준용량을 바꾸면 %Z도 환산해야 합니다.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">단락용량 P<sub>s</sub> = √3 V<sub>n</sub> I<sub>s</sub> = 100/%Z × P<sub>n</sub></div>
+                <p class="formula-desc">차단기의 차단용량을 정할 때 쓰는 값.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">대칭좌표법 V = V₀ + V₁ + V₂</div>
+                <p class="formula-desc">영상·정상·역상분으로 나눠 1선 지락·2선 단락을 계산합니다.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">보호계전방식: 과전류 · 방향 · 차동 · 거리 · 비율차동</div>
+                <p class="formula-desc">변압기 주보호는 비율차동계전기, 송전선로는 거리계전기가 대표적입니다.</p>
+              </div>
+            </div>
+
+            <div class="note-block">
+              <h4>중성점 접지방식</h4>
+              <div class="formula">
+                <div class="formula-expr">비접지 · 직접접지 · 저항접지 · 소호리액터접지</div>
+                <p class="formula-desc">
+                  비접지: 1선 지락전류 작음, 이상전압 큼. 직접접지: 지락전류 큼, 절연 부담 작음, 통신선 유도장해 큼.
+                </p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">소호리액터 L = 1/(3ω²C)</div>
+                <p class="formula-desc">1선 지락전류의 충전전류를 상쇄해 아크를 소멸시키는 공진 접지.</p>
+              </div>
+            </div>
+
+            <div class="note-block">
+              <h4>선로정수 · 배전</h4>
+              <div class="formula">
+                <div class="formula-expr">등가선간거리 D = ∛(D<sub>ab</sub> D<sub>bc</sub> D<sub>ca</sub>)</div>
+                <p class="formula-desc">연가된 3상 1회선의 인덕턴스 계산에 쓰는 기하평균 거리.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">L = 0.05 + 0.4605 log₁₀(D/r) [mH/km]</div>
+                <p class="formula-desc">작용 인덕턴스(1선당). r은 전선 반지름.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">배전방식: 방사상 · 환상 · 저압 뱅킹 · 네트워크</div>
+                <p class="formula-desc">네트워크식은 정전이 적고 전압변동이 작지만 보호계전이 복잡합니다.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 전기기기 -->
+        <div class="tab-panel" role="tabpanel" id="panel-machine" aria-labelledby="tab-machine" tabindex="0" hidden>
+          <div class="note-grid">
+            <div class="note-block">
+              <h4>직류기</h4>
+              <div class="formula">
+                <div class="formula-expr">E = p Z Φ N / (60 a) [V]</div>
+                <p class="formula-desc">직류발전기 유기기전력. p 극수, Z 도체수, a 병렬회로수, N[rpm].</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">T = 9.55 × P/N [N·m]</div>
+                <p class="formula-desc">전동기 토크. P[W], N[rpm]. P는 기계적 출력.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">최대 효율 조건: 고정손 = 부하손(동손)</div>
+                <p class="formula-desc">η = 출력/입력. 부하 전류가 전부하의 √(고정손/동손) 배일 때 최대.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">직권 · 분권 · 복권 · 타여자</div>
+                <p class="formula-desc">직권은 기동토크 큼(전차·크레인), 분권은 속도 변동 작음(공작기계).</p>
+              </div>
+            </div>
+
+            <div class="note-block">
+              <h4>변압기</h4>
+              <div class="formula">
+                <div class="formula-expr">V₁/V₂ = N₁/N₂ = I₂/I₁ = a</div>
+                <p class="formula-desc">권수비 a. 2차를 1차로 환산할 때는 a²을 곱합니다.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">E = 4.44 f N Φ<sub>m</sub> [V]</div>
+                <p class="formula-desc">유기기전력 실효값. Φ<sub>m</sub>[Wb], f[Hz].</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">전압변동률 ε = %R cosθ + %X sinθ</div>
+                <p class="formula-desc">지상 부하 기준. 진상 부하는 부호가 반대가 됩니다.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">%Z = (I<sub>n</sub> Z / V<sub>n</sub>) × 100</div>
+                <p class="formula-desc">%Z가 크면 단락전류는 작고 전압변동률은 큽니다.</p>
+              </div>
+            </div>
+
+            <div class="note-block">
+              <h4>유도기</h4>
+              <div class="formula">
+                <div class="formula-expr">N<sub>s</sub> = 120 f / p [rpm]</div>
+                <p class="formula-desc">동기속도. 60Hz·4극이면 1,800rpm.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">s = (N<sub>s</sub> − N)/N<sub>s</sub></div>
+                <p class="formula-desc">슬립. 전부하에서 보통 2~5%.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">2차 동손 P<sub>c2</sub> = s P₂</div>
+                <p class="formula-desc">P₂는 2차 입력. 기계적 출력 P<sub>m</sub> = (1−s)P₂.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">비례추이: 2차 저항을 늘리면 토크는 그대로, 슬립은 커짐</div>
+                <p class="formula-desc">권선형 유도전동기 기동저항 계산의 기본 원리.</p>
+              </div>
+            </div>
+
+            <div class="note-block">
+              <h4>동기기 · 정류기</h4>
+              <div class="formula">
+                <div class="formula-expr">f = p N / 120 [Hz]</div>
+                <p class="formula-desc">동기발전기 주파수. 회전수와 극수로 정해집니다.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">동기임피던스 %Z<sub>s</sub> = (I<sub>n</sub> Z<sub>s</sub>/V<sub>n</sub>)×100</div>
+                <p class="formula-desc">전압변동률과 단락비 계산의 기본. 단락비 = 1/%Z<sub>s</sub>(근사).</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">단상 전파정류 평균전압 = 2V<sub>m</sub>/π</div>
+                <p class="formula-desc">3상 전파는 3√3V<sub>m</sub>/π. 맥동률은 3상이 훨씬 작습니다.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 전기자기학 -->
+        <div class="tab-panel" role="tabpanel" id="panel-mag" aria-labelledby="tab-mag" tabindex="0" hidden>
+          <div class="note-grid">
+            <div class="note-block">
+              <h4>정전계</h4>
+              <div class="formula">
+                <div class="formula-expr">F = Q₁Q₂ / (4πε₀ r²)</div>
+                <p class="formula-desc">쿨롱의 법칙. 진공에서 1/(4πε₀) ≈ 9×10⁹.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">E = F/Q = Q/(4πε₀ r²) [V/m]</div>
+                <p class="formula-desc">점전하의 전계. 평등전계에서는 E = V/d.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">V = Q/(4πε₀ r) [V]</div>
+                <p class="formula-desc">점전하의 전위. 무한원점을 기준으로 합니다.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">∮D·dS = Q, div D = ρ</div>
+                <p class="formula-desc">가우스 법칙. 전속밀도 D = εE.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">에너지밀도 w = ½ED = ½εE² [J/m³]</div>
+                <p class="formula-desc">유전체에 저장되는 단위부피당 에너지.</p>
+              </div>
+            </div>
+
+            <div class="note-block">
+              <h4>도체계 · 정전용량</h4>
+              <div class="formula">
+                <div class="formula-expr">평행판 C = εS/d · 구 C = 4πε₀a · 원통 C = 2πεl/ln(b/a)</div>
+                <p class="formula-desc">ε = ε₀ε<sub>s</sub>, ε₀ = 8.855×10⁻¹² [F/m].</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">콘덴서 병렬 C = C₁+C₂ · 직렬 1/C = 1/C₁+1/C₂</div>
+                <p class="formula-desc">저항과 반대. 직렬 연결은 전하 Q가 같습니다.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">W = ½CV² = Q²/(2C) [J]</div>
+                <p class="formula-desc">콘덴서 저장 에너지.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">합성정전용량(내구·외구 사이) C = 4πε₀ε<sub>s</sub>ab/(b−a)</div>
+                <p class="formula-desc">동심구. 내구 반지름 a, 외구 b.</p>
+              </div>
+            </div>
+
+            <div class="note-block">
+              <h4>정자계</h4>
+              <div class="formula">
+                <div class="formula-expr">H = NI/l [AT/m] · B = μH [Wb/m²]</div>
+                <p class="formula-desc">환상 솔레노이드. 무한 솔레노이드는 H = nI(단위길이당 권수).</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">∮H·dl = I (앙페르 주회법칙)</div>
+                <p class="formula-desc">전류가 만드는 자계의 기본 식.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">F = μ₀ I₁I₂ l /(2πd) [N]</div>
+                <p class="formula-desc">평행 도선 사이에 작용하는 힘. 같은 방향 전류면 흡인.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">자기모멘트 m = J × S, W = ½LI²</div>
+                <p class="formula-desc">자성체 에너지. 자화의 세기 J = μ₀M.</p>
+              </div>
+            </div>
+
+            <div class="note-block">
+              <h4>전자유도 · 맥스웰</h4>
+              <div class="formula">
+                <div class="formula-expr">e = −N dΦ/dt [V]</div>
+                <p class="formula-desc">패러데이 법칙. 렌츠의 법칙으로 방향을 정합니다.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">L = NΦ/I [H], L = μN²S/l</div>
+                <p class="formula-desc">자기인덕턴스. 상호인덕턴스 M = k√(L₁L₂).</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">e = B l v sinθ</div>
+                <p class="formula-desc">도체가 자계를 가로지를 때의 기전력.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">∇·D = ρ · ∇·B = 0 · ∇×E = −∂B/∂t · ∇×H = J + ∂D/∂t</div>
+                <p class="formula-desc">맥스웰 방정식 4개. 자속의 연속성은 ∇·B = 0.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- KEC -->
+        <div class="tab-panel" role="tabpanel" id="panel-kec" aria-labelledby="tab-kec" tabindex="0" hidden>
+          <div class="note-grid">
+            <div class="note-block">
+              <h4>전압의 구분 (KEC 111)</h4>
+              <div class="formula">
+                <div class="formula-expr">저압: 교류 1,000V 이하 / 직류 1,500V 이하</div>
+                <p class="formula-desc">국제표준에 맞춰 저압 범위가 넓어졌습니다(기존 교류 600V 이하).</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">고압: 7kV 이하 · 특고압: 7kV 초과</div>
+                <p class="formula-desc">저압을 넘고 7kV 이하이면 고압, 그 위는 특고압입니다.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">특별저압(ELV): 교류 50V 이하, 직류 120V 이하</div>
+                <p class="formula-desc">SELV·PELV는 1·2차가 절연, FELV는 절연되지 않은 회로.</p>
+              </div>
+            </div>
+
+            <div class="note-block">
+              <h4>저압 전로의 절연저항</h4>
+              <table class="mini-table">
+                <thead>
+                  <tr>
+                    <th scope="col">사용전압</th>
+                    <th scope="col">DC 시험전압</th>
+                    <th scope="col">절연저항</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>SELV · PELV</td>
+                    <td class="num">250V</td>
+                    <td class="num">0.5MΩ 이상</td>
+                  </tr>
+                  <tr>
+                    <td>FELV, 500V 이하</td>
+                    <td class="num">500V</td>
+                    <td class="num">1.0MΩ 이상</td>
+                  </tr>
+                  <tr>
+                    <td>500V 초과</td>
+                    <td class="num">1,000V</td>
+                    <td class="num">1.0MΩ 이상</td>
+                  </tr>
+                </tbody>
+              </table>
+              <p class="formula-desc" style="margin-top: 10px">
+                정전이 어려워 측정이 곤란하면 저항 성분 누설전류 1mA 이하이면 적합으로 봅니다.
+              </p>
+            </div>
+
+            <div class="note-block">
+              <h4>접지시스템 (KEC 140)</h4>
+              <div class="formula">
+                <div class="formula-expr">계통접지 · 보호접지 · 피뢰시스템 접지</div>
+                <p class="formula-desc">
+                  2021년부터 1·2·3종 종별접지는 폐지되고, 계통 방식(TN·TT·IT)으로 설계합니다.
+                </p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">TT: R<sub>A</sub> × I<sub>Δn</sub> ≤ 50V</div>
+                <p class="formula-desc">누전차단기 정격동작전류로 접지저항을 제한. 허용 접촉전압 50V 기준.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">TN: Z<sub>s</sub> × I<sub>a</sub> ≤ U₀</div>
+                <p class="formula-desc">고장 루프 임피던스로 계산. TN에는 접지저항 조건이 따로 없습니다.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">변압기 중성점 접지저항 ≤ 150 /(1선 지락전류)</div>
+                <p class="formula-desc">1초 초과 2초 이내 자동 차단 시 300, 1초 이내 차단 시 600으로 완화.</p>
+              </div>
+            </div>
+
+            <div class="note-block">
+              <h4>시설 기준 자주 나오는 숫자</h4>
+              <div class="formula">
+                <div class="formula-expr">접지도체 최소 단면적: (특)고압 6mm² 이상</div>
+                <p class="formula-desc">저압은 다심 코드·캡타이어케이블 0.75mm² 이상 도체.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">수도관·건축물 철골을 접지극으로 쓸 때 저항 2Ω 이하</div>
+                <p class="formula-desc">KEC 142.2.7. 대지와의 전기저항 값을 유지해야 합니다.</p>
+              </div>
+              <div class="formula">
+                <div class="formula-expr">공통접지 시 저압측 허용 상용주파 과전압</div>
+                <p class="formula-desc">고압 지락시간 5초 초과 U₀+250V, 5초 이하 U₀+1,200V.</p>
+              </div>
+            </div>
+          </div>
+          <p class="note-caution">
+            전기설비기술기준과 KEC는 <strong>시험일 기준으로 시행 전 최근 고시된 기준</strong>으로 출제됩니다(큐넷
+            안내). 숫자가 바뀐 개정이 잦으니, 시험 전에 국가법령정보센터와 큐넷 자료실의 최신본을 한 번 더
+            확인하세요.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 진도 -->
+    <section id="progress" class="section" aria-labelledby="progress-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index">04 / PROGRESS</span>
+            <h2 id="progress-heading" class="section-title">진도 체크리스트</h2>
+            <p class="section-sub">
+              체크한 내용은 이 브라우저에만 저장됩니다(localStorage). 다른 기기나 시크릿 창에서는 따로 기록됩니다.
+            </p>
+          </div>
+        </div>
+
+        <div class="progress-head">
+          <div class="progress-summary">
+            <span class="progress-value" id="progress-value">0%</span>
+            <span class="progress-label" id="progress-label">0 / 0 단원 완료</span>
+          </div>
+          <div class="progress-bar" role="progressbar" aria-labelledby="progress-label" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar">
+            <span id="progress-fill"></span>
+          </div>
+          <button type="button" class="btn-reset" id="progress-reset">기록 지우기</button>
+        </div>
+
+        <div class="check-grid">
+          <div class="check-group" data-subject="기초수학">
+            <div class="check-group-head">
+              <h4>기초수학</h4>
+              <span class="check-count" data-count-for="기초수학">0 / 6</span>
+            </div>
+            <ul class="check-list">
+              <li><label class="check-item"><input type="checkbox" data-key="math-1" /><span>실수 연산 · 분수 · 거듭제곱</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="math-2" /><span>단위 · 방정식 · 인수분해</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="math-3" /><span>로그 · 호도법 · 삼각함수</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="math-4" /><span>복소수와 페이저</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="math-5" /><span>미분 · 적분</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="math-6" /><span>공학용 계산기 복소수 모드 익히기</span></label></li>
+            </ul>
+          </div>
+
+          <div class="check-group" data-subject="회로이론">
+            <div class="check-group-head">
+              <h4>회로이론 · 제어공학</h4>
+              <span class="check-count" data-count-for="회로이론">0 / 8</span>
+            </div>
+            <ul class="check-list">
+              <li><label class="check-item"><input type="checkbox" data-key="circ-1" /><span>전기이론 — 옴의 법칙 · 키르히호프</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="circ-2" /><span>정현파 교류 — 실효값 · 파고율 · 파형률</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="circ-3" /><span>R-L-C 교류회로 · 공진</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="circ-4" /><span>교류전력 · 역률 · 최대전력</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="circ-5" /><span>회로망 · 대칭 n상 · 대칭좌표법</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="circ-6" /><span>4단자 회로망 · 과도현상</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="circ-7" /><span>제어공학 — 전달함수 · 블록선도</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="circ-8" /><span>제어공학 — 근궤적 · 주파수응답 · 안정도</span></label></li>
+            </ul>
+          </div>
+
+          <div class="check-group" data-subject="전력공학">
+            <div class="check-group-head">
+              <h4>전력공학</h4>
+              <span class="check-count" data-count-for="전력공학">0 / 7</span>
+            </div>
+            <ul class="check-list">
+              <li><label class="check-item"><input type="checkbox" data-key="pow-1" /><span>전선로 · 선로정수 · 코로나</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="pow-2" /><span>송전특성 — 전압강하 · 전력손실</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="pow-3" /><span>조상설비 · 전력원선도</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="pow-4" /><span>고장계산 · 대칭좌표법</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="pow-5" /><span>중성점 접지 · 유도장해 · 안정도</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="pow-6" /><span>이상전압 · 보호계전 · 변전소</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="pow-7" /><span>배전방식 · 수력 · 화력 · 원자력발전</span></label></li>
+            </ul>
+          </div>
+
+          <div class="check-group" data-subject="전기기기">
+            <div class="check-group-head">
+              <h4>전기기기</h4>
+              <span class="check-count" data-count-for="전기기기">0 / 5</span>
+            </div>
+            <ul class="check-list">
+              <li><label class="check-item"><input type="checkbox" data-key="mac-1" /><span>직류기 — 유기기전력 · 토크 · 효율</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="mac-2" /><span>동기기 — 동기속도 · 전압변동률</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="mac-3" /><span>변압기 — 권수비 · 등가회로 · %Z</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="mac-4" /><span>유도기 — 슬립 · 2차 동손 · 기동</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="mac-5" /><span>정류기 — 정류회로 · 맥동률</span></label></li>
+            </ul>
+          </div>
+
+          <div class="check-group" data-subject="전기설비기술기준">
+            <div class="check-group-head">
+              <h4>전기설비기술기준 (KEC)</h4>
+              <span class="check-count" data-count-for="전기설비기술기준">0 / 5</span>
+            </div>
+            <ul class="check-list">
+              <li><label class="check-item"><input type="checkbox" data-key="kec-1" /><span>전압의 구분 · 특별저압</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="kec-2" /><span>저압 전로의 절연저항 기준</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="kec-3" /><span>접지시스템 — TN · TT · IT</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="kec-4" /><span>변압기 중성점 접지저항</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="kec-5" /><span>시설 기준 숫자 정리표 만들기</span></label></li>
+            </ul>
+          </div>
+
+          <div class="check-group" data-subject="전기자기학">
+            <div class="check-group-head">
+              <h4>전기자기학</h4>
+              <span class="check-count" data-count-for="전기자기학">0 / 5</span>
+            </div>
+            <ul class="check-list">
+              <li><label class="check-item"><input type="checkbox" data-key="mag-1" /><span>벡터 해석</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="mag-2" /><span>정전계 — 쿨롱 · 가우스 · 전위</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="mag-3" /><span>도체계 · 정전용량 · 유전체</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="mag-4" /><span>정자계 · 자성체와 자기회로</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="mag-5" /><span>전자유도 · 인덕턴스 · 맥스웰</span></label></li>
+            </ul>
+          </div>
+
+          <div class="check-group" data-subject="기출">
+            <div class="check-group-head">
+              <h4>기출 · 마무리</h4>
+              <span class="check-count" data-count-for="기출">0 / 5</span>
+            </div>
+            <ul class="check-list">
+              <li><label class="check-item"><input type="checkbox" data-key="exam-1" /><span>최근 3회분 CBT 풀기(1회차)</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="exam-2" /><span>오답 과목 찾아 강의 다시 듣기</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="exam-3" /><span>최근 3회분 CBT 풀기(2회차)</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="exam-4" /><span>과락 과목 40점 넘기기 점검</span></label></li>
+              <li><label class="check-item"><input type="checkbox" data-key="exam-5" /><span>원서접수 완료 · 수험표 확인</span></label></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 기출 -->
+    <section id="papers" class="section" aria-labelledby="papers-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index">05 / PAPERS &amp; LINKS</span>
+            <h2 id="papers-heading" class="section-title">기출문제 연습 · 공단 자료</h2>
+            <p class="section-sub">
+              필기는 문제은행식 CBT라서, 기출을 반복해 40점 아래로 떨어지는 과목을 없애는 것이 핵심입니다.
+            </p>
+          </div>
+        </div>
+
+        <div class="resource-grid">
+          <a
+            href="https://www.comcbt.com/xe/kt"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="resource"
+          >
+            <span class="resource-flag">무료 CBT · 기출</span>
+            <span class="resource-name">전자문제집 CBT — 전기기사 필기 <span class="arrow" aria-hidden="true">↗</span></span>
+            <span class="resource-desc">
+              2003년 이후 기출문제를 웹에서 바로 풀고 자동 채점·해설까지 볼 수 있습니다. 회차별 문제와 모의고사 기능이
+              함께 제공됩니다.
+            </span>
+            <span class="resource-url">comcbt.com/xe/kt</span>
+          </a>
+
+          <a
+            href="https://www.comcbt.com/xe/webhaesul/10056801"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="resource"
+          >
+            <span class="resource-flag">해설 보기</span>
+            <span class="resource-name">전기기사 필기 전체문항 웹버전 <span class="arrow" aria-hidden="true">↗</span></span>
+            <span class="resource-desc">
+              설치 없이 브라우저에서 회차별 전 문항을 해설과 함께 읽는 페이지입니다. 틀린 문제 복습용으로 편합니다.
+            </span>
+            <span class="resource-url">comcbt.com/xe/webhaesul/10056801</span>
+          </a>
+
+          <a href="https://www.q-net.or.kr/" target="_blank" rel="noopener noreferrer" class="resource">
+            <span class="resource-flag">공식 · 원서접수</span>
+            <span class="resource-name">큐넷 Q-Net <span class="arrow" aria-hidden="true">↗</span></span>
+            <span class="resource-desc">
+              원서접수·수험표·합격자 발표·자격증 발급까지 모두 여기서. 접수 첫날 10시, 마지막 날 18시에 열리고
+              닫힙니다.
+            </span>
+            <span class="resource-url">q-net.or.kr</span>
+          </a>
+
+          <a
+            href="https://www.q-net.or.kr/crf005.do?gId=&amp;gSite=Q&amp;id=crf00503s01&amp;jmCd=1150&amp;jmInfoDivCcd=B0"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="resource"
+          >
+            <span class="resource-flag">공식 · 출제기준</span>
+            <span class="resource-name">전기기사 종목 정보 <span class="arrow" aria-hidden="true">↗</span></span>
+            <span class="resource-desc">
+              시험과목·검정방법·합격기준과 회차별 일정, 응시자격 안내가 있는 큐넷 종목 페이지입니다. 출제기준 원문은
+              자료실에서 내려받습니다.
+            </span>
+            <span class="resource-url">q-net.or.kr/crf005.do (jmCd=1150)</span>
+          </a>
+
+          <a
+            href="https://www.e-dasan.net/movieList?cate=16"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="resource"
+          >
+            <span class="resource-flag">강의 · 참고</span>
+            <span class="resource-name">다산에듀 전기기사 무료 강의 <span class="arrow" aria-hidden="true">↗</span></span>
+            <span class="resource-desc">
+              유튜브에 공개된 강의의 원본 사이트입니다. 과목별 목차와 강의 시간을 한눈에 볼 수 있어 계획 짜기에
+              좋습니다.
+            </span>
+            <span class="resource-url">e-dasan.net/movieList?cate=16</span>
+          </a>
+
+          <a
+            href="https://www.youtube.com/playlist?list=PLJBhubhqnxJ8"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="resource"
+          >
+            <span class="resource-flag">유튜브 · 통합본</span>
+            <span class="resource-name">2027 속전속결 통합본 재생목록 <span class="arrow" aria-hidden="true">↗</span></span>
+            <span class="resource-desc">
+              회로이론·제어공학·전기자기학·전기기기·전력공학·전기설비기술기준 통합본 7편. 인터넷이 느린 곳에서는
+              이쪽이 편합니다.
+            </span>
+            <span class="resource-url">youtube.com/playlist?list=PLJBhubhqnxJ8</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 일상생활 30초 노트 · 전기기사 공부방</span>
+      <span class="footer-links">
+        <a href="../">홈으로</a>
+        <a href="#schedule">시험일정</a>
+        <a href="#lectures">무료강의</a>
+        <a href="#notes">공식노트</a>
+      </span>
+    </div>
+  </footer>
+
+  <script>
+    // ---- D-day: 다음 시험 일정까지 남은 날 ----
+    (function () {
+      var milestones = [
+        { date: '2027-01-18T00:00:00+09:00', label: '2027년 1회 필기 원서접수 시작' },
+        { date: '2027-02-12T00:00:00+09:00', label: '2027년 1회 필기시험 시작' },
+        { date: '2027-03-22T00:00:00+09:00', label: '2027년 1회 실기 원서접수 시작' },
+        { date: '2027-04-18T00:00:00+09:00', label: '2027년 1회 전기기사 실기(필답)' },
+        { date: '2027-04-12T00:00:00+09:00', label: '2027년 2회 필기 원서접수 시작' },
+        { date: '2027-07-10T00:00:00+09:00', label: '2027년 2회 전기기사 실기(필답)' },
+        { date: '2027-07-20T00:00:00+09:00', label: '2027년 3회 필기 원서접수 시작' },
+        { date: '2027-11-06T00:00:00+09:00', label: '2027년 3회 전기기사 실기(필답)' }
+      ].sort(function (a, b) { return new Date(a.date) - new Date(b.date); });
+
+      var valueEl = document.getElementById('dday-value');
+      var labelEl = document.getElementById('dday-label');
+      if (!valueEl || !labelEl) return;
+
+      var now = new Date();
+      var next = null;
+      for (var i = 0; i < milestones.length; i++) {
+        if (new Date(milestones[i].date) > now) { next = milestones[i]; break; }
+      }
+
+      if (!next) {
+        valueEl.textContent = '2027';
+        labelEl.textContent = '2028년 일정은 큐넷 공고에서 확인하세요';
+        return;
+      }
+
+      var day = 24 * 60 * 60 * 1000;
+      var diff = Math.ceil((new Date(next.date) - now) / day);
+      valueEl.textContent = diff === 0 ? 'D-DAY' : 'D-' + diff;
+      labelEl.textContent = next.label + '까지';
+    })();
+
+    // ---- 오늘 기준 접수중 표시 ----
+    (function () {
+      var now = new Date();
+      var rounds = [
+        { el: document.getElementById('now-1'), start: '2027-01-18T10:00:00+09:00', end: '2027-01-21T18:00:00+09:00' }
+      ];
+      rounds.forEach(function (r) {
+        if (!r.el) return;
+        if (now >= new Date(r.start) && now <= new Date(r.end)) r.el.hidden = false;
+      });
+    })();
+
+    // ---- 공식 노트 탭 ----
+    (function () {
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+      if (!tabs.length) return;
+
+      function select(tab) {
+        tabs.forEach(function (t) {
+          var selected = t === tab;
+          t.setAttribute('aria-selected', selected ? 'true' : 'false');
+          t.tabIndex = selected ? 0 : -1;
+          var panel = document.getElementById(t.getAttribute('aria-controls'));
+          if (panel) panel.hidden = !selected;
+        });
+      }
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () { select(tab); });
+        tab.addEventListener('keydown', function (e) {
+          var idx = tabs.indexOf(tab);
+          var next = null;
+          if (e.key === 'ArrowRight') next = tabs[(idx + 1) % tabs.length];
+          else if (e.key === 'ArrowLeft') next = tabs[(idx - 1 + tabs.length) % tabs.length];
+          else if (e.key === 'Home') next = tabs[0];
+          else if (e.key === 'End') next = tabs[tabs.length - 1];
+          if (next) {
+            e.preventDefault();
+            select(next);
+            next.focus();
+          }
+        });
+      });
+
+      // 해시로 특정 탭을 열 수 있게 (#notes 는 기본 탭)
+      var hash = window.location.hash;
+      if (hash === '#notes-kec') select(tabs[4]);
+    })();
+
+    // ---- 진도 체크리스트 (localStorage) ----
+    (function () {
+      var STORAGE_KEY = 'daily30note-study-progress-v1';
+      var boxes = Array.prototype.slice.call(document.querySelectorAll('.check-item input[type="checkbox"]'));
+      if (!boxes.length) return;
+
+      var valueEl = document.getElementById('progress-value');
+      var labelEl = document.getElementById('progress-label');
+      var fillEl = document.getElementById('progress-fill');
+      var barEl = document.getElementById('progress-bar');
+      var resetBtn = document.getElementById('progress-reset');
+
+      var saved = {};
+      try {
+        saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}') || {};
+      } catch (err) {
+        saved = {};
+      }
+
+      function persist() {
+        var state = {};
+        boxes.forEach(function (box) {
+          if (box.checked) state[box.dataset.key] = 1;
+        });
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (err) {
+          /* 저장이 막힌 브라우저에서는 화면 상태만 유지 */
+        }
+      }
+
+      function refresh() {
+        var done = 0;
+        boxes.forEach(function (box) { if (box.checked) done += 1; });
+
+        var pct = boxes.length ? Math.round((done / boxes.length) * 100) : 0;
+        if (valueEl) valueEl.textContent = pct + '%';
+        if (labelEl) labelEl.textContent = done + ' / ' + boxes.length + ' 단원 완료';
+        if (fillEl) fillEl.style.width = pct + '%';
+        if (barEl) barEl.setAttribute('aria-valuenow', String(pct));
+
+        document.querySelectorAll('.check-group').forEach(function (group) {
+          var subject = group.dataset.subject;
+          var groupBoxes = Array.prototype.slice.call(group.querySelectorAll('input[type="checkbox"]'));
+          var groupDone = groupBoxes.filter(function (b) { return b.checked; }).length;
+          var countEl = group.querySelector('[data-count-for]');
+          if (countEl) countEl.textContent = groupDone + ' / ' + groupBoxes.length;
+        });
+      }
+
+      boxes.forEach(function (box) {
+        if (saved[box.dataset.key]) box.checked = true;
+        box.addEventListener('change', function () {
+          persist();
+          refresh();
+        });
+      });
+
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          if (!window.confirm('체크한 진도 기록을 모두 지울까요?')) return;
+          boxes.forEach(function (box) { box.checked = false; });
+          try {
+            localStorage.removeItem(STORAGE_KEY);
+          } catch (err) {
+            /* 무시 */
+          }
+          refresh();
+        });
+      }
+
+      refresh();
+    })();
+  </script>
+</body>
+</html>
