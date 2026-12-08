@@ -942,6 +942,10 @@
     }
 
     /* Study tools — 공통 버튼 · 칩 */
+    [hidden] {
+      display: none !important;
+    }
+
     .btn-solid {
       display: inline-flex;
       align-items: center;
@@ -3785,7 +3789,7 @@
           sol:
             '동기속도 N<sub>s</sub> = 120f/P = 120 × 60 / 4 = 1,800rpm, ' +
             's = (N<sub>s</sub> − N)/N<sub>s</sub> = (1,800 − 1,740)/1,800 = 0.0333 → <b>3.33%</b>입니다.',
-          tip: '실기 동력설비에서 회전수·슬립·2차저항을 연달아 물어요. N<sub>s</sub> = 120f/P 하나로 시작합니다.'
+          tip: '실기 동력설비에서 회전수·슬립·2차저항을 연달아 물어요. Ns = 120f/P 하나로 시작합니다.'
         },
         {
           id: 'machine-2',
@@ -3864,7 +3868,7 @@
         {
           id: 'circuit-3',
           subject: 'circuit',
-          q: 'R = 6Ω, X<sub>L</sub> = 12Ω, X<sub>C</sub> = 4Ω이 직렬로 연결된 회로에 100V를 가할 때 흐르는 전류는?',
+          q: 'R = 6Ω, XL = 12Ω, XC = 4Ω이 직렬로 연결된 회로에 100V를 가할 때 흐르는 전류는?',
           opts: ['10 A', '8.33 A', '16.7 A', '6.4 A'],
           a: 0,
           sol:
@@ -3883,7 +3887,7 @@
         {
           id: 'circuit-5',
           subject: 'circuit',
-          q: '2차 지연계에서 감쇠비 ζ = 0.5, 고유각주파수 ω<sub>n</sub> = 10 rad/s일 때 최대 오버슈트는?',
+          q: '2차 지연계에서 감쇠비 ζ = 0.5, 고유각주파수 ωn = 10 rad/s일 때 최대 오버슈트는?',
           opts: ['약 16.3%', '약 4.3%', '약 25%', '약 50%'],
           a: 0,
           sol:
@@ -3973,7 +3977,7 @@
           id: 'kec-6',
           subject: 'kec',
           q: 'TT 계통에서 접지저항과 누전차단기 정격동작전류가 만족해야 하는 조건은? (U₀는 대지전압)',
-          opts: ['R<sub>A</sub> × I<sub>Δn</sub> ≤ 50V', 'Z<sub>s</sub> × I<sub>a</sub> ≤ U₀', 'R<sub>A</sub> × I<sub>Δn</sub> ≤ 100V', 'R<sub>A</sub> ≤ 100Ω'],
+          opts: ['RA × IΔn ≤ 50V', 'Zs × Ia ≤ U₀', 'RA × IΔn ≤ 100V', 'RA ≤ 100Ω'],
           a: 0,
           sol:
             'TT 계통은 누전차단기의 정격동작전류로 접지저항을 제한합니다. <b>R<sub>A</sub> × I<sub>Δn</sub> ≤ 50V</b>' +
@@ -4140,7 +4144,7 @@
           id: 'memo-machine-7',
           subject: 'machine',
           title: '변압기 유기기전력·권수비',
-          desc: 'Φ<sub>m</sub>은 최대자속',
+          desc: 'Φm은 최대자속',
           expr: 'E = 4.44 f N Φ<sub>m</sub> [V] · a = N<sub>1</sub>/N<sub>2</sub> = V<sub>1</sub>/V<sub>2</sub>',
           badge: '실기 수변전 필수'
         },
@@ -4180,7 +4184,7 @@
           id: 'memo-circuit-5',
           subject: 'circuit',
           title: '2차계 응답',
-          desc: 'ζ는 감쇠비, ω<sub>n</sub>은 고유각주파수',
+          desc: 'ζ는 감쇠비, ωn은 고유각주파수',
           expr: 'M<sub>p</sub> = e<sup>−ζπ/√(1−ζ²)</sup> · t<sub>s</sub> ≈ 4/(ζω<sub>n</sub>) (2% 기준)',
           badge: '실기 단답 단골'
         },
@@ -4244,7 +4248,7 @@
           id: 'memo-kec-6',
           subject: 'kec',
           title: '변압기 중성점 접지저항',
-          desc: 'I<sub>g</sub>는 1선 지락전류',
+          desc: 'Ig는 1선 지락전류',
           expr: '150/I<sub>g</sub> · 1~2초 차단 300/I<sub>g</sub> · 1초 이내 600/I<sub>g</sub> [Ω]',
           badge: '실기 수변전 필수'
         },
