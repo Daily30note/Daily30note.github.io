@@ -1954,6 +1954,18 @@
       width: 100%;
     }
 
+    .prac-reveal.is-open {
+      background: #ffffff;
+      color: var(--ink);
+      border-color: var(--line-strong);
+    }
+
+    .prac-reveal.is-open:hover {
+      background: var(--bg-subtle);
+      color: var(--ink);
+      border-color: var(--line-strong);
+    }
+
     .prac-answer {
       margin-top: 16px;
       padding: 16px 18px;
@@ -4167,7 +4179,7 @@
                 <button type="button" class="chip" data-note-subject="etc" aria-pressed="false">기타</button>
               </div>
               <div class="notes-search">
-                <input type="search" id="note-search" placeholder="제목·본문·태그 검색" aria-label="정리노트 검색" />
+                <input type="search" id="note-search" placeholder="노트 검색" aria-label="정리노트 검색" />
               </div>
             </div>
 
@@ -6327,6 +6339,7 @@
         pui.answer.hidden = !pracState.revealed;
         pui.reveal.setAttribute('aria-expanded', pracState.revealed ? 'true' : 'false');
         pui.reveal.textContent = pracState.revealed ? '정답 접기' : '정답 · 키워드 보기';
+        pui.reveal.classList.toggle('is-open', pracState.revealed);
         pui.answerBody.textContent = q.answer;
         pui.tip.textContent = q.tip || '';
         pui.tip.hidden = !q.tip;
