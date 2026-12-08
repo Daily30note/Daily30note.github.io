@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>전기기사 공부방 — 2027 시험일정 · 무료강의 · 암기표 · 기출 퀴즈 | 일상생활 30초 노트</title>
+  <title>전기기사 공부방 — 2027 시험일정 · 무료강의 · 암기표 · 기출 퀴즈 · 실기 단답형 · 정리노트 | 일상생활 30초 노트</title>
   <meta
     name="description"
-    content="2027년 전기기사 필기 시험일정, 과목별 무료 유튜브 강의, 핵심 공식·암기표, 랜덤 기출 퀴즈와 자동 오답 노트, 진도 체크리스트를 한 페이지에 정리한 공부방입니다."
+    content="2027년 전기기사 필기 시험일정, 과목별 무료 유튜브 강의, 핵심 공식·암기표, 랜덤 기출 퀴즈와 자동 오답 노트, 실기 단답형 연습과 나만의 정리노트까지 한 페이지에 담은 공부방입니다."
   />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link
@@ -1752,6 +1752,648 @@
       word-break: keep-all;
     }
 
+    /* 실기 단답형 */
+    .prac-summary {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+
+    .prac-stat {
+      padding: 16px 18px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .prac-stat-value {
+      display: block;
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.2;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .prac-stat-value.is-known {
+      color: var(--ink);
+    }
+
+    .prac-stat-value.is-confused {
+      color: var(--accent);
+    }
+
+    .prac-stat-label {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    .prac-progress-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 16px;
+      padding: 14px 18px;
+      border: 1px solid var(--line);
+      border-top: 0;
+      background: var(--bg-subtle);
+      margin-bottom: 22px;
+    }
+
+    .prac-progress-copy {
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .prac-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .prac-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .prac-actions .btn-line,
+    .prac-actions .btn-reset {
+      padding: 9px 14px;
+      font-size: 13px;
+    }
+
+    .prac-actions .btn-line[aria-pressed='true'] {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #ffffff;
+    }
+
+    .prac-stage {
+      border: 1px solid var(--line);
+    }
+
+    .prac-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 12px;
+      padding: 11px 18px;
+      background: var(--bg-subtle);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .prac-bar-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .prac-theme {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: var(--accent);
+      border: 1px solid rgba(217, 56, 30, 0.35);
+      padding: 2px 8px;
+    }
+
+    .prac-index {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .prac-state {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-muted);
+    }
+
+    .prac-state.is-know {
+      color: var(--ink);
+    }
+
+    .prac-state.is-confuse {
+      color: var(--accent);
+    }
+
+    .prac-progress-track {
+      height: 3px;
+      background: #ececee;
+    }
+
+    .prac-progress-track span {
+      display: block;
+      height: 100%;
+      width: 0%;
+      background: var(--accent);
+      transition: width 0.25s ease;
+    }
+
+    .prac-card {
+      padding: 26px 24px 24px;
+    }
+
+    .prac-question {
+      font-size: clamp(1.02rem, 2vw, 1.22rem);
+      font-weight: 700;
+      line-height: 1.6;
+      letter-spacing: -0.02em;
+      word-break: keep-all;
+      margin-bottom: 18px;
+    }
+
+    .prac-self {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .prac-self-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      padding: 8px 16px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink-secondary);
+      transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .prac-self-btn:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+
+    .prac-self-btn.is-known {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #ffffff;
+    }
+
+    .prac-self-btn.is-confused {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .prac-reveal {
+      width: 100%;
+    }
+
+    .prac-answer {
+      margin-top: 16px;
+      padding: 16px 18px;
+      border: 1px solid var(--line);
+      background: var(--bg-subtle);
+    }
+
+    .prac-answer-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+
+    .prac-answer-body {
+      font-size: 14px;
+      line-height: 1.8;
+      color: var(--ink);
+      white-space: pre-line;
+      word-break: keep-all;
+    }
+
+    .prac-keywords {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px dashed #dcdce0;
+    }
+
+    .prac-keyword-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .prac-keyword {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      padding: 6px 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .prac-keyword:hover {
+      border-color: var(--ink-muted);
+      color: var(--ink);
+    }
+
+    .prac-keyword[aria-pressed='true'] {
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+
+    .prac-keyword[aria-pressed='true']::before {
+      content: '✓ ';
+      color: var(--accent);
+      font-weight: 800;
+    }
+
+    .prac-score {
+      margin-top: 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink-secondary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .prac-nav {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .prac-nav .btn-line:disabled,
+    .prac-nav .btn-solid:disabled {
+      opacity: 0.42;
+      cursor: default;
+    }
+
+    .prac-empty {
+      border: 1px solid var(--line);
+      padding: 30px 20px;
+      text-align: center;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+    }
+
+    /* 나만의 정리노트 */
+    .notes-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 340px) minmax(0, 1fr);
+      gap: 32px;
+      align-items: start;
+    }
+
+    .note-form {
+      border: 1px solid var(--line);
+      padding: 22px;
+      background: var(--bg);
+    }
+
+    .note-form-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .note-form-head h3 {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .note-form-mode {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+    }
+
+    .note-field {
+      display: block;
+      margin-bottom: 14px;
+    }
+
+    .note-field > span {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+    }
+
+    .note-field input[type='text'],
+    .note-field select,
+    .note-field textarea,
+    .notes-search input {
+      width: 100%;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      padding: 10px 12px;
+      font-family: inherit;
+      font-size: 14px;
+      line-height: 1.55;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+      border-radius: 0;
+    }
+
+    .note-field textarea {
+      resize: vertical;
+      min-height: 132px;
+    }
+
+    .note-field input:focus,
+    .note-field select:focus,
+    .note-field textarea:focus,
+    .notes-search input:focus {
+      outline: none;
+      border-color: var(--ink);
+    }
+
+    .note-field input::placeholder,
+    .note-field textarea::placeholder,
+    .notes-search input::placeholder {
+      color: #a8a8ae;
+    }
+
+    .note-form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .note-form-actions .btn-solid,
+    .note-form-actions .btn-line {
+      flex: 1 1 auto;
+      padding: 10px 16px;
+      font-size: 13.5px;
+    }
+
+    .note-form-msg {
+      min-height: 18px;
+      margin-top: 10px;
+      font-size: 12.5px;
+      color: var(--accent);
+      word-break: keep-all;
+    }
+
+    .note-form-msg.is-ok {
+      color: var(--ink-secondary);
+    }
+
+    .note-backup {
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px dashed var(--line);
+    }
+
+    .note-backup-label {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+      margin-bottom: 8px;
+    }
+
+    .note-backup-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .note-backup-actions .btn-line {
+      padding: 8px 12px;
+      font-size: 12.5px;
+      cursor: pointer;
+    }
+
+    .note-backup-hint {
+      margin-top: 8px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      line-height: 1.6;
+      word-break: keep-all;
+    }
+
+    .notes-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .notes-search input {
+      width: 220px;
+      max-width: 100%;
+      padding: 8px 12px;
+      font-size: 13px;
+    }
+
+    .notes-count {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      margin-bottom: 10px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .note-list {
+      list-style: none;
+      border-top: 1px solid var(--line);
+    }
+
+    .note-item {
+      padding: 18px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .note-item-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 7px;
+    }
+
+    .note-item-subject {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: var(--accent);
+      border: 1px solid rgba(217, 56, 30, 0.35);
+      padding: 2px 8px;
+    }
+
+    .note-item-tags {
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+
+    .note-item-title {
+      font-size: 15.5px;
+      font-weight: 800;
+      line-height: 1.5;
+      letter-spacing: -0.02em;
+      word-break: keep-all;
+    }
+
+    .note-item-body {
+      margin-top: 7px;
+      font-size: 13.5px;
+      line-height: 1.75;
+      color: var(--ink-secondary);
+      white-space: pre-line;
+      word-break: keep-all;
+    }
+
+    .note-item-foot {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 12px;
+      margin-top: 12px;
+    }
+
+    .note-item-source {
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+
+    .note-item-source a {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .note-item-actions {
+      display: flex;
+      gap: 6px;
+    }
+
+    .note-item-actions button {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      padding: 5px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .note-item-actions button:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+
+    .notes-empty {
+      border: 1px solid var(--line);
+      border-top: 0;
+      padding: 34px 20px;
+      text-align: center;
+      font-size: 13.5px;
+      line-height: 1.8;
+      color: var(--ink-muted);
+      word-break: keep-all;
+    }
+
+    .notes-empty strong {
+      color: var(--ink-secondary);
+      font-weight: 700;
+    }
+
+    /* 스크랩 공통 */
+    .btn-quiet {
+      background: none;
+      border: 1px solid transparent;
+      padding: 8px 10px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-quiet:hover {
+      color: var(--ink);
+    }
+
+    .btn-quiet.is-saved {
+      color: var(--ink-muted);
+      border-color: var(--line);
+      text-decoration: none;
+    }
+
+    .memo-scrap {
+      display: block;
+      margin-top: 6px;
+      background: none;
+      border: 1px solid transparent;
+      padding: 2px 0;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .memo-scrap:hover {
+      color: var(--ink);
+    }
+
+    .memo-scrap.is-saved {
+      color: var(--ink-muted);
+      text-decoration: none;
+      cursor: default;
+    }
+
+    .quiz-actions-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .scrap-toast {
+      position: fixed;
+      left: 50%;
+      bottom: 28px;
+      transform: translate(-50%, 14px);
+      background: var(--ink);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      padding: 11px 18px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 80;
+      max-width: calc(100% - 40px);
+      text-align: center;
+    }
+
+    .scrap-toast.is-on {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
     /* Study tools — 반응형 */
     .nav-short {
       display: none;
@@ -2026,6 +2668,88 @@
       }
     }
 
+    @media (max-width: 960px) {
+      .notes-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 26px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .header-inner {
+        flex-wrap: nowrap;
+        gap: 10px;
+      }
+
+      .brand {
+        flex: 0 0 auto;
+      }
+
+      .nav-links {
+        flex: 1 1 auto;
+        min-width: 0;
+        overflow-x: auto;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+      }
+
+      .nav-links::-webkit-scrollbar {
+        display: none;
+      }
+
+      .nav-links a {
+        flex: 0 0 auto;
+      }
+
+      .prac-stat {
+        padding: 13px 12px;
+      }
+
+      .prac-stat-value {
+        font-size: 20px;
+      }
+
+      .prac-card {
+        padding: 20px 16px;
+      }
+
+      .prac-bar {
+        padding: 10px 14px;
+      }
+
+      .prac-actions .btn-line,
+      .prac-actions .btn-reset {
+        flex: 1 1 auto;
+      }
+
+      .prac-nav .btn-line,
+      .prac-nav .btn-solid {
+        flex: 1 1 auto;
+        padding: 11px 12px;
+        font-size: 13.5px;
+      }
+
+      .prac-self-btn {
+        flex: 1 1 auto;
+      }
+
+      .note-form {
+        padding: 18px 16px;
+      }
+
+      .notes-search input {
+        width: 100%;
+      }
+
+      .notes-search {
+        width: 100%;
+      }
+
+      .quiz-actions-left {
+        width: 100%;
+      }
+    }
+
     @media (prefers-reduced-motion: reduce) {
       html {
         scroll-behavior: auto;
@@ -2052,6 +2776,8 @@
         <a href="#memo"><span class="nav-long">암기표</span><span class="nav-short">암기</span></a>
         <a href="#quiz"><span class="nav-long">기출 퀴즈</span><span class="nav-short">퀴즈</span></a>
         <a href="#wrongnote"><span class="nav-long">오답 노트</span><span class="nav-short">오답</span></a>
+        <a href="#practical"><span class="nav-long">실기 단답</span><span class="nav-short">실기</span></a>
+        <a href="#my-notes"><span class="nav-long">정리노트</span><span class="nav-short">노트</span></a>
         <a href="#progress" class="optional">진도체크</a>
         <a href="#papers" class="optional">기출자료</a>
         <a href="../" class="optional">홈</a>
@@ -3149,7 +3875,12 @@
               <p class="explain-tip" id="explain-tip"></p>
             </div>
             <div class="quiz-actions">
-              <button type="button" class="btn-line" id="quiz-quit">그만두기</button>
+              <div class="quiz-actions-left">
+                <button type="button" class="btn-line" id="quiz-quit">그만두기</button>
+                <button type="button" class="btn-quiet" id="quiz-scrap" data-label="＋ 내 노트로 스크랩">
+                  ＋ 내 노트로 스크랩
+                </button>
+              </div>
               <button type="button" class="btn-solid" id="quiz-next" hidden>다음 문제</button>
             </div>
           </div>
@@ -3228,12 +3959,235 @@
       </div>
     </section>
 
-    <!-- 07 진도 -->
+    <!-- 07 실기 단답형 -->
+    <section id="practical" class="section" aria-labelledby="practical-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index">07 / PRACTICAL SHORT ANSWER</span>
+            <h2 id="practical-heading" class="section-title">실기 단답형 연습</h2>
+            <p class="section-sub">
+              전기기사 실기(필답형)에서 되풀이해 나오는 단답·약술 24문항입니다. 테마를 골라 차례로 보거나 무작위로
+              섞어 풀고, 정답을 연 뒤 키워드로 내 답안을 스스로 채점하세요. 알아요·헷갈려요 표시는 이 브라우저에
+              저장됩니다.
+            </p>
+          </div>
+          <p class="section-source">단답·약술 <strong id="prac-count">24</strong>문항 · 6개 테마 · 키워드 채점</p>
+        </div>
+
+        <div class="prac-summary">
+          <div class="prac-stat">
+            <span class="prac-stat-value is-known" id="prac-known">0</span>
+            <span class="prac-stat-label">알아요</span>
+          </div>
+          <div class="prac-stat">
+            <span class="prac-stat-value is-confused" id="prac-confused">0</span>
+            <span class="prac-stat-label">헷갈려요</span>
+          </div>
+          <div class="prac-stat">
+            <span class="prac-stat-value" id="prac-unseen">24</span>
+            <span class="prac-stat-label">아직 표시 안 함</span>
+          </div>
+        </div>
+
+        <div class="prac-progress-row">
+          <div
+            class="progress-bar"
+            role="progressbar"
+            aria-labelledby="prac-progress-text"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow="0"
+            id="prac-progress-bar"
+          >
+            <span id="prac-progress-fill"></span>
+          </div>
+          <span class="prac-progress-copy" id="prac-progress-text">0 / 24 표시 완료</span>
+        </div>
+
+        <div class="prac-toolbar">
+          <div class="chip-group" role="group" aria-label="실기 단답 테마 필터" id="prac-filter">
+            <button type="button" class="chip" data-theme="all" aria-pressed="true">전체</button>
+            <button type="button" class="chip" data-theme="substation" aria-pressed="false">수변전설비</button>
+            <button type="button" class="chip" data-theme="lighting" aria-pressed="false">조명설비</button>
+            <button type="button" class="chip" data-theme="sequence" aria-pressed="false">시퀀스·PLC</button>
+            <button type="button" class="chip" data-theme="ground" aria-pressed="false">피뢰·접지</button>
+            <button type="button" class="chip" data-theme="safety" aria-pressed="false">감리·안전</button>
+            <button type="button" class="chip" data-theme="harmonic" aria-pressed="false">고조파·역률</button>
+          </div>
+          <div class="prac-actions">
+            <button type="button" class="btn-line" id="prac-shuffle" aria-pressed="false">무작위 순서</button>
+            <button type="button" class="btn-line" id="prac-confused-only" aria-pressed="false">
+              헷갈려요만 다시 풀기
+            </button>
+            <button type="button" class="btn-reset" id="prac-reset">표시 지우기</button>
+          </div>
+        </div>
+
+        <div class="prac-stage" id="prac-stage">
+          <div class="prac-bar">
+            <div class="prac-bar-left">
+              <span class="prac-theme" id="prac-theme">수변전설비</span>
+              <span class="prac-index" id="prac-index">1 / 24</span>
+            </div>
+            <span class="prac-state" id="prac-state">아직 표시 안 함</span>
+          </div>
+          <div class="prac-progress-track"><span id="prac-step-fill"></span></div>
+          <div class="prac-card">
+            <h3 class="prac-question" id="prac-question">문항을 불러오는 중입니다.</h3>
+
+            <div class="prac-self">
+              <button type="button" class="prac-self-btn" id="prac-know" aria-pressed="false">알아요</button>
+              <button type="button" class="prac-self-btn" id="prac-confuse" aria-pressed="false">헷갈려요</button>
+              <button type="button" class="btn-quiet" id="prac-scrap" data-label="＋ 내 노트로 스크랩">
+                ＋ 내 노트로 스크랩
+              </button>
+            </div>
+
+            <button
+              type="button"
+              class="btn-solid prac-reveal"
+              id="prac-reveal"
+              aria-expanded="false"
+              aria-controls="prac-answer"
+            >
+              정답 · 키워드 보기
+            </button>
+
+            <div class="prac-answer" id="prac-answer" hidden>
+              <div class="prac-answer-head">
+                <span class="explain-label">모범 답안</span>
+                <button type="button" class="btn-quiet" id="prac-hide">접기</button>
+              </div>
+              <p class="prac-answer-body" id="prac-answer-body"></p>
+              <div class="prac-keywords">
+                <span class="explain-label">채점 키워드 · 내 답안에 있던 것만 눌러 확인</span>
+                <div class="prac-keyword-group" id="prac-keywords"></div>
+                <p class="prac-score" id="prac-score">키워드 0 / 0 확인</p>
+              </div>
+              <p class="explain-tip" id="prac-tip"></p>
+            </div>
+
+            <div class="prac-nav">
+              <button type="button" class="btn-line" id="prac-prev">← 이전 문항</button>
+              <button type="button" class="btn-solid" id="prac-next">다음 문항 →</button>
+            </div>
+          </div>
+        </div>
+
+        <p class="prac-empty" id="prac-empty" hidden>조건에 맞는 문항이 없습니다. 다른 테마를 골라 보세요.</p>
+
+        <p class="note-caution">
+          모범 답안은 공개 교재·기출의 채점 기준을 요약한 연습용입니다. 실제 채점은 답안지의 핵심 용어와 계산 과정을
+          기준으로 하니, 키워드는 “내가 이 말을 썼는가”를 확인하는 용도로만 쓰세요.
+        </p>
+      </div>
+    </section>
+
+    <!-- 08 나만의 정리노트 -->
+    <section id="my-notes" class="section" aria-labelledby="mynotes-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index">08 / MY NOTES</span>
+            <h2 id="mynotes-heading" class="section-title">나만의 정리노트 · 개념 스크랩</h2>
+            <p class="section-sub">
+              직접 쓴 메모와 04 암기표·05 기출 퀴즈·06 오답 노트·07 실기 단답형에서 스크랩한 개념·문제를 한곳에
+              모읍니다. 이 브라우저(localStorage)에 저장되고, JSON으로 내보내 다른 기기로 옮기거나 지우기 전에
+              백업할 수 있습니다.
+            </p>
+          </div>
+          <p class="section-source">내 노트 <strong id="note-total">0</strong>개 · 이 브라우저 저장</p>
+        </div>
+
+        <div class="notes-layout">
+          <form class="note-form" id="note-form" novalidate>
+            <div class="note-form-head">
+              <h3 id="note-form-title">새 노트</h3>
+              <span class="note-form-mode" id="note-form-mode">직접 쓰기</span>
+            </div>
+
+            <label class="note-field">
+              <span>제목</span>
+              <input type="text" id="note-title" maxlength="90" placeholder="예: 변압기 용량 결정 4요소" />
+            </label>
+
+            <label class="note-field">
+              <span>과목</span>
+              <select id="note-subject">
+                <option value="practical">실기 단답</option>
+                <option value="mag">전기자기학</option>
+                <option value="power">전력공학</option>
+                <option value="machine">전기기기</option>
+                <option value="circuit">회로·제어</option>
+                <option value="kec">기술기준</option>
+                <option value="etc">기타</option>
+              </select>
+            </label>
+
+            <label class="note-field">
+              <span>태그 (선택)</span>
+              <input type="text" id="note-tags" placeholder="쉼표로 구분 · 예: 수변전, 계산" />
+            </label>
+
+            <label class="note-field">
+              <span>본문</span>
+              <textarea id="note-body" rows="7" placeholder="공식, 틀린 이유, 암기 문장 등 자유롭게 적어 두세요."></textarea>
+            </label>
+
+            <div class="note-form-actions">
+              <button type="submit" class="btn-solid" id="note-save">노트 저장</button>
+              <button type="button" class="btn-line" id="note-cancel" hidden>수정 취소</button>
+            </div>
+            <p class="note-form-msg" id="note-msg" aria-live="polite"></p>
+
+            <div class="note-backup">
+              <span class="note-backup-label">백업 · 복원</span>
+              <div class="note-backup-actions">
+                <button type="button" class="btn-line" id="note-export">JSON 내보내기</button>
+                <label class="btn-line note-import">
+                  JSON 가져오기
+                  <input type="file" id="note-import" accept="application/json,.json" hidden />
+                </label>
+              </div>
+              <p class="note-backup-hint">브라우저를 바꾸거나 기록을 지우기 전에 내보내 두세요.</p>
+            </div>
+          </form>
+
+          <div class="notes-panel">
+            <div class="notes-toolbar">
+              <div class="chip-group" role="group" aria-label="정리노트 과목 필터" id="note-filter">
+                <button type="button" class="chip" data-note-subject="all" aria-pressed="true">전체</button>
+                <button type="button" class="chip" data-note-subject="practical" aria-pressed="false">실기 단답</button>
+                <button type="button" class="chip" data-note-subject="power" aria-pressed="false">전력공학</button>
+                <button type="button" class="chip" data-note-subject="mag" aria-pressed="false">전기자기학</button>
+                <button type="button" class="chip" data-note-subject="machine" aria-pressed="false">전기기기</button>
+                <button type="button" class="chip" data-note-subject="circuit" aria-pressed="false">회로·제어</button>
+                <button type="button" class="chip" data-note-subject="kec" aria-pressed="false">기술기준</button>
+                <button type="button" class="chip" data-note-subject="etc" aria-pressed="false">기타</button>
+              </div>
+              <div class="notes-search">
+                <input type="search" id="note-search" placeholder="제목·본문·태그 검색" aria-label="정리노트 검색" />
+              </div>
+            </div>
+
+            <p class="notes-count" id="note-count">0개</p>
+            <ul class="note-list" id="note-list"></ul>
+            <p class="notes-empty" id="note-empty">
+              아직 저장한 노트가 없습니다. 왼쪽에서 직접 쓰거나, <a href="#practical" style="text-decoration: underline">07 실기 단답형</a>·
+              <a href="#quiz" style="text-decoration: underline">05 기출 퀴즈</a>에서 <strong>＋ 내 노트로 스크랩</strong>을 눌러 보세요.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09 진도 -->
     <section id="progress" class="section" aria-labelledby="progress-heading">
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-index">07 / PROGRESS</span>
+            <span class="section-index">09 / PROGRESS</span>
             <h2 id="progress-heading" class="section-title">진도 체크리스트</h2>
             <p class="section-sub">
               체크한 내용은 이 브라우저에만 저장됩니다(localStorage). 다른 기기나 시크릿 창에서는 따로 기록됩니다.
@@ -3360,12 +4314,12 @@
       </div>
     </section>
 
-    <!-- 08 기출 -->
+    <!-- 10 기출 -->
     <section id="papers" class="section" aria-labelledby="papers-heading">
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-index">08 / PAPERS &amp; LINKS</span>
+            <span class="section-index">10 / PAPERS &amp; LINKS</span>
             <h2 id="papers-heading" class="section-title">기출문제 연습 · 공단 자료</h2>
             <p class="section-sub">
               필기는 문제은행식 CBT라서, 기출을 반복해 40점 아래로 떨어지는 과목을 없애는 것이 핵심입니다.
@@ -3472,9 +4426,13 @@
         <a href="#notes">공식노트</a>
         <a href="#memo">암기표</a>
         <a href="#quiz">기출 퀴즈</a>
+        <a href="#practical">실기 단답</a>
+        <a href="#my-notes">정리노트</a>
       </span>
     </div>
   </footer>
+
+  <div class="scrap-toast" id="scrap-toast" role="status" aria-live="polite"></div>
 
   <script>
     // ---- D-day: 다음 시험 일정까지 남은 날 ----
@@ -4286,7 +5244,7 @@
       }
 
       /* ---------- 저장소 ---------- */
-      var store = { wrong: {}, bookmarks: {}, memo: {}, resolved: 0 };
+      var store = { wrong: {}, bookmarks: {}, memo: {}, practical: {}, notes: [], resolved: 0 };
 
       try {
         var saved = JSON.parse(localStorage.getItem(STORE_KEY) || 'null');
@@ -4294,6 +5252,8 @@
           store.wrong = saved.wrong && typeof saved.wrong === 'object' ? saved.wrong : {};
           store.bookmarks = saved.bookmarks && typeof saved.bookmarks === 'object' ? saved.bookmarks : {};
           store.memo = saved.memo && typeof saved.memo === 'object' ? saved.memo : {};
+          store.practical = saved.practical && typeof saved.practical === 'object' ? saved.practical : {};
+          store.notes = Array.isArray(saved.notes) ? saved.notes : [];
           store.resolved = typeof saved.resolved === 'number' ? saved.resolved : 0;
         }
       } catch (err) {
@@ -4496,6 +5456,7 @@
         });
 
         syncStar();
+        syncQuizScrap();
       }
 
       function pickAnswer(i) {
@@ -4834,6 +5795,19 @@
           });
           actions.appendChild(retry);
 
+          var scrapBtn = document.createElement('button');
+          scrapBtn.type = 'button';
+          if (findScrap('quiz:' + q.id)) {
+            scrapBtn.textContent = '✓ 정리노트에 저장됨';
+            scrapBtn.classList.add('is-saved');
+          } else {
+            scrapBtn.textContent = '＋ 내 노트로';
+          }
+          scrapBtn.addEventListener('click', function () {
+            scrapQuestion(q, scrapBtn, '06 오답 노트');
+          });
+          actions.appendChild(scrapBtn);
+
           li.appendChild(actions);
           wui.list.appendChild(li);
         });
@@ -4975,6 +5949,16 @@
             }
           });
           checkCell.appendChild(btn);
+
+          var scrap = document.createElement('button');
+          scrap.type = 'button';
+          scrap.className = 'memo-scrap';
+          scrap.textContent = findScrap('memo:' + m.id) ? '✓ 정리노트에 저장됨' : '＋ 내 노트로';
+          if (findScrap('memo:' + m.id)) scrap.classList.add('is-saved');
+          scrap.setAttribute('aria-label', m.title + ' 내 정리노트로 스크랩');
+          scrap.addEventListener('click', function () { scrapMemo(m, scrap); });
+          checkCell.appendChild(scrap);
+
           li.appendChild(checkCell);
 
           mui.list.appendChild(li);
@@ -5004,6 +5988,1016 @@
         });
 
         renderMemo();
+      }
+
+      /* ==========================================================
+         실기 단답형 연습 (07)
+         ========================================================== */
+      var THEMES = [
+        { key: 'substation', name: '수변전설비' },
+        { key: 'lighting', name: '조명설비' },
+        { key: 'sequence', name: '시퀀스·PLC' },
+        { key: 'ground', name: '피뢰·접지' },
+        { key: 'safety', name: '감리·안전' },
+        { key: 'harmonic', name: '고조파·역률' }
+      ];
+
+      var THEME_NAME = {};
+      THEMES.forEach(function (t) {
+        THEME_NAME[t.key] = t.name;
+      });
+
+      // 공개 교재·기출의 빈출 단답·약술 유형을 재구성한 연습용 24문항
+      var PRACTICAL = [
+        {
+          id: 'prac-sub-1',
+          theme: 'substation',
+          q: '수변전 설비의 구성 요소를 수전점에서 부하 측으로 순서대로 5가지만 쓰시오.',
+          answer:
+            '① 인입선(수전선로) → ② 수전용 차단기(CB) → ③ 계기용 변성기(CT·PT, MOF) → ④ 주변압기 → ⑤ 배전반(배전용 차단기) → 부하',
+          keywords: ['인입선', '수전용 차단기', '계기용 변성기', '변압기', '배전반'],
+          tip:
+            '구성 순서를 쓴 뒤 각 설비의 역할을 한 줄씩 묻는 방식이 많습니다. 차단기 → 변성기 → 변압기 순서를 뒤집지 마세요.'
+        },
+        {
+          id: 'prac-sub-2',
+          theme: 'substation',
+          q: '변압기 용량을 결정할 때 고려할 사항 4가지를 쓰시오.',
+          answer:
+            '① 부하 설비 용량과 수용률 ② 부하의 역률 ③ 장래 부하 증가(증설 예정) ④ 전압 변동률과 손실(효율)\n부하의 종류·가동률, 부하율을 함께 보는 경우도 있습니다.',
+          keywords: ['수용률', '역률', '장래', '전압 변동률', '손실'],
+          tip:
+            '“수용률·역률·장래 증설·손실” 네 단어로 외우면 답안지에서 빠뜨리지 않습니다. 계산 문제는 이 네 가지 중 역률과 손실로 이어집니다.'
+        },
+        {
+          id: 'prac-sub-3',
+          theme: 'substation',
+          q: '전력용 콘덴서를 설치하면 얻는 효과 4가지를 쓰시오.',
+          answer:
+            '① 역률 개선 ② 선로 전류가 줄어 전력 손실 경감 ③ 전압 강하 경감 ④ 변압기·발전기 등 설비 용량의 여유 확보와 전기요금 경감',
+          keywords: ['역률', '전력 손실', '전압 강하', '설비 용량'],
+          tip:
+            '역률 개선 → 전류 감소 → 손실·전압 강하 감소 순서로 이어서 쓰면 약술형에서도 막히지 않습니다.'
+        },
+        {
+          id: 'prac-sub-4',
+          theme: 'substation',
+          q: 'MOF(계기용 변성기)의 역할을 설명하고, 무엇으로 구성되는지 쓰시오.',
+          answer:
+            '고전압·대전류 회로의 전압과 전류를 계기·계전기가 다룰 수 있는 저전압·소전류로 변성해 공급하는 설비입니다. PT(계기용 변압기)와 CT(계기용 변류기)를 하나의 함에 조합해 만들며, 전력량 계량과 보호 계전에 함께 씁니다.',
+          keywords: ['변성', 'PT', 'CT', '계량', '보호'],
+          tip:
+            '“변성해서 계기에 준다”가 핵심입니다. CT 2차는 절대 개로하지 않는다는 주의사항도 함께 물어요.'
+        },
+        {
+          id: 'prac-light-1',
+          theme: 'lighting',
+          q: '조명 설계의 일반적인 순서를 5단계로 쓰시오.',
+          answer:
+            '① 용도에 맞는 목표 조도 결정 ② 조명 방식 결정 ③ 광원과 조명 기구 선정 ④ 등기구 배치 결정 ⑤ 조도 계산(광속법)과 검토·보정',
+          keywords: ['목표 조도', '조명 방식', '광원', '배치', '조도 계산'],
+          tip: '설계 순서는 “무엇을 밝힐까 → 어떻게 → 무엇으로 → 어디에 → 얼마나”로 이어서 외우면 됩니다.'
+        },
+        {
+          id: 'prac-light-2',
+          theme: 'lighting',
+          q: '광속법(루멘법)으로 평균 조도를 구하는 식을 쓰고, 각 기호의 뜻을 밝히시오.',
+          answer:
+            'E = (F × N × U) / (A × D)\nE 평균 조도[lx], F 광원 1개의 광속[lm], N 등기구(광원) 수, U 조명률, A 실내 면적[m²], D 감광보상률(보수율)',
+          keywords: ['F', 'N', 'U', 'A', '감광보상률'],
+          tip:
+            '분모에 감광보상률을 나누는 것을 잊지 마세요. 조명률은 방의 반사율과 실지수로 정해집니다.'
+        },
+        {
+          id: 'prac-light-3',
+          theme: 'lighting',
+          q: 'LED 조명의 장점 3가지와 단점 1가지를 쓰시오.',
+          answer:
+            '장점 — ① 광효율이 높아 같은 밝기에 전력이 적게 든다 ② 수명이 길다(약 25,000~50,000시간) ③ 수은을 쓰지 않아 친환경적이고 점등이 즉시 되며 디밍·색온도 조절이 쉽다.\n단점 — 초기 설치비가 비싸고, 발열(방열) 대책과 눈부심·색 편차 관리가 필요하다.',
+          keywords: ['광효율', '장수명', '무수은', '방열', '가격'],
+          tip: '장점만 묻다가 단점을 한 가지 덧붙이게 하는 추세입니다. 방열과 초기 비용 두 가지를 기억해 두세요.'
+        },
+        {
+          id: 'prac-light-4',
+          theme: 'lighting',
+          q: '실내 조명 방식을 배광(빛의 방향)에 따라 분류하고, 각각을 한 줄로 설명하시오.',
+          answer:
+            '① 직접조명 — 빛의 90% 이상을 아래로 ② 반직접조명 — 60~90%를 아래로 ③ 전반확산조명 — 위아래로 고르게 ④ 반간접조명 — 60~90%를 위로 ⑤ 간접조명 — 90% 이상을 위로 올려 천장·벽에 반사시킴',
+          keywords: ['직접조명', '반직접', '전반확산', '반간접', '간접조명'],
+          tip:
+            '직접·반직접·전반확산·반간접·간접 다섯 개의 비율(90%·60~90%·고르게)을 함께 묻습니다. 작업면 조도가 필요한 곳은 직접조명입니다.'
+        },
+        {
+          id: 'prac-seq-1',
+          theme: 'sequence',
+          q: '자기유지 회로의 목적과 구성을 설명하시오.',
+          answer:
+            '누름버튼에서 손을 떼도 계속 동작을 유지시키는 회로입니다. 릴레이 코일과 병렬로 릴레이의 a접점을 접속해, 한 번 여자되면 그 접점을 통해 코일 전류가 계속 흐르게 하고 정지 버튼은 b접점으로 직렬에 넣습니다.',
+          keywords: ['손을 떼도', 'a접점', '병렬', 'b접점'],
+          tip: '시퀀스 도면 문제에서 가장 먼저 그리는 회로입니다. “a접점을 코일과 병렬”이라는 말로 답안을 마무리하세요.'
+        },
+        {
+          id: 'prac-seq-2',
+          theme: 'sequence',
+          q: '인터록(interlock) 회로의 목적과 대표적인 예를 쓰시오.',
+          answer:
+            '두 개 이상의 동작이 동시에 일어나면 안 되는 경우, 한쪽이 동작하면 다른 쪽 회로를 b접점으로 끊어 동작을 막는 회로입니다. 대표적으로 전동기 정역 운전에서 정회전·역회전 접촉기가 동시에 붙지 않게 하는 경우입니다.',
+          keywords: ['동시 동작', 'b접점', '정역 운전'],
+          tip: '상대 접촉기의 b접점을 자기 코일 회로에 넣는다는 것을 그림으로 그릴 수 있어야 합니다.'
+        },
+        {
+          id: 'prac-seq-3',
+          theme: 'sequence',
+          q: 'a접점과 b접점의 동작 차이를 설명하시오.',
+          answer:
+            'a접점(메이크 접점)은 코일에 전류가 흘러 여자되면 닫히고, b접점(브레이크 접점)은 여자되면 열립니다. 무여자 상태에서는 a접점이 열려 있고 b접점이 닫혀 있습니다.',
+          keywords: ['메이크', '브레이크', '여자', '무여자'],
+          tip: '용어 세트로 외우세요. a = 메이크 = 여자되면 닫힘, b = 브레이크 = 여자되면 열림.'
+        },
+        {
+          id: 'prac-seq-4',
+          theme: 'sequence',
+          q: 'PLC(프로그래머블 컨트롤러)를 릴레이 시퀀스와 비교했을 때의 장점 3가지를 쓰시오.',
+          answer:
+            '① 배선을 바꾸지 않고 프로그램만 고쳐 제어 내용을 바꿀 수 있다 ② 접점이 없어 신뢰성이 높고 수명이 길다 ③ 소형이며 고속 처리·연산이 가능하고 고장 진단과 유지보수가 쉽다.',
+          keywords: ['프로그램', '신뢰성', '소형', '유지보수'],
+          tip: '“배선 변경 없이 프로그램 수정”이 첫 번째 답안입니다. 무접점·고속·소형을 뒤에 붙이면 됩니다.'
+        },
+        {
+          id: 'prac-gnd-1',
+          theme: 'ground',
+          q: '피뢰기의 목적과 대표적인 종류를 쓰시오.',
+          answer:
+            '뇌서지나 개폐서지 같은 이상 전압이 전기설비에 침입할 때 이를 방전시켜 기기의 절연을 보호하는 것이 목적입니다. 종류로는 갭식(저항 분로형), 클리핑형, 산화아연(ZnO)형 등이 있습니다.',
+          keywords: ['이상 전압', '방전', '절연 보호', 'ZnO'],
+          tip: '“방전시켜 절연을 보호”가 핵심입니다. ZnO 피뢰기가 제한전압이 낮아 현재 주력이라는 점도 함께 기억하세요.'
+        },
+        {
+          id: 'prac-gnd-2',
+          theme: 'ground',
+          q: 'KEC에서 분류하는 접지의 종류 4가지를 쓰시오.',
+          answer:
+            '① 계통접지 ② 기기접지(전기기기 외함 등) ③ 피뢰시스템 접지 ④ 정전기 및 노이즈 접지\n이 밖에 기능접지가 있습니다.',
+          keywords: ['계통접지', '기기접지', '피뢰시스템', '기능접지'],
+          tip: '옛 접지공사 명칭(제1·2·3종, 특별제3종)이 아니라 KEC의 분류로 물으면 이 네 가지입니다.'
+        },
+        {
+          id: 'prac-gnd-3',
+          theme: 'ground',
+          q: '접지 저항을 측정하는 방법 2가지를 쓰고, 각각의 특징을 한 줄로 설명하시오.',
+          answer:
+            '① 전위차계법(3전극법, 콜라우시 브리지법) — 접지극과 전위·전류 보조 전극을 일직선으로 충분히(보통 10m 이상) 띄워 측정하며 가장 널리 씁니다 ② 2전극법 — 수도관·건물 철골처럼 이미 접지된 금속체를 이용해 간이로 측정합니다.',
+          keywords: ['전위차계', '3전극', '2전극', '보조 전극'],
+          tip: '보조 전극 간격이 좁으면 저항이 크게 나옵니다. “일직선으로 충분히 띄운다”까지 쓰면 좋습니다.'
+        },
+        {
+          id: 'prac-gnd-4',
+          theme: 'ground',
+          q: '등전위 본딩(등전위 접지)의 목적과 시행 장소를 쓰시오.',
+          answer:
+            '설비의 금속제 부분끼리 도체로 연결해 서로 다른 전위차가 생기지 않게 함으로써 감전, 스파크에 의한 화재, 기기 손상을 막는 것이 목적입니다. 욕실·샤워실, 수영장, 보일러실, 정보통신 설비실 등 물기와 금속체가 많은 곳에서 시행합니다.',
+          keywords: ['전위차', '감전', '금속제', '욕실'],
+          tip: '“전위차를 없앤다”가 첫 문장입니다. 시행 장소는 물기 있는 곳으로 묶어 외우세요.'
+        },
+        {
+          id: 'prac-safe-1',
+          theme: 'safety',
+          q: '전기공사 감리원이 공사 중 전력시설물의 안전성을 확인하기 위해 점검해야 할 사항 4가지를 쓰시오.',
+          answer:
+            '① 설계도서대로 시공되는지 확인 ② 사용 자재의 규격·품질 적합성 확인 ③ 은폐 부분의 시공 상태 확인 ④ 시험·검사와 시운전 입회 및 결과 확인\n이 밖에 안전관리 계획의 이행 여부를 확인합니다.',
+          keywords: ['설계도서', '자재', '은폐', '시운전'],
+          tip: '감리 문제는 “도서·자재·시공·시험” 네 단어로 답안을 구성하면 빠지지 않습니다.'
+        },
+        {
+          id: 'prac-safe-2',
+          theme: 'safety',
+          q: '정전 작업 시 감전 방지를 위해 지켜야 할 순서를 쓰시오.',
+          answer:
+            '① 개폐기로 전원 차단 ② 잠금장치와 작업 표지판 설치 ③ 검전기로 무전압 확인 ④ 접지(단락 접지) 시행 ⑤ 절연용 보호구 착용 후 작업',
+          keywords: ['전원 차단', '잠금', '검전', '접지'],
+          tip: '차단 → 잠금·표시 → 검전 → 접지 순서입니다. 검전 없이 접지하지 않는다는 점이 배점 포인트입니다.'
+        },
+        {
+          id: 'prac-safe-3',
+          theme: 'safety',
+          q: '전기안전관리자의 업무 4가지를 쓰시오.',
+          answer:
+            '① 전기설비의 점검·운전·보수 및 안전 관리 ② 전기설비 이상 발견 시 응급조치와 보고 ③ 안전관리 규정의 작성·운영 ④ 종사자에 대한 안전 교육과 감독',
+          keywords: ['점검', '보수', '응급조치', '안전 교육'],
+          tip: '“점검·보수”와 “응급조치”는 반드시 넣어야 합니다. 선임 대상(자가용 500kW 이상 등)과 함께 나오는 경우가 많습니다.'
+        },
+        {
+          id: 'prac-safe-4',
+          theme: 'safety',
+          q: '감전 사고자를 발견했을 때의 응급조치 순서를 쓰시오.',
+          answer:
+            '① 가능한 한 빨리 전원 차단 ② 절연물을 이용해 감전자와 전로를 분리(맨손 접촉 금지) ③ 119에 신고하고 의식 확인 ④ 호흡·맥박이 없으면 즉시 심폐소생술 ⑤ 가능한 빨리 의료기관으로 이송',
+          keywords: ['전원 차단', '절연', '119', '심폐소생술'],
+          tip: '“전원 차단이 먼저”를 답안 첫 줄에 씁니다. 구조자가 2차 감전되는 사고가 실제로 가장 많습니다.'
+        },
+        {
+          id: 'prac-har-1',
+          theme: 'harmonic',
+          q: '고조파가 발생하는 원인과 대표적인 억제 대책을 쓰시오.',
+          answer:
+            '원인 — 정류기, 인버터·컨버터, UPS, 전자식 안정기처럼 전류 파형이 정현파가 아닌 비선형 부하입니다.\n대책 — 직렬 리액터·수동/능동 필터 설치, 다펄스 정류 방식 채택, 부하 분산과 전용 변압기 사용',
+          keywords: ['비선형 부하', '정류기', '필터', '리액터', '다펄스'],
+          tip: '원인과 대책을 나눠 쓰라는 문제가 많습니다. 대책은 “리액터·필터·다펄스” 세 가지로 정리하세요.'
+        },
+        {
+          id: 'prac-har-2',
+          theme: 'harmonic',
+          q: '역률을 정의하는 식을 쓰고, 역률이 낮아지는 원인을 설명하시오.',
+          answer:
+            '역률 = 유효전력 / 피상전력 = P / (V·I) = cosθ 입니다. 유도전동기·변압기처럼 지상 무효전력을 쓰는 유도성 부하가 많거나, 전동기를 경부하·공회전 상태로 오래 돌리면 역률이 낮아집니다.',
+          keywords: ['유효전력', '피상전력', 'cosθ', '유도성 부하', '경부하'],
+          tip: '식과 원인을 한 문제에서 같이 묻습니다. “지상 무효전력”이라는 표현을 꼭 넣으세요.'
+        },
+        {
+          id: 'prac-har-3',
+          theme: 'harmonic',
+          q: '유효전력 P[kW], 개선 전 역률 cosθ₁, 개선 후 역률 cosθ₂일 때 필요한 콘덴서 용량 Qc를 구하는 식을 쓰시오.',
+          answer:
+            'Qc = P (tanθ₁ − tanθ₂) [kvar]\ntanθ = sinθ / cosθ = √(1 − cos²θ) / cosθ 로 계산합니다.',
+          keywords: ['P', 'tanθ₁', 'tanθ₂', 'kvar'],
+          tip: '계산 문제로 나오면 표에 sinθ를 줍니다. P가 kW이면 Qc도 kvar로 바로 나옵니다.'
+        },
+        {
+          id: 'prac-har-4',
+          theme: 'harmonic',
+          q: '고조파가 전력 설비에 미치는 영향을 3가지만 쓰시오.',
+          answer:
+            '① 변압기·전동기의 과열과 소음·진동 ② 전력용 콘덴서의 과열·소손 ③ 계전기·자동제어 장치의 오동작 ④ 통신선 유도 장해\n삼상 4선식에서는 3고조파가 중성선에 겹쳐 과전류가 흐를 수 있습니다.',
+          keywords: ['과열', '오동작', '통신선', '중성선'],
+          tip: '영향은 “기기 과열 · 오동작 · 유도 장해”로 묶고, 콘덴서 소손을 하나 더 붙이면 3가지가 됩니다.'
+        }
+      ];
+
+      var pracEl = document.getElementById('practical');
+      var pui = null;
+      var pracState = { filter: 'all', confusedOnly: false, shuffled: false, list: [], pos: 0, revealed: false, marks: {} };
+
+      function pracPool() {
+        if (pracState.confusedOnly) {
+          return PRACTICAL.filter(function (q) {
+            return store.practical[q.id] === 'confuse';
+          });
+        }
+        return PRACTICAL.filter(function (q) {
+          return pracState.filter === 'all' || q.theme === pracState.filter;
+        });
+      }
+
+      function buildPracList(keepIndex) {
+        var pool = pracPool();
+        pracState.list = pracState.shuffled ? shuffle(pool) : pool.slice();
+        if (!keepIndex) {
+          pracState.pos = 0;
+          pracState.revealed = false;
+        }
+        if (pracState.pos >= pracState.list.length) pracState.pos = Math.max(0, pracState.list.length - 1);
+      }
+
+      function pracStats() {
+        var known = 0;
+        var confused = 0;
+        PRACTICAL.forEach(function (q) {
+          if (store.practical[q.id] === 'know') known += 1;
+          else if (store.practical[q.id] === 'confuse') confused += 1;
+        });
+        return { known: known, confused: confused, unseen: PRACTICAL.length - known - confused };
+      }
+
+      function renderPracStats() {
+        if (!pui) return;
+        var s = pracStats();
+        var done = s.known + s.confused;
+        var pct = PRACTICAL.length ? Math.round((done / PRACTICAL.length) * 100) : 0;
+        pui.known.textContent = String(s.known);
+        pui.confused.textContent = String(s.confused);
+        pui.unseen.textContent = String(s.unseen);
+        pui.progressText.textContent = done + ' / ' + PRACTICAL.length + ' 표시 완료';
+        pui.progressFill.style.width = pct + '%';
+        pui.progressBar.setAttribute('aria-valuenow', String(pct));
+      }
+
+      function updatePracScore(q) {
+        if (!pui) return;
+        var arr = pracState.marks[q.id] || [];
+        var done = 0;
+        q.keywords.forEach(function (_, i) {
+          if (arr[i]) done += 1;
+        });
+        var text = '키워드 ' + done + ' / ' + q.keywords.length + ' 확인';
+        if (q.keywords.length && done === q.keywords.length) text += ' · 답안에 다 들어갔습니다';
+        pui.score.textContent = text;
+      }
+
+      function renderPractical() {
+        if (!pui) return;
+        renderPracStats();
+
+        var q = pracState.list[pracState.pos];
+        var hasList = !!q;
+        pui.stage.hidden = !hasList;
+        pui.empty.hidden = hasList;
+        pui.empty.textContent = pracState.confusedOnly
+          ? '헷갈려요로 표시한 문항이 더 없습니다. 알아요로 정리한 문항은 이 목록에서 빠집니다.'
+          : '조건에 맞는 문항이 없습니다. 다른 테마를 골라 보세요.';
+        if (!hasList) return;
+
+        pui.theme.textContent = THEME_NAME[q.theme] || '';
+        pui.index.textContent = pracState.pos + 1 + ' / ' + pracState.list.length;
+        pui.stepFill.style.width = ((pracState.pos + 1) / pracState.list.length) * 100 + '%';
+        pui.question.textContent = q.q;
+
+        var mark = store.practical[q.id];
+        pui.state.textContent = mark === 'know' ? '알아요' : mark === 'confuse' ? '헷갈려요' : '아직 표시 안 함';
+        pui.state.className = 'prac-state' + (mark ? ' is-' + mark : '');
+        pui.know.classList.toggle('is-known', mark === 'know');
+        pui.confuse.classList.toggle('is-confused', mark === 'confuse');
+        pui.know.setAttribute('aria-pressed', mark === 'know' ? 'true' : 'false');
+        pui.confuse.setAttribute('aria-pressed', mark === 'confuse' ? 'true' : 'false');
+
+        pui.prev.disabled = pracState.pos === 0;
+        pui.next.disabled = pracState.pos === pracState.list.length - 1;
+
+        setScrapBtn(pui.scrap, !!findScrap('prac:' + q.id));
+
+        pui.answer.hidden = !pracState.revealed;
+        pui.reveal.setAttribute('aria-expanded', pracState.revealed ? 'true' : 'false');
+        pui.reveal.textContent = pracState.revealed ? '정답 접기' : '정답 · 키워드 보기';
+        pui.answerBody.textContent = q.answer;
+        pui.tip.textContent = q.tip || '';
+        pui.tip.hidden = !q.tip;
+
+        var checked = pracState.marks[q.id] || [];
+        pui.keywords.innerHTML = '';
+        q.keywords.forEach(function (kw, i) {
+          var chip = document.createElement('button');
+          chip.type = 'button';
+          chip.className = 'prac-keyword';
+          chip.textContent = kw;
+          chip.setAttribute('aria-pressed', checked[i] ? 'true' : 'false');
+          chip.addEventListener('click', function () {
+            var arr = pracState.marks[q.id] || [];
+            arr[i] = !arr[i];
+            pracState.marks[q.id] = arr;
+            chip.setAttribute('aria-pressed', arr[i] ? 'true' : 'false');
+            updatePracScore(q);
+          });
+          pui.keywords.appendChild(chip);
+        });
+        updatePracScore(q);
+      }
+
+      function markPractical(kind) {
+        var q = pracState.list[pracState.pos];
+        if (!q) return;
+        if (store.practical[q.id] === kind) delete store.practical[q.id];
+        else store.practical[q.id] = kind;
+        save();
+        if (pracState.confusedOnly) buildPracList(true);
+        renderPractical();
+      }
+
+      function togglePracReveal() {
+        pracState.revealed = !pracState.revealed;
+        renderPractical();
+        if (pracState.revealed && pui && pui.answer.scrollIntoView) {
+          pui.answer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+      }
+
+      function movePrac(step) {
+        if (!pracState.list.length) return;
+        var next = pracState.pos + step;
+        if (next < 0 || next >= pracState.list.length) return;
+        pracState.pos = next;
+        pracState.revealed = false;
+        renderPractical();
+        if (pui.stage.scrollIntoView) pui.stage.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+
+      if (pracEl) {
+        pui = {
+          count: document.getElementById('prac-count'),
+          known: document.getElementById('prac-known'),
+          confused: document.getElementById('prac-confused'),
+          unseen: document.getElementById('prac-unseen'),
+          progressBar: document.getElementById('prac-progress-bar'),
+          progressFill: document.getElementById('prac-progress-fill'),
+          progressText: document.getElementById('prac-progress-text'),
+          filter: document.getElementById('prac-filter'),
+          shuffleBtn: document.getElementById('prac-shuffle'),
+          confusedOnly: document.getElementById('prac-confused-only'),
+          reset: document.getElementById('prac-reset'),
+          stage: document.getElementById('prac-stage'),
+          theme: document.getElementById('prac-theme'),
+          index: document.getElementById('prac-index'),
+          state: document.getElementById('prac-state'),
+          stepFill: document.getElementById('prac-step-fill'),
+          question: document.getElementById('prac-question'),
+          know: document.getElementById('prac-know'),
+          confuse: document.getElementById('prac-confuse'),
+          scrap: document.getElementById('prac-scrap'),
+          reveal: document.getElementById('prac-reveal'),
+          answer: document.getElementById('prac-answer'),
+          answerBody: document.getElementById('prac-answer-body'),
+          hide: document.getElementById('prac-hide'),
+          keywords: document.getElementById('prac-keywords'),
+          score: document.getElementById('prac-score'),
+          tip: document.getElementById('prac-tip'),
+          prev: document.getElementById('prac-prev'),
+          next: document.getElementById('prac-next'),
+          empty: document.getElementById('prac-empty')
+        };
+
+        if (pui.count) pui.count.textContent = String(PRACTICAL.length);
+
+        bindChips(pui.filter, 'data-theme', function (v) {
+          pracState.filter = v;
+          pracState.confusedOnly = false;
+          pui.confusedOnly.setAttribute('aria-pressed', 'false');
+          buildPracList();
+          renderPractical();
+        });
+
+        pui.know.addEventListener('click', function () { markPractical('know'); });
+        pui.confuse.addEventListener('click', function () { markPractical('confuse'); });
+        pui.reveal.addEventListener('click', togglePracReveal);
+        pui.hide.addEventListener('click', function () {
+          pracState.revealed = false;
+          renderPractical();
+        });
+        pui.prev.addEventListener('click', function () { movePrac(-1); });
+        pui.next.addEventListener('click', function () { movePrac(1); });
+
+        pui.shuffleBtn.addEventListener('click', function () {
+          pracState.shuffled = !pracState.shuffled;
+          pui.shuffleBtn.setAttribute('aria-pressed', pracState.shuffled ? 'true' : 'false');
+          pui.shuffleBtn.textContent = pracState.shuffled ? '무작위 순서 켜짐' : '무작위 순서';
+          buildPracList();
+          renderPractical();
+        });
+
+        pui.confusedOnly.addEventListener('click', function () {
+          var target = !pracState.confusedOnly;
+          if (target && pracStats().confused === 0) {
+            toast('아직 헷갈려요로 표시한 문항이 없습니다');
+            return;
+          }
+          pracState.confusedOnly = target;
+          pui.confusedOnly.setAttribute('aria-pressed', target ? 'true' : 'false');
+          pui.confusedOnly.textContent = target ? '헷갈려요만 보는 중' : '헷갈려요만 다시 풀기';
+          buildPracList();
+          renderPractical();
+        });
+
+        pui.reset.addEventListener('click', function () {
+          if (!window.confirm('실기 단답형의 알아요·헷갈려요 표시를 모두 지울까요?')) return;
+          store.practical = {};
+          save();
+          pracState.confusedOnly = false;
+          pui.confusedOnly.setAttribute('aria-pressed', 'false');
+          pui.confusedOnly.textContent = '헷갈려요만 다시 풀기';
+          buildPracList();
+          renderPractical();
+        });
+
+        pui.scrap.addEventListener('click', function () {
+          var q = pracState.list[pracState.pos];
+          if (!q) return;
+          var body = '모범 답안\n' + q.answer;
+          if (q.keywords && q.keywords.length) body += '\n\n키워드: ' + q.keywords.join(', ');
+          if (q.tip) body += '\n\n포인트: ' + q.tip;
+          addScrap(
+            {
+              sourceKey: 'prac:' + q.id,
+              subject: 'practical',
+              tags: [THEME_NAME[q.theme] || '실기'],
+              title: q.q,
+              body: body,
+              sourceLabel: '07 실기 단답형',
+              sourceHash: '#practical'
+            },
+            pui.scrap
+          );
+        });
+
+        buildPracList();
+        renderPractical();
+      }
+
+      /* ==========================================================
+         나만의 정리노트 · 개념 스크랩 (08)
+         ========================================================== */
+      var NOTE_SUBJECTS = [
+        { key: 'practical', name: '실기 단답' },
+        { key: 'power', name: '전력공학' },
+        { key: 'mag', name: '전기자기학' },
+        { key: 'machine', name: '전기기기' },
+        { key: 'circuit', name: '회로·제어' },
+        { key: 'kec', name: '기술기준' },
+        { key: 'etc', name: '기타' }
+      ];
+
+      var NOTE_SUBJECT_NAME = {};
+      NOTE_SUBJECTS.forEach(function (s) {
+        NOTE_SUBJECT_NAME[s.key] = s.name;
+      });
+
+      var notesEl = document.getElementById('my-notes');
+      var nui = null;
+      var noteState = { filter: 'all', search: '', editingId: null };
+
+      function findScrap(sourceKey) {
+        if (!sourceKey) return null;
+        for (var i = 0; i < store.notes.length; i++) {
+          if (store.notes[i].sourceKey === sourceKey) return store.notes[i];
+        }
+        return null;
+      }
+
+      function setScrapBtn(btn, saved) {
+        if (!btn) return;
+        if (!btn.dataset.label) btn.dataset.label = btn.textContent;
+        btn.textContent = saved ? '✓ 정리노트에 저장됨' : btn.dataset.label;
+        btn.classList.toggle('is-saved', !!saved);
+      }
+
+      var toastEl = document.getElementById('scrap-toast');
+      var toastTimer = null;
+      function toast(message) {
+        if (!toastEl) return;
+        toastEl.textContent = message;
+        toastEl.classList.add('is-on');
+        window.clearTimeout(toastTimer);
+        toastTimer = window.setTimeout(function () {
+          toastEl.classList.remove('is-on');
+        }, 2600);
+      }
+
+      function newNoteId() {
+        return 'n' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+      }
+
+      function plain(html) {
+        var div = document.createElement('div');
+        div.innerHTML = String(html || '');
+        return (div.textContent || '').replace(/\s+/g, ' ').trim();
+      }
+
+      function fmtStamp(iso) {
+        var d = iso ? new Date(iso) : null;
+        if (!d || isNaN(d.getTime())) return '';
+        return d.getFullYear() + '.' + pad2(d.getMonth() + 1) + '.' + pad2(d.getDate());
+      }
+
+      function addScrap(payload, btn) {
+        var existing = findScrap(payload.sourceKey);
+        if (existing) {
+          setScrapBtn(btn, true);
+          toast('이미 내 정리노트에 있습니다');
+          return false;
+        }
+
+        var now = new Date().toISOString();
+        store.notes.unshift({
+          id: newNoteId(),
+          title: payload.title,
+          subject: NOTE_SUBJECT_NAME[payload.subject] ? payload.subject : 'etc',
+          tags: payload.tags || [],
+          body: payload.body || '',
+          sourceKey: payload.sourceKey || '',
+          sourceLabel: payload.sourceLabel || '스크랩',
+          sourceHash: payload.sourceHash || '',
+          createdAt: now,
+          updatedAt: now
+        });
+        save();
+        renderNotes();
+        setScrapBtn(btn, true);
+        toast('내 정리노트에 저장했습니다');
+        return true;
+      }
+
+      function scrapMemo(m, btn) {
+        if (findScrap('memo:' + m.id)) {
+          setScrapBtn(btn, true);
+          toast('이미 내 정리노트에 있습니다');
+          return;
+        }
+        var body = plain(m.expr);
+        if (m.desc) body = body + '\n' + m.desc;
+        if (m.badge) body = body + '\n\n실기 연결: ' + m.badge;
+        addScrap(
+          {
+            sourceKey: 'memo:' + m.id,
+            subject: m.subject,
+            tags: [SUBJECT_NAME[m.subject] || '암기표'],
+            title: m.title,
+            body: body,
+            sourceLabel: '04 암기표',
+            sourceHash: '#memo'
+          },
+          btn
+        );
+      }
+
+      function scrapQuestion(q, btn, label) {
+        if (findScrap('quiz:' + q.id)) {
+          setScrapBtn(btn, true);
+          toast('이미 내 정리노트에 있습니다');
+          return;
+        }
+        var body = '정답: ' + MARKS[q.a] + ' ' + q.opts[q.a] + '\n\n' + plain(q.sol);
+        if (q.tip) body = body + '\n\n포인트: ' + q.tip;
+        addScrap(
+          {
+            sourceKey: 'quiz:' + q.id,
+            subject: q.subject,
+            title: q.q,
+            body: body,
+            sourceLabel: label || '05 기출 퀴즈',
+            sourceHash: '#quiz'
+          },
+          btn
+        );
+      }
+
+      function syncQuizScrap() {
+        var btn = document.getElementById('quiz-scrap');
+        if (!btn) return;
+        var q = quiz.list[quiz.index];
+        setScrapBtn(btn, !!q && !!findScrap('quiz:' + q.id));
+      }
+
+      function noteMatches(n) {
+        if (noteState.filter !== 'all' && n.subject !== noteState.filter) return false;
+        if (!noteState.search) return true;
+        var hay = [n.title, n.body, (n.tags || []).join(' '), NOTE_SUBJECT_NAME[n.subject] || '']
+          .join(' ')
+          .toLowerCase();
+        return hay.indexOf(noteState.search.toLowerCase()) !== -1;
+      }
+
+      function buildNoteItem(n) {
+        var li = document.createElement('li');
+        li.className = 'note-item';
+
+        var head = document.createElement('div');
+        head.className = 'note-item-head';
+        var badge = document.createElement('span');
+        badge.className = 'note-item-subject';
+        badge.textContent = NOTE_SUBJECT_NAME[n.subject] || '기타';
+        head.appendChild(badge);
+        if (n.tags && n.tags.length) {
+          var tags = document.createElement('span');
+          tags.className = 'note-item-tags';
+          tags.textContent = n.tags
+            .map(function (t) {
+              return '#' + t;
+            })
+            .join(' ');
+          head.appendChild(tags);
+        }
+        li.appendChild(head);
+
+        var title = document.createElement('h3');
+        title.className = 'note-item-title';
+        title.textContent = n.title;
+        li.appendChild(title);
+
+        if (n.body) {
+          var body = document.createElement('p');
+          body.className = 'note-item-body';
+          body.textContent = n.body;
+          li.appendChild(body);
+        }
+
+        var foot = document.createElement('div');
+        foot.className = 'note-item-foot';
+
+        var src = document.createElement('span');
+        src.className = 'note-item-source';
+        var stamp = fmtStamp(n.updatedAt || n.createdAt);
+        if (n.sourceHash) {
+          var link = document.createElement('a');
+          link.href = n.sourceHash;
+          link.textContent = n.sourceLabel || '원문 보기';
+          src.appendChild(link);
+          if (stamp) src.appendChild(document.createTextNode(' · ' + stamp));
+        } else {
+          src.textContent = (n.sourceLabel || '직접 작성') + (stamp ? ' · ' + stamp : '');
+        }
+        foot.appendChild(src);
+
+        var acts = document.createElement('div');
+        acts.className = 'note-item-actions';
+
+        var edit = document.createElement('button');
+        edit.type = 'button';
+        edit.textContent = '수정';
+        edit.addEventListener('click', function () {
+          startNoteEdit(n);
+        });
+        acts.appendChild(edit);
+
+        var del = document.createElement('button');
+        del.type = 'button';
+        del.textContent = '삭제';
+        del.addEventListener('click', function () {
+          if (!window.confirm('이 노트를 지울까요?\n\n' + n.title)) return;
+          store.notes = store.notes.filter(function (x) {
+            return x.id !== n.id;
+          });
+          if (noteState.editingId === n.id) resetNoteForm();
+          save();
+          renderNotes();
+          toast('노트를 지웠습니다');
+        });
+        acts.appendChild(del);
+
+        foot.appendChild(acts);
+        li.appendChild(foot);
+        return li;
+      }
+
+      function renderNotes() {
+        if (!nui) return;
+        var total = store.notes.length;
+        nui.total.textContent = String(total);
+        nui.list.innerHTML = '';
+
+        var rows = store.notes
+          .filter(noteMatches)
+          .sort(function (a, b) {
+            return new Date(b.updatedAt || b.createdAt) - new Date(a.updatedAt || a.createdAt);
+          });
+
+        nui.count.textContent =
+          noteState.filter === 'all' && !noteState.search ? total + '개' : rows.length + ' / ' + total + '개';
+        nui.list.hidden = rows.length === 0;
+        nui.empty.hidden = rows.length > 0;
+
+        rows.forEach(function (n) {
+          nui.list.appendChild(buildNoteItem(n));
+        });
+
+        syncQuizScrap();
+      }
+
+      function resetNoteForm() {
+        if (!nui) return;
+        noteState.editingId = null;
+        nui.form.reset();
+        nui.subject.value = 'practical';
+        nui.formTitle.textContent = '새 노트';
+        nui.formMode.textContent = '직접 쓰기';
+        nui.cancel.hidden = true;
+        nui.msg.textContent = '';
+        nui.msg.classList.remove('is-ok');
+      }
+
+      function startNoteEdit(n) {
+        if (!nui) return;
+        noteState.editingId = n.id;
+        nui.subject.value = NOTE_SUBJECT_NAME[n.subject] ? n.subject : 'etc';
+        nui.title.value = n.title;
+        nui.tags.value = (n.tags || []).join(', ');
+        nui.body.value = n.body || '';
+        nui.formTitle.textContent = '노트 수정';
+        nui.formMode.textContent = '수정 중';
+        nui.cancel.hidden = false;
+        nui.msg.textContent = '';
+        nui.msg.classList.remove('is-ok');
+        if (notesEl && notesEl.scrollIntoView) notesEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        nui.title.focus({ preventScroll: true });
+      }
+
+      function setNoteMsg(text, ok) {
+        if (!nui) return;
+        nui.msg.textContent = text;
+        nui.msg.classList.toggle('is-ok', !!ok);
+      }
+
+      if (notesEl) {
+        nui = {
+          form: document.getElementById('note-form'),
+          formTitle: document.getElementById('note-form-title'),
+          formMode: document.getElementById('note-form-mode'),
+          title: document.getElementById('note-title'),
+          subject: document.getElementById('note-subject'),
+          tags: document.getElementById('note-tags'),
+          body: document.getElementById('note-body'),
+          save: document.getElementById('note-save'),
+          cancel: document.getElementById('note-cancel'),
+          msg: document.getElementById('note-msg'),
+          exportBtn: document.getElementById('note-export'),
+          importBtn: document.getElementById('note-import'),
+          filter: document.getElementById('note-filter'),
+          search: document.getElementById('note-search'),
+          count: document.getElementById('note-count'),
+          total: document.getElementById('note-total'),
+          list: document.getElementById('note-list'),
+          empty: document.getElementById('note-empty')
+        };
+
+        nui.form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var title = nui.title.value.trim();
+          var body = nui.body.value.trim();
+          if (!title) {
+            setNoteMsg('제목을 입력해 주세요.');
+            nui.title.focus();
+            return;
+          }
+          if (!body) {
+            setNoteMsg('본문을 입력해 주세요.');
+            nui.body.focus();
+            return;
+          }
+
+          var tags = nui.tags.value
+            .split(',')
+            .map(function (t) {
+              return t.trim().replace(/^#/, '');
+            })
+            .filter(function (t) {
+              return t.length > 0;
+            });
+
+          var now = new Date().toISOString();
+          var message;
+
+          if (noteState.editingId) {
+            var target = null;
+            store.notes.forEach(function (n) {
+              if (n.id === noteState.editingId) target = n;
+            });
+            if (target) {
+              target.title = title;
+              target.subject = nui.subject.value;
+              target.tags = tags;
+              target.body = body;
+              target.updatedAt = now;
+            }
+            message = '노트를 고쳤습니다.';
+          } else {
+            store.notes.unshift({
+              id: newNoteId(),
+              title: title,
+              subject: nui.subject.value,
+              tags: tags,
+              body: body,
+              sourceKey: '',
+              sourceLabel: '직접 작성',
+              sourceHash: '',
+              createdAt: now,
+              updatedAt: now
+            });
+            message = '노트를 저장했습니다.';
+          }
+
+          save();
+          resetNoteForm();
+          setNoteMsg(message, true);
+          renderNotes();
+          toast(message);
+        });
+
+        nui.cancel.addEventListener('click', function () {
+          resetNoteForm();
+        });
+
+        bindChips(nui.filter, 'data-note-subject', function (v) {
+          noteState.filter = v;
+          renderNotes();
+        });
+
+        nui.search.addEventListener('input', function () {
+          noteState.search = nui.search.value.trim();
+          renderNotes();
+        });
+
+        nui.exportBtn.addEventListener('click', function () {
+          if (!store.notes.length) {
+            setNoteMsg('내보낼 노트가 없습니다.');
+            return;
+          }
+          var payload = {
+            app: 'daily30note-study',
+            kind: 'my-notes',
+            version: 1,
+            exportedAt: new Date().toISOString(),
+            notes: store.notes
+          };
+          var blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement('a');
+          var stamp = new Date();
+          a.href = url;
+          a.download =
+            'daily30note-notes-' +
+            stamp.getFullYear() +
+            pad2(stamp.getMonth() + 1) +
+            pad2(stamp.getDate()) +
+            '.json';
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          window.setTimeout(function () {
+            URL.revokeObjectURL(url);
+          }, 1500);
+          setNoteMsg('노트 ' + store.notes.length + '개를 JSON으로 내보냈습니다.', true);
+        });
+
+        nui.importBtn.addEventListener('change', function () {
+          var file = nui.importBtn.files && nui.importBtn.files[0];
+          if (!file) return;
+
+          var reader = new FileReader();
+          reader.onload = function () {
+            var data = null;
+            try {
+              data = JSON.parse(String(reader.result));
+            } catch (err) {
+              setNoteMsg('JSON 파일을 읽지 못했습니다. 형식을 확인해 주세요.');
+              return;
+            }
+
+            var list = Array.isArray(data) ? data : data && Array.isArray(data.notes) ? data.notes : null;
+            if (!list) {
+              setNoteMsg('노트 목록(notes)을 찾지 못했습니다.');
+              return;
+            }
+
+            var added = 0;
+            var updated = 0;
+
+            list.forEach(function (item) {
+              if (!item || !item.title) return;
+              var stamp = new Date().toISOString();
+              var note = {
+                id: item.id || newNoteId(),
+                title: String(item.title),
+                subject: NOTE_SUBJECT_NAME[item.subject] ? item.subject : 'etc',
+                tags: Array.isArray(item.tags) ? item.tags : [],
+                body: typeof item.body === 'string' ? item.body : '',
+                sourceKey: typeof item.sourceKey === 'string' ? item.sourceKey : '',
+                sourceLabel: item.sourceLabel || '가져온 노트',
+                sourceHash: item.sourceHash || '',
+                createdAt: item.createdAt || stamp,
+                updatedAt: item.updatedAt || item.createdAt || stamp
+              };
+
+              var idx = -1;
+              for (var i = 0; i < store.notes.length; i++) {
+                if (note.sourceKey && store.notes[i].sourceKey === note.sourceKey) {
+                  idx = i;
+                  break;
+                }
+                if (store.notes[i].id === note.id) {
+                  idx = i;
+                  break;
+                }
+              }
+
+              if (idx >= 0) {
+                if (new Date(note.updatedAt) > new Date(store.notes[idx].updatedAt || 0)) {
+                  store.notes[idx] = note;
+                  updated += 1;
+                }
+              } else {
+                store.notes.push(note);
+                added += 1;
+              }
+            });
+
+            save();
+            renderNotes();
+
+            var msg = '노트 ' + added + '개를 가져왔습니다';
+            if (updated) msg += ', ' + updated + '개는 최신 내용으로 갱신했습니다';
+            if (!added && !updated) msg = '새로 가져올 노트가 없습니다(이미 있는 노트입니다).';
+            setNoteMsg(msg + '.', true);
+          };
+
+          reader.readAsText(file);
+          nui.importBtn.value = '';
+        });
+
+        var quizScrapBtn = document.getElementById('quiz-scrap');
+        if (quizScrapBtn) {
+          quizScrapBtn.addEventListener('click', function () {
+            var q = quiz.list[quiz.index];
+            if (!q) return;
+            scrapQuestion(q, quizScrapBtn, '05 기출 퀴즈');
+          });
+        }
+
+        renderNotes();
       }
     })();
 
