@@ -337,8 +337,8 @@
 
     .showcase-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 36px 32px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 44px 28px;
     }
 
     .showcase-item {
@@ -353,40 +353,70 @@
     }
 
     .showcase-thumb {
+      position: relative;
       width: 100%;
-      aspect-ratio: 16 / 9;
+      aspect-ratio: 9 / 16;
+      overflow: hidden;
       border: 1px solid var(--line);
       background-color: var(--bg-subtle);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-      overflow: hidden;
       margin-bottom: 16px;
     }
 
-    .showcase-thumb svg {
-      width: 44px;
-      height: 44px;
-      stroke: var(--ink);
-      stroke-width: 1.4;
-      fill: none;
-      transition: transform 0.2s ease;
+    .showcase-thumb img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transition: transform 0.4s ease;
     }
 
-    .showcase-item:hover .showcase-thumb svg {
-      transform: scale(1.06);
+    .showcase-item:hover .showcase-thumb img {
+      transform: scale(1.035);
     }
 
-    .thumb-duration {
+    .thumb-play {
       position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid rgba(17, 17, 17, 0.08);
+      transform: translate(-50%, -50%);
+      opacity: 0;
+      transition: opacity 0.2s ease;
+      display: block;
+    }
+
+    .thumb-play::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 0;
+      height: 0;
+      margin: -8px 0 0 -5px;
+      border-style: solid;
+      border-width: 8px 0 8px 13px;
+      border-color: transparent transparent transparent var(--accent);
+    }
+
+    .showcase-item:hover .thumb-play {
+      opacity: 1;
+    }
+
+    .thumb-index {
+      position: absolute;
+      left: 10px;
       bottom: 10px;
-      right: 10px;
       font-size: 11px;
       font-weight: 700;
       font-variant-numeric: tabular-nums;
+      letter-spacing: 0.02em;
       color: var(--ink);
-      background: var(--bg);
+      background: rgba(255, 255, 255, 0.94);
       border: 1px solid var(--line);
       padding: 2px 7px;
     }
@@ -426,6 +456,15 @@
       color: var(--ink-secondary);
       line-height: 1.5;
       word-break: keep-all;
+    }
+
+    .archive-note {
+      grid-column: 1 / -1;
+      margin-top: 4px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      font-size: 13px;
+      color: var(--ink-muted);
     }
 
     .item-point {
@@ -537,6 +576,11 @@
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
 
+      .showcase-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 36px 20px;
+      }
+
       .contact-grid {
         grid-template-columns: 1fr;
         gap: 32px;
@@ -581,8 +625,16 @@
       }
 
       .showcase-grid {
-        grid-template-columns: 1fr;
-        gap: 28px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px 16px;
+      }
+
+      .item-title {
+        font-size: 16px;
+      }
+
+      .item-desc {
+        font-size: 13px;
       }
     }
   </style>
@@ -597,7 +649,7 @@
       </a>
       <nav class="nav-links" aria-label="주요 섹션 이동">
         <a href="#channels">운영 채널</a>
-        <a href="#showcase">인기 노트</a>
+        <a href="#showcase">영상 아카이브</a>
         <a href="#contact">협찬·문의</a>
       </nav>
     </div>
@@ -738,100 +790,695 @@
         <div class="section-header">
           <div>
             <span class="section-index">02 / ARCHIVE</span>
-            <h2 id="showcase-heading" class="section-title">인기 콘텐츠 &amp; 추천템</h2>
-            <p class="section-sub">조회수와 저장 반응이 높았던 대표 노트 4편을 추렸습니다.</p>
+            <h2 id="showcase-heading" class="section-title">영상 아카이브</h2>
+            <p class="section-sub">채널에 공개된 쇼츠 27편 전체입니다. 카드를 누르면 유튜브에서 바로 재생됩니다.</p>
           </div>
 
           <div class="filter-bar" role="tablist" aria-label="콘텐츠 카테고리 필터">
-            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">전체 (4)</button>
-            <button class="filter-btn" data-filter="benefit" role="tab" aria-selected="false">돈되는 혜택</button>
-            <button class="filter-btn" data-filter="tip" role="tab" aria-selected="false">30초 생활팁</button>
-            <button class="filter-btn" data-filter="item" role="tab" aria-selected="false">가성비 꿀템</button>
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">전체 (27)</button>
+            <button class="filter-btn" data-filter="tip" role="tab" aria-selected="false">생활꿀팁 (11)</button>
+            <button class="filter-btn" data-filter="item" role="tab" aria-selected="false">가성비 꿀템 (6)</button>
+            <button class="filter-btn" data-filter="benefit" role="tab" aria-selected="false">생활 혜택 (10)</button>
           </div>
         </div>
 
         <div class="showcase-grid">
-          <!-- Card 1 -->
-          <article class="showcase-item" data-category="benefit">
-            <a href="https://www.youtube.com/@daily30note" target="_blank" rel="noopener noreferrer">
-              <div class="showcase-thumb">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
-                </svg>
-                <span class="thumb-duration">0:24</span>
-              </div>
-              <div class="item-meta">
-                <span>돈되는 혜택</span>
-                <span class="sep">/</span>
-                <span class="tag-sub">생활비 환급</span>
-              </div>
-              <h3 class="item-title">신청 안 하면 그대로 날아가는 도시가스 캐시백 1분 조회법</h3>
-              <p class="item-desc">작년 겨울보다 사용량만 줄여도 현금으로 돌려받는 절약 캐시백 조건과 신청 순서를 정리했습니다.</p>
-              <div class="item-point">핵심 포인트 · 전년도 동기간 대비 3% 이상 절감 시 현금 지급</div>
-            </a>
-          </article>
-
-          <!-- Card 2 -->
+          <!-- 01 -->
           <article class="showcase-item" data-category="tip">
-            <a href="https://www.youtube.com/@daily30note" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.youtube.com/shorts/H9yaHN3KGHM" target="_blank" rel="noopener noreferrer">
               <div class="showcase-thumb">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z" />
-                </svg>
-                <span class="thumb-duration">0:22</span>
+                <img
+                  src="https://i.ytimg.com/vi/H9yaHN3KGHM/maxresdefault.jpg"
+                  alt="창문 물기 그대로 두면 곰팡이 제거비 10만 원 — 주방세제로 10초 차단"
+                  width="1280"
+                  height="720"
+                  loading="eager"
+                  onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/H9yaHN3KGHM/hqdefault.jpg';"
+                />
+                <span class="thumb-play" aria-hidden="true"></span>
+                <span class="thumb-index">01</span>
               </div>
               <div class="item-meta">
-                <span>30초 생활팁</span>
+                <span>생활꿀팁</span>
                 <span class="sep">/</span>
-                <span class="tag-sub">겨울 난방비</span>
+                <span class="tag-sub">겨울 창문 결로</span>
               </div>
-              <h3 class="item-title">보일러 외출모드, 출근할 때 누르면 오히려 난방비 폭탄 맞습니다</h3>
-              <p class="item-desc">단열 상태와 외출 시간에 따라 실내 온도 유지와 외출모드를 어떻게 나눠 써야 효율적인지 비교했습니다.</p>
-              <div class="item-point">핵심 포인트 · 반나절 외출 시 현재 온도에서 2~3도 낮춰 유지</div>
+              <h3 class="item-title">창문 물기 그대로 두면 곰팡이 제거비 10만 원 — 주방세제로 10초 차단</h3>
+              <p class="item-desc">결로를 그대로 두면 창 주변 곰팡이 제거에 8~15만 원, 벽까지 번지면 15~30만 원. 주방세제로 10초 만에 막는 방법.</p>
             </a>
           </article>
 
-          <!-- Card 3 -->
+          <!-- 02 -->
           <article class="showcase-item" data-category="item">
-            <a href="https://www.youtube.com/@daily30note" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.youtube.com/shorts/65w8d4GLm7o" target="_blank" rel="noopener noreferrer">
               <div class="showcase-thumb">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <rect x="3" y="4" width="18" height="16" rx="1" />
-                  <path d="M7 8h10M7 12h10M7 16h6" />
-                </svg>
-                <span class="thumb-duration">0:25</span>
+                <img
+                  src="https://i.ytimg.com/vi/65w8d4GLm7o/maxresdefault.jpg"
+                  alt="보일러 24시간 틀기 전에 — 내 자리만 데우면 월 4,300원"
+                  width="1280"
+                  height="720"
+                  loading="eager"
+                  onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/65w8d4GLm7o/hqdefault.jpg';"
+                />
+                <span class="thumb-play" aria-hidden="true"></span>
+                <span class="thumb-index">02</span>
               </div>
               <div class="item-meta">
                 <span>가성비 꿀템</span>
                 <span class="sep">/</span>
-                <span class="tag-sub">7만 원대 실사용</span>
+                <span class="tag-sub">워셔블 탄소매트</span>
               </div>
-              <h3 class="item-title">전자파 걱정 줄이고 세탁기 통세척까지 되는 워셔블 탄소 전기매트</h3>
-              <p class="item-desc">열선 배김 없이 얇게 접어 보관 가능하고 물세탁 관리까지 편한 7만 원대 가성비 난방 매트 리뷰입니다.</p>
-              <div class="item-point">핵심 포인트 · 무자계 탄소 열선 + 분리형 온도조절기 물세탁 지원</div>
+              <h3 class="item-title">보일러 24시간 틀기 전에 — 내 자리만 데우면 월 4,300원</h3>
+              <p class="item-desc">집 전체를 데우는 대신 내 자리만 데우는 워셔블 탄소매트. 월 4,300원 계산으로 따져본 이유.</p>
             </a>
           </article>
 
-          <!-- Card 4 -->
+          <!-- 03 -->
           <article class="showcase-item" data-category="benefit">
-            <a href="https://www.youtube.com/@daily30note" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.youtube.com/shorts/PMRSz1TyLro" target="_blank" rel="noopener noreferrer">
               <div class="showcase-thumb">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <rect x="2" y="5" width="20" height="14" rx="1" />
-                  <path d="M2 10h20" />
-                </svg>
-                <span class="thumb-duration">0:20</span>
+                <img
+                  src="https://i.ytimg.com/vi/PMRSz1TyLro/maxresdefault.jpg"
+                  alt="신청 안 하면 이번 겨울 난방비 환급금 그냥 날립니다"
+                  width="1280"
+                  height="720"
+                  loading="eager"
+                  onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/PMRSz1TyLro/hqdefault.jpg';"
+                />
+                <span class="thumb-play" aria-hidden="true"></span>
+                <span class="thumb-index">03</span>
               </div>
               <div class="item-meta">
-                <span>돈되는 혜택</span>
+                <span>생활 혜택</span>
                 <span class="sep">/</span>
-                <span class="tag-sub">숨은 자산 찾기</span>
+                <span class="tag-sub">도시가스 캐시백</span>
               </div>
-              <h3 class="item-title">매달 자동 소멸되는 카드 포인트, 30초 만에 내 계좌로 현금 입금하기</h3>
-              <p class="item-desc">카드사별로 흩어진 잔여 포인트를 한 번에 조회해 수수료 없이 본인 계좌로 즉시 이체하는 방법입니다.</p>
-              <div class="item-point">핵심 포인트 · 여신금융협회 통합조회로 전 카드사 일괄 계좌 입금</div>
+              <h3 class="item-title">신청 안 하면 이번 겨울 난방비 환급금 그냥 날립니다</h3>
+              <p class="item-desc">전년 같은 기간보다 가스를 덜 쓰면 절감액을 현금으로 돌려받는 도시가스 캐시백. 신청 순서까지 정리.</p>
             </a>
           </article>
+
+          <!-- 04 -->
+          <article class="showcase-item" data-category="item">
+            <a href="https://www.youtube.com/shorts/uS9VsmBbNxQ" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-thumb">
+                <img
+                  src="https://i.ytimg.com/vi/uS9VsmBbNxQ/maxresdefault.jpg"
+                  alt="발 시린 사무실, 참다 집중력 날립니다… 책상 밑 5만 원대 2종"
+                  width="1280"
+                  height="720"
+                  loading="eager"
+                  onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/uS9VsmBbNxQ/hqdefault.jpg';"
+                />
+                <span class="thumb-play" aria-hidden="true"></span>
+                <span class="thumb-index">04</span>
+              </div>
+              <div class="item-meta">
+                <span>가성비 꿀템</span>
+                <span class="sep">/</span>
+                <span class="tag-sub">사무실 꿀템</span>
+              </div>
+              <h3 class="item-title">발 시린 사무실, 참다 집중력 날립니다… 책상 밑 5만 원대 2종</h3>
+              <p class="item-desc">카프 PTC 미니 온풍기 22,510원 + 한경희 USB 온열방석 29,900원. 책상 밑 5만 원대 조합.</p>
+            </a>
+          </article>
+
+          <!-- 05 -->
+          <article class="showcase-item" data-category="tip">
+            <a href="https://www.youtube.com/shorts/IvqReJDWFrw" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-thumb">
+                <img
+                  src="https://i.ytimg.com/vi/IvqReJDWFrw/maxresdefault.jpg"
+                  alt="패딩 세탁소 안 맡기고 집에서 5분 만에 살리는 법"
+                  width="1280"
+                  height="720"
+                  loading="eager"
+                  onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/IvqReJDWFrw/hqdefault.jpg';"
+                />
+                <span class="thumb-play" aria-hidden="true"></span>
+                <span class="thumb-index">05</span>
+              </div>
+              <div class="item-meta">
+                <span>생활꿀팁</span>
+                <span class="sep">/</span>
+                <span class="tag-sub">패딩 세탁</span>
+              </div>
+              <h3 class="item-title">패딩 세탁소 안 맡기고 집에서 5분 만에 살리는 법</h3>
+              <p class="item-desc">세탁소 대신 중성세제로 오염 부위만 부분 세탁해, 5분 만에 패딩을 되살리는 순서.</p>
+            </a>
+          </article>
+
+          <!-- 06 -->
+          <article class="showcase-item" data-category="tip">
+            <a href="https://www.youtube.com/shorts/5t80C-GzNi0" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-thumb">
+                <img
+                  src="https://i.ytimg.com/vi/5t80C-GzNi0/maxresdefault.jpg"
+                  alt="이사 갈 때 보증금 50만 원 날릴 뻔… 찢어진 벽지 3초 보수"
+                  width="1280"
+                  height="720"
+                  loading="eager"
+                  onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/5t80C-GzNi0/hqdefault.jpg';"
+                />
+                <span class="thumb-play" aria-hidden="true"></span>
+                <span class="thumb-index">06</span>
+              </div>
+              <div class="item-meta">
+                <span>생활꿀팁</span>
+                <span class="sep">/</span>
+                <span class="tag-sub">보증금 지키기</span>
+              </div>
+              <h3 class="item-title">이사 갈 때 보증금 50만 원 날릴 뻔… 찢어진 벽지 3초 보수</h3>
+              <p class="item-desc">이사 전에 벽지가 찢어졌을 때 3초 만에 보수해, 보증금 깎이는 일을 막는 방법.</p>
+            </a>
+          </article>
+
+          <!-- 07 -->
+          <article class="showcase-item" data-category="tip">
+            <a href="https://www.youtube.com/shorts/vq_dbcjAA94" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-thumb">
+                <img
+                  src="https://i.ytimg.com/vi/vq_dbcjAA94/maxresdefault.jpg"
+                  alt="출근길 시동 안 걸리기 전에 | 블랙박스 저전압 차단 12.2V로 올리세요"
+                  width="1280"
+                  height="720"
+                  
+                  onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/vq_dbcjAA94/hqdefault.jpg';"
+                />
+                <span class="thumb-play" aria-hidden="true"></span>
+                <span class="thumb-index">07</span>
+              </div>
+              <div class="item-meta">
+                <span>생활꿀팁</span>
+                <span class="sep">/</span>
+                <span class="tag-sub">차량 배터리</span>
+              </div>
+              <h3 class="item-title">출근길 시동 안 걸리기 전에 | 블랙박스 저전압 차단 12.2V로 올리세요</h3>
+              <p class="item-desc">겨울철 블랙박스가 배터리를 다 먹기 전에, 저전압 차단 기준을 12.2V로 올려두는 설정.</p>
+            </a>
+          </article>
+
+          <!-- 08 -->
+          <article class="showcase-item" data-category="tip">
+            <a href="https://www.youtube.com/shorts/IaBylMtNkgQ" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-thumb">
+                <img
+                  src="https://i.ytimg.com/vi/IaBylMtNkgQ/maxresdefault.jpg"
+                  alt="기사님 부를 뻔? 싱크대 배관 구멍, 커피 한 잔 값으로 3초에 끝냈습니다"
+                  width="1280"
+                  height="720"
+                  
+                  onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/IaBylMtNkgQ/hqdefault.jpg';"
+                />
+                <span class="thumb-play" aria-hidden="true"></span>
+                <span class="thumb-index">08</span>
+              </div>
+              <div class="item-meta">
+                <span>생활꿀팁</span>
+                <span class="sep">/</span>
+                <span class="tag-sub">셀프 집수리</span>
+              </div>
+              <h3 class="item-title">기사님 부를 뻔? 싱크대 배관 구멍, 커피 한 잔 값으로 3초에 끝냈습니다</h3>
+              <p class="item-desc">싱크대 배관 구멍을 기사 부르지 않고, 커피 한 잔 값 재료로 3초에 막는 방법.</p>
+            </a>
+          </article>
+
+          <!-- 09 -->
+          <article class="showcase-item" data-category="tip">
+            <a href="https://www.youtube.com/shorts/84P28OEMWIs" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-thumb">
+                <img
+                  src="https://i.ytimg.com/vi/84P28OEMWIs/maxresdefault.jpg"
+                  alt="패딩 입을 때마다 찌릿? 겨울 정전기 3초 해결법 3가지"
+                  width="1280"
+                  height="720"
+                  
+                  onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/84P28OEMWIs/hqdefault.jpg';"
+                />
+                <span class="thumb-play" aria-hidden="true"></span>
+                <span class="thumb-index">09</span>
+              </div>
+              <div class="item-meta">
+                <span>생활꿀팁</span>
+                <span class="sep">/</span>
+                <span class="tag-sub">겨울 정전기</span>
+              </div>
+              <h3 class="item-title">패딩 입을 때마다 찌릿? 겨울 정전기 3초 해결법 3가지</h3>
+              <p class="item-desc">패딩을 입을 때마다 찌릿한 겨울 정전기를 3초에 없애는 방법 3가지.</p>
+            </a>
+          </article>
+
+          <!-- 10 -->
+          <article class="showcase-item" data-category="benefit">
+            <a href="https://www.youtube.com/shorts/aPToxhV76As" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-thumb">
+                <img
+                  src="https://i.ytimg.com/vi/aPToxhV76As/maxresdefault.jpg"
+                  alt="같은 5억 빌려도 이자가 7,000만 원 차이 | 주담대 상환 방식 3가지"
+                  width="1280"
+                  height="720"
+                  
+                  onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/aPToxhV76As/hqdefault.jpg';"
+                />
+                <span class="thumb-play" aria-hidden="true"></span>
+                <span class="thumb-index">10</span>
+              </div>
+              <div class="item-meta">
+                <span>생활 혜택</span>
+                <span class="sep">/</span>
+                <span class="tag-sub">주담대</span>
+              </div>
+              <h3 class="item-title">같은 5억 빌려도 이자가 7,000만 원 차이 | 주담대 상환 방식 3가지</h3>
+              <p class="item-desc">같은 5억을 빌려도 원리금균등·원금균등·만기일시에 따라 이자가 7,000만 원까지 벌어지는 차이.</p>
+            </a>
+          </article>
+
+          <!-- 11 -->
+          <article class="showcase-item" data-category="benefit">
+            <a href="https://www.youtube.com/shorts/h0wdoR204Ow" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-thumb">
+                <img
+                  src="https://i.ytimg.com/vi/h0wdoR204Ow/maxresdefault.jpg"
+                  alt="12월 31일 지나면 사라지는 연말정산 환급 3가지"
+                  width="1280"
+                  height="720"
+                  
+                  onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/h0wdoR204Ow/hqdefault.jpg';"
+                />
+                <span class="thumb-play" aria-hidden="true"></span>
+                <span class="thumb-index">11</span>
+              </div>
+              <div class="item-meta">
+                <span>생활 혜택</span>
+                <span class="sep">/</span>
+                <span class="tag-sub">연말정산</span>
+              </div>
+              <h3 class="item-title">12월 31일 지나면 사라지는 연말정산 환급 3가지</h3>
+              <p class="item-desc">월세·기부금·카드 사용액 중 12월 31일이 지나면 못 받는 연말정산 환급 3가지와 마감 체크.</p>
+            </a>
+          </article>
+
+          <!-- 12 -->
+          <article class="showcase-item" data-category="benefit">
+            <a href="https://www.youtube.com/shorts/4hIxAOTggnY" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-thumb">
+                <img
+                  src="https://i.ytimg.com/vi/4hIxAOTggnY/maxresdefault.jpg"
+                  alt="정부 지원금, 이제 정부24가 알아서 신청합니다 | 12월 1일부터"
+                  width="1280"
+                  height="720"
+                  
+                  onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/4hIxAOTggnY/hqdefault.jpg';"
+                />
+                <span class="thumb-play" aria-hidden="true"></span>
+                <span class="thumb-index">12</span>
+              </div>
+              <div class="item-meta">
+                <span>생활 혜택</span>
+                <span class="sep">/</span>
+                <span class="tag-sub">정부24</span>
+              </div>
+              <h3 class="item-title">정부 지원금, 이제 정부24가 알아서 신청합니다 | 12월 1일부터</h3>
+              <p class="item-desc">12월 1일부터 정부24가 내가 받을 수 있는 지원금을 찾아 신청까지 도와주는 서비스 정리.</p>
+            </a>
+          </article>
+
+          <!-- 13 -->
+          <article class="showcase-item" data-category="benefit">
+            <a href="https://www.youtube.com/shorts/42g19TtuddI" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-thumb">
+                <img
+                  src="https://i.ytimg.com/vi/42g19TtuddI/maxresdefault.jpg"
+                  alt="12월 3일부터 통신사가 '더 싼 요금제' 문자 보냅니다 | 자동 변경 아닙니다"
+                  width="1280"
+                  height="720"
+                  
+                  onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/42g19TtuddI/hqdefault.jpg';"
+                />
+                <span class="thumb-play" aria-hidden="true"></span>
+                <span class="thumb-index">13</span>
+              </div>
+              <div class="item-meta">
+                <span>생활 혜택</span>
+                <span class="sep">/</span>
+                <span class="tag-sub">통신비</span>
+              </div>
+              <h3 class="item-title">12월 3일부터 통신사가 '더 싼 요금제' 문자 보냅니다 | 자동 변경 아닙니다</h3>
+              <p class="item-desc">12월 3일부터 오는 더 싼 요금제 안내 문자가 자동 변경이 아니라는 점과, 확인해야 할 부분.</p>
+            </a>
+          </article>
+
+          <!-- 14 -->
+          <article class="showcase-item" data-category="tip">
+            <a href="https://www.youtube.com/shorts/HThQW4X-KS0" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-thumb">
+                <img
+                  src="https://i.ytimg.com/vi/HThQW4X-KS0/maxresdefault.jpg"
+                  alt="보일러 틀어도 집이 추운 이유, 창문 틈 1초 확인법"
+                  width="1280"
+                  height="720"
+                  
+                  onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/HThQW4X-KS0/hqdefault.jpg';"
+                />
+                <span class="thumb-play" aria-hidden="true"></span>
+                <span class="thumb-index">14</span>
+              </div>
+              <div class="item-meta">
+                <span>생활꿀팁</span>
+                <span class="sep">/</span>
+                <span class="tag-sub">창문 외풍</span>
+              </div>
+              <h3 class="item-title">보일러 틀어도 집이 추운 이유, 창문 틈 1초 확인법</h3>
+              <p class="item-desc">보일러를 틀어도 집이 추운 이유를 창문 틈에서 1초 만에 확인하는 방법.</p>
+            </a>
+          </article>
+
+          <!-- 15 -->
+          <article class="showcase-item" data-category="tip">
+            <a href="https://www.youtube.com/shorts/CDEGA_PESus" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-thumb">
+                <img
+                  src="https://i.ytimg.com/vi/CDEGA_PESus/maxresdefault.jpg"
+                  alt="수도꼭지 레버, 냉수로 돌려두세요 · 겨울 가스비 줄이는 습관 2가지"
+                  width="1280"
+                  height="720"
+                  
+                  onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/CDEGA_PESus/hqdefault.jpg';"
+                />
+                <span class="thumb-play" aria-hidden="true"></span>
+                <span class="thumb-index">15</span>
+              </div>
+              <div class="item-meta">
+                <span>생활꿀팁</span>
+                <span class="sep">/</span>
+                <span class="tag-sub">가스비 절약</span>
+              </div>
+              <h3 class="item-title">수도꼭지 레버, 냉수로 돌려두세요 · 겨울 가스비 줄이는 습관 2가지</h3>
+              <p class="item-desc">수도꼭지 레버를 냉수로 돌려두는 것부터, 겨울 가스비를 줄이는 습관 2가지.</p>
+            </a>
+          </article>
+
+          <!-- 16 -->
+          <article class="showcase-item" data-category="tip">
+            <a href="https://www.youtube.com/shorts/wLZ5ju7Qzvg" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-thumb">
+                <img
+                  src="https://i.ytimg.com/vi/wLZ5ju7Qzvg/maxresdefault.jpg"
+                  alt="출근길 보일러 '외출' 버튼, 누르면 난방비 더 나옵니다"
+                  width="1280"
+                  height="720"
+                  
+                  onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/wLZ5ju7Qzvg/hqdefault.jpg';"
+                />
+                <span class="thumb-play" aria-hidden="true"></span>
+                <span class="thumb-index">16</span>
+              </div>
+              <div class="item-meta">
+                <span>생활꿀팁</span>
+                <span class="sep">/</span>
+                <span class="tag-sub">난방비 절약</span>
+              </div>
+              <h3 class="item-title">출근길 보일러 '외출' 버튼, 누르면 난방비 더 나옵니다</h3>
+              <p class="item-desc">출근할 때 보일러 외출 버튼을 누르면 오히려 난방비가 더 나오는 이유와, 대신 눌러야 할 설정.</p>
+            </a>
+          </article>
+
+          <!-- 17 -->
+          <article class="showcase-item" data-category="benefit">
+            <a href="https://www.youtube.com/shorts/1LKFqvI3siY" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-thumb">
+                <img
+                  src="https://i.ytimg.com/vi/1LKFqvI3siY/maxresdefault.jpg"
+                  alt="12월 31일 지나면 사라지는 돈 4가지 | 연말 혜택 총정리"
+                  width="1280"
+                  height="720"
+                  
+                  onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/1LKFqvI3siY/hqdefault.jpg';"
+                />
+                <span class="thumb-play" aria-hidden="true"></span>
+                <span class="thumb-index">17</span>
+              </div>
+              <div class="item-meta">
+                <span>생활 혜택</span>
+                <span class="sep">/</span>
+                <span class="tag-sub">연말 혜택</span>
+              </div>
+              <h3 class="item-title">12월 31일 지나면 사라지는 돈 4가지 | 연말 혜택 총정리</h3>
+              <p class="item-desc">12월 31일이 지나면 사라지는 카드포인트·미환급금 등 연말 혜택 4가지를 한 번에 정리.</p>
+            </a>
+          </article>
+
+          <!-- 18 -->
+          <article class="showcase-item" data-category="tip">
+            <a href="https://www.youtube.com/shorts/633e1T3NUTA" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-thumb">
+                <img
+                  src="https://i.ytimg.com/vi/633e1T3NUTA/maxresdefault.jpg"
+                  alt="차 유리 성에, 뜨거운 물 부으면 큰일 나는 이유 ❄️ 가장 안전한 10초 제거법"
+                  width="1280"
+                  height="720"
+                  
+                  onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/633e1T3NUTA/hqdefault.jpg';"
+                />
+                <span class="thumb-play" aria-hidden="true"></span>
+                <span class="thumb-index">18</span>
+              </div>
+              <div class="item-meta">
+                <span>생활꿀팁</span>
+                <span class="sep">/</span>
+                <span class="tag-sub">성에 제거</span>
+              </div>
+              <h3 class="item-title">차 유리 성에, 뜨거운 물 부으면 큰일 나는 이유 ❄️ 가장 안전한 10초 제거법</h3>
+              <p class="item-desc">뜨거운 물을 부으면 유리가 깨질 수 있는 이유와, 차 유리 성에를 10초에 안전하게 없애는 방법.</p>
+            </a>
+          </article>
+
+          <!-- 19 -->
+          <article class="showcase-item" data-category="item">
+            <a href="https://www.youtube.com/shorts/AEjCWM0Af24" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-thumb">
+                <img
+                  src="https://i.ytimg.com/vi/AEjCWM0Af24/maxresdefault.jpg"
+                  alt="영하 10도 출근길, 하늘에서 거대한 손이 내려왔다 | 겨울 출근길 꿀템 3가지"
+                  width="1280"
+                  height="720"
+                  
+                  onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/AEjCWM0Af24/hqdefault.jpg';"
+                />
+                <span class="thumb-play" aria-hidden="true"></span>
+                <span class="thumb-index">19</span>
+              </div>
+              <div class="item-meta">
+                <span>가성비 꿀템</span>
+                <span class="sep">/</span>
+                <span class="tag-sub">출근길 꿀템</span>
+              </div>
+              <h3 class="item-title">영하 10도 출근길, 하늘에서 거대한 손이 내려왔다 | 겨울 출근길 꿀템 3가지</h3>
+              <p class="item-desc">영하 10도 출근길에 필요한 겨울 차량 꿀템 3가지.</p>
+            </a>
+          </article>
+
+          <!-- 20 -->
+          <article class="showcase-item" data-category="item">
+            <a href="https://www.youtube.com/shorts/w99Rm2_w4fg" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-thumb">
+                <img
+                  src="https://i.ytimg.com/vi/w99Rm2_w4fg/maxresdefault.jpg"
+                  alt="출근 5분 전, 차 유리가 이러면 끝… 겨울 성에 꿀템 3가지"
+                  width="1280"
+                  height="720"
+                  
+                  onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/w99Rm2_w4fg/hqdefault.jpg';"
+                />
+                <span class="thumb-play" aria-hidden="true"></span>
+                <span class="thumb-index">20</span>
+              </div>
+              <div class="item-meta">
+                <span>가성비 꿀템</span>
+                <span class="sep">/</span>
+                <span class="tag-sub">성에 꿀템</span>
+              </div>
+              <h3 class="item-title">출근 5분 전, 차 유리가 이러면 끝… 겨울 성에 꿀템 3가지</h3>
+              <p class="item-desc">출근 5분 전 차 유리가 얼어붙었을 때 꺼내 쓰는 겨울 성에 꿀템 3가지.</p>
+            </a>
+          </article>
+
+          <!-- 21 -->
+          <article class="showcase-item" data-category="benefit">
+            <a href="https://www.youtube.com/shorts/QAYVkfPiwyQ" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-thumb">
+                <img
+                  src="https://i.ytimg.com/vi/QAYVkfPiwyQ/maxresdefault.jpg"
+                  alt="출퇴근 시간만 바꿔도 교통비 최대 83.3% 환급 | K-패스 시차출퇴근 12월까지"
+                  width="1280"
+                  height="720"
+                  
+                  onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/QAYVkfPiwyQ/hqdefault.jpg';"
+                />
+                <span class="thumb-play" aria-hidden="true"></span>
+                <span class="thumb-index">21</span>
+              </div>
+              <div class="item-meta">
+                <span>생활 혜택</span>
+                <span class="sep">/</span>
+                <span class="tag-sub">K-패스</span>
+              </div>
+              <h3 class="item-title">출퇴근 시간만 바꿔도 교통비 최대 83.3% 환급 | K-패스 시차출퇴근 12월까지</h3>
+              <p class="item-desc">출퇴근 시간을 시차출퇴근으로 바꾸면 교통비를 최대 83.3%까지 환급받는 K-패스, 12월까지.</p>
+            </a>
+          </article>
+
+          <!-- 22 -->
+          <article class="showcase-item" data-category="item">
+            <a href="https://www.youtube.com/shorts/h98E2rEgBYg" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-thumb">
+                <img
+                  src="https://i.ytimg.com/vi/h98E2rEgBYg/maxresdefault.jpg"
+                  alt="다이소 vs 올리브영 영양제, 한 달 얼마 나올까?"
+                  width="1280"
+                  height="720"
+                  
+                  onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/h98E2rEgBYg/hqdefault.jpg';"
+                />
+                <span class="thumb-play" aria-hidden="true"></span>
+                <span class="thumb-index">22</span>
+              </div>
+              <div class="item-meta">
+                <span>가성비 꿀템</span>
+                <span class="sep">/</span>
+                <span class="tag-sub">영양제 가격</span>
+              </div>
+              <h3 class="item-title">다이소 vs 올리브영 영양제, 한 달 얼마 나올까?</h3>
+              <p class="item-desc">다이소와 올리브영 영양제를 한 달 기준으로 얼마씩 나오는지 직접 비교.</p>
+            </a>
+          </article>
+
+          <!-- 23 -->
+          <article class="showcase-item" data-category="item">
+            <a href="https://www.youtube.com/shorts/2BQZbxb5Y5A" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-thumb">
+                <img
+                  src="https://i.ytimg.com/vi/2BQZbxb5Y5A/maxresdefault.jpg"
+                  alt="12월 한파 전, 3만 원 안 쓰고 끝내는 방한 꿀템 3가지"
+                  width="1280"
+                  height="720"
+                  
+                  onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/2BQZbxb5Y5A/hqdefault.jpg';"
+                />
+                <span class="thumb-play" aria-hidden="true"></span>
+                <span class="thumb-index">23</span>
+              </div>
+              <div class="item-meta">
+                <span>가성비 꿀템</span>
+                <span class="sep">/</span>
+                <span class="tag-sub">방한 꿀템</span>
+              </div>
+              <h3 class="item-title">12월 한파 전, 3만 원 안 쓰고 끝내는 방한 꿀템 3가지</h3>
+              <p class="item-desc">3만 원 안 쓰고 12월 한파를 버티는 방한 꿀템 3가지.</p>
+            </a>
+          </article>
+
+          <!-- 24 -->
+          <article class="showcase-item" data-category="benefit">
+            <a href="https://www.youtube.com/shorts/alFrK0Xd2Ms" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-thumb">
+                <img
+                  src="https://i.ytimg.com/vi/alFrK0Xd2Ms/maxresdefault.jpg"
+                  alt="모르면 손해! 2026 탄소중립포인트 신청부터 현금 입금까지 30초 정리"
+                  width="1280"
+                  height="720"
+                  
+                  onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/alFrK0Xd2Ms/hqdefault.jpg';"
+                />
+                <span class="thumb-play" aria-hidden="true"></span>
+                <span class="thumb-index">24</span>
+              </div>
+              <div class="item-meta">
+                <span>생활 혜택</span>
+                <span class="sep">/</span>
+                <span class="tag-sub">탄소중립포인트</span>
+              </div>
+              <h3 class="item-title">모르면 손해! 2026 탄소중립포인트 신청부터 현금 입금까지 30초 정리</h3>
+              <p class="item-desc">2026 탄소중립포인트 신청부터 현금 입금까지 30초로 정리.</p>
+            </a>
+          </article>
+
+          <!-- 25 -->
+          <article class="showcase-item" data-category="tip">
+            <a href="https://www.youtube.com/shorts/EioYhehaLAQ" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-thumb">
+                <img
+                  src="https://i.ytimg.com/vi/EioYhehaLAQ/maxresdefault.jpg"
+                  alt="다 쓴 핫팩 그냥 버리셨나요? 100% 재활용하는 꿀팁 3가지"
+                  width="1280"
+                  height="720"
+                  
+                  onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/EioYhehaLAQ/hqdefault.jpg';"
+                />
+                <span class="thumb-play" aria-hidden="true"></span>
+                <span class="thumb-index">25</span>
+              </div>
+              <div class="item-meta">
+                <span>생활꿀팁</span>
+                <span class="sep">/</span>
+                <span class="tag-sub">핫팩 재활용</span>
+              </div>
+              <h3 class="item-title">다 쓴 핫팩 그냥 버리셨나요? 100% 재활용하는 꿀팁 3가지</h3>
+              <p class="item-desc">다 쓴 핫팩을 그냥 버리지 않고 100% 재활용하는 방법 3가지.</p>
+            </a>
+          </article>
+
+          <!-- 26 -->
+          <article class="showcase-item" data-category="benefit">
+            <a href="https://www.youtube.com/shorts/-BBwaPaLYVE" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-thumb">
+                <img
+                  src="https://i.ytimg.com/vi/-BBwaPaLYVE/maxresdefault.jpg"
+                  alt="안 찾으면 사라지는 내 돈 3곳, 1분이면 조회 끝"
+                  width="1280"
+                  height="720"
+                  
+                  onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/-BBwaPaLYVE/hqdefault.jpg';"
+                />
+                <span class="thumb-play" aria-hidden="true"></span>
+                <span class="thumb-index">26</span>
+              </div>
+              <div class="item-meta">
+                <span>생활 혜택</span>
+                <span class="sep">/</span>
+                <span class="tag-sub">숨은 돈 찾기</span>
+              </div>
+              <h3 class="item-title">안 찾으면 사라지는 내 돈 3곳, 1분이면 조회 끝</h3>
+              <p class="item-desc">안 찾으면 사라지는 내 돈 3곳을 1분 만에 조회하는 방법.</p>
+            </a>
+          </article>
+
+          <!-- 27 -->
+          <article class="showcase-item" data-category="benefit">
+            <a href="https://www.youtube.com/shorts/lF2nKeXyw68" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-thumb">
+                <img
+                  src="https://i.ytimg.com/vi/lF2nKeXyw68/maxresdefault.jpg"
+                  alt="우체국 개인정보 유출 문자, 그냥 넘기면 손해｜30초 분쟁조정 신청법 (무료)"
+                  width="1280"
+                  height="720"
+                  
+                  onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/lF2nKeXyw68/hqdefault.jpg';"
+                />
+                <span class="thumb-play" aria-hidden="true"></span>
+                <span class="thumb-index">27</span>
+              </div>
+              <div class="item-meta">
+                <span>생활 혜택</span>
+                <span class="sep">/</span>
+                <span class="tag-sub">권리 구제</span>
+              </div>
+              <h3 class="item-title">우체국 개인정보 유출 문자, 그냥 넘기면 손해｜30초 분쟁조정 신청법 (무료)</h3>
+              <p class="item-desc">우체국 개인정보 유출 안내 문자를 받았을 때, 무료로 분쟁조정을 신청해 배상을 받는 절차.</p>
+            </a>
+          </article>
+
+          <p class="archive-note">@daily30note 유튜브 채널 공개 영상 27편 · 최신순</p>
         </div>
       </div>
     </section>
