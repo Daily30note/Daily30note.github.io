@@ -1,0 +1,6341 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>자동차정비기능사 필기 공부방 — 2027 시험일정 · 예비 고1 입문 · 무료강의 · 핵심 암기표 · 랜덤 기출 퀴즈 · 자동 오답 노트 | 일상생활 30초 노트</title>
+  <meta name="description" content="자동차를 처음 배우는 예비 고1도 혼자 준비할 수 있는 자동차정비기능사 필기 공부방입니다. 2027년 1회 시험일정과 합격 기준, 교재 연계 4주 로드맵, 무료 유튜브 강의와 CBT 사이트, 핵심 공식·암기표 36항목, 랜덤 기출 퀴즈 30문항, 자동 오답 노트와 나만의 정리노트까지 한 페이지에 담았습니다." />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+  />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --bg-subtle: #fafafa;
+      --ink: #111111;
+      --ink-secondary: #555555;
+      --ink-muted: #888888;
+      --line: #e4e4e7;
+      --line-strong: #111111;
+      --accent: #d9381e;
+      --accent-hover: #b82b14;
+      --accent-soft: #fdf3f1;
+      --container: 1120px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+      scroll-padding-top: 76px;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo',
+        'Noto Sans KR', sans-serif;
+      line-height: 1.55;
+      letter-spacing: -0.015em;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .header-inner {
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      font-weight: 800;
+      font-size: 16px;
+      letter-spacing: -0.025em;
+      white-space: nowrap;
+    }
+
+    .brand-handle {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-muted);
+    }
+
+    .brand-short {
+      display: none;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+    }
+
+    .nav-links a {
+      white-space: nowrap;
+    }
+
+    .nav-links a:hover {
+      color: var(--ink);
+    }
+
+    .nav-links a.is-current {
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 76px 0 64px;
+    }
+
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      margin-bottom: 18px;
+    }
+
+    .hero-dot {
+      width: 7px;
+      height: 7px;
+      background-color: var(--accent);
+      display: inline-block;
+    }
+
+    .hero-title {
+      font-size: clamp(2.1rem, 5.2vw, 3.5rem);
+      font-weight: 800;
+      line-height: 1.14;
+      letter-spacing: -0.035em;
+      color: var(--ink);
+      max-width: 20ch;
+      word-break: keep-all;
+    }
+
+    .hero-title .accent-text {
+      color: var(--accent);
+    }
+
+    .hero-desc {
+      margin-top: 18px;
+      font-size: clamp(1rem, 1.5vw, 1.0625rem);
+      color: var(--ink-secondary);
+      max-width: 56ch;
+      word-break: keep-all;
+    }
+
+    .hero-cta-wrap {
+      margin-top: 30px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background-color: var(--accent);
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 15px 26px;
+      border: 1px solid var(--accent);
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background-color: transparent;
+      color: var(--ink);
+      font-size: 15px;
+      font-weight: 700;
+      padding: 15px 26px;
+      border: 1px solid var(--line-strong);
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-ghost:hover {
+      background-color: var(--bg-subtle);
+    }
+
+    .hero-metrics {
+      margin-top: 56px;
+      padding-top: 28px;
+      border-top: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .metric-value {
+      font-size: clamp(1.5rem, 3vw, 2.25rem);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink);
+    }
+
+    .metric-value small {
+      font-size: 0.5em;
+      font-weight: 700;
+      letter-spacing: 0;
+      color: var(--ink-secondary);
+    }
+
+    .metric-label {
+      margin-top: 6px;
+      font-size: 13px;
+      color: var(--ink-muted);
+      font-weight: 500;
+      word-break: keep-all;
+    }
+
+    /* Section common */
+    .section {
+      padding: 80px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+
+    .section-index {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      font-size: clamp(1.5rem, 2.6vw, 2rem);
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.025em;
+    }
+
+    .section-sub {
+      margin-top: 6px;
+      font-size: 14px;
+      color: var(--ink-secondary);
+      max-width: 60ch;
+      word-break: keep-all;
+    }
+
+    .section-source {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    .section-source a {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* Starter — 00 왕초보·수포자 입문 */
+    .starter-empathy {
+      padding: 28px 26px;
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--accent);
+      background: var(--bg-subtle);
+      margin-bottom: 26px;
+    }
+
+    .starter-empathy p {
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--ink-secondary);
+      max-width: 62ch;
+      word-break: keep-all;
+    }
+
+    .starter-empathy p + p {
+      margin-top: 10px;
+    }
+
+    .starter-empathy strong {
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    .starter-lead-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+
+    .starter-lead {
+      padding: 24px 22px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .starter-tag {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .starter-lead h3 {
+      font-size: 15.5px;
+      font-weight: 800;
+      line-height: 1.4;
+      letter-spacing: -0.025em;
+      word-break: keep-all;
+    }
+
+    .starter-lead p {
+      margin-top: 9px;
+      font-size: 13px;
+      line-height: 1.65;
+      color: var(--ink-secondary);
+      word-break: keep-all;
+    }
+
+    .starter-block {
+      margin-top: 48px;
+    }
+
+    .starter-block-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 6px 18px;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    .starter-block-head h3 {
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      word-break: keep-all;
+    }
+
+    .starter-block-head p {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      word-break: keep-all;
+    }
+
+    .starter-analogies {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+
+    .starter-analogy {
+      padding: 24px 22px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .starter-analogy.is-wide {
+      grid-column: 1 / -1;
+      background: var(--accent-soft);
+    }
+
+    .starter-analogy-top {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .starter-analogy-term {
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+    }
+
+    .starter-analogy-unit {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .starter-analogy-metaphor {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      padding: 1px 7px;
+      margin-bottom: 10px;
+      white-space: nowrap;
+    }
+
+    .starter-analogy p {
+      font-size: 13.5px;
+      line-height: 1.7;
+      color: var(--ink-secondary);
+      word-break: keep-all;
+      flex: 1 1 auto;
+    }
+
+    .starter-analogy-exam {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--line);
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      word-break: keep-all;
+    }
+
+    .starter-analogy-exam strong {
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    .starter-order {
+      list-style: none;
+      border-top: 1px solid var(--line);
+    }
+
+    .starter-order li {
+      display: grid;
+      grid-template-columns: 46px minmax(0, 1fr);
+      gap: 0 16px;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .starter-order-no {
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .starter-order-title {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 8px;
+      font-size: 15.5px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      word-break: keep-all;
+    }
+
+    .starter-pill {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--ink-secondary);
+      border: 1px solid var(--line);
+      background: var(--bg-subtle);
+      padding: 1px 7px;
+      white-space: nowrap;
+    }
+
+    .starter-pill.is-accent {
+      color: var(--accent);
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .starter-order-plain {
+      margin-top: 8px;
+      font-size: 13.5px;
+      line-height: 1.65;
+      color: var(--ink);
+      word-break: keep-all;
+    }
+
+    .starter-order-plain span {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      margin-right: 6px;
+      white-space: nowrap;
+    }
+
+    .starter-order-body {
+      margin-top: 6px;
+      font-size: 13px;
+      line-height: 1.65;
+      color: var(--ink-secondary);
+      word-break: keep-all;
+    }
+
+    .starter-order-goal {
+      margin-top: 7px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    .starter-order-goal strong {
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    .starter-sheet {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+
+    .starter-card {
+      padding: 24px 22px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .starter-card-no {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+    }
+
+    .starter-card h4 {
+      margin-top: 4px;
+      font-size: 15.5px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      word-break: keep-all;
+    }
+
+    .starter-rows {
+      margin-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .starter-row {
+      display: grid;
+      grid-template-columns: 72px minmax(0, 1fr);
+      gap: 10px;
+      font-size: 13px;
+      line-height: 1.6;
+      color: var(--ink-secondary);
+      word-break: keep-all;
+    }
+
+    .starter-row dt {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink);
+      padding-top: 1px;
+    }
+
+    .starter-formula {
+      margin-top: 14px;
+      padding: 12px 14px;
+      background: var(--bg-subtle);
+      border-left: 2px solid var(--accent);
+      font-size: 13.5px;
+      line-height: 1.9;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+      word-break: keep-all;
+    }
+
+    .starter-code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--line);
+      padding: 0 5px;
+      white-space: nowrap;
+    }
+
+    .starter-table-wrap {
+      border: 1px solid var(--line);
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    table.starter-table {
+      width: 100%;
+      min-width: 640px;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+
+    table.starter-table th,
+    table.starter-table td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--line);
+      border-right: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+      word-break: keep-all;
+    }
+
+    table.starter-table th:last-child,
+    table.starter-table td:last-child {
+      border-right: 0;
+    }
+
+    table.starter-table thead th {
+      background: var(--bg-subtle);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      color: var(--ink-secondary);
+    }
+
+    table.starter-table tbody tr:last-child th,
+    table.starter-table tbody tr:last-child td {
+      border-bottom: 0;
+    }
+
+    table.starter-table tbody th {
+      font-weight: 800;
+      white-space: nowrap;
+      color: var(--ink);
+    }
+
+    table.starter-table td.starter-keys {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+      color: var(--ink);
+    }
+
+    .starter-note {
+      margin-top: 12px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      word-break: keep-all;
+    }
+
+    .starter-videos {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+
+    .starter-video {
+      display: flex;
+      flex-direction: column;
+      padding: 22px 20px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      transition: background-color 0.15s ease;
+    }
+
+    .starter-video:hover {
+      background: var(--bg-subtle);
+    }
+
+    .starter-video-no {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .starter-video h4 {
+      font-size: 14px;
+      font-weight: 800;
+      line-height: 1.45;
+      letter-spacing: -0.02em;
+      word-break: keep-all;
+    }
+
+    .starter-video-meta {
+      margin-top: 6px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      word-break: keep-all;
+    }
+
+    .starter-video p {
+      margin-top: 10px;
+      font-size: 13px;
+      line-height: 1.65;
+      color: var(--ink-secondary);
+      word-break: keep-all;
+      flex: 1 1 auto;
+    }
+
+    .starter-video a {
+      margin-top: 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+      border-bottom: 1px solid var(--line-strong);
+      padding-bottom: 3px;
+      align-self: flex-start;
+    }
+
+    .starter-video a:hover {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    .starter-checklist {
+      border: 1px solid var(--line);
+    }
+
+    .starter-check-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 15px 20px;
+      background: var(--bg-subtle);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .starter-check-head p {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      word-break: keep-all;
+    }
+
+    .starter-check-head-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .starter-check-count {
+      font-size: 13px;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .starter-check-list {
+      list-style: none;
+    }
+
+    .starter-check-list li + li {
+      border-top: 1px solid var(--line);
+    }
+
+    .starter-check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 16px 20px;
+      cursor: pointer;
+    }
+
+    .starter-day {
+      flex: 0 0 46px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      padding-top: 3px;
+      white-space: nowrap;
+    }
+
+    .starter-check-item input {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 16px;
+      height: 16px;
+      flex: 0 0 16px;
+      margin-top: 3px;
+      border: 1px solid #c9c9cf;
+      background: #ffffff;
+      position: relative;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .starter-check-item input:checked {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .starter-check-item input:checked::after {
+      content: '';
+      position: absolute;
+      left: 5px;
+      top: 1px;
+      width: 4px;
+      height: 9px;
+      border: solid #ffffff;
+      border-width: 0 2px 2px 0;
+      transform: rotate(45deg);
+    }
+
+    .starter-check-text {
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: var(--ink-secondary);
+      word-break: keep-all;
+    }
+
+    .starter-check-text strong {
+      display: block;
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 2px;
+    }
+
+    .starter-check-item input:checked ~ .starter-check-text,
+    .starter-check-item input:checked ~ .starter-check-text strong {
+      color: var(--ink-muted);
+      text-decoration: line-through;
+    }
+
+    .starter-ask {
+      margin-top: 28px;
+      padding: 26px 24px;
+      border: 1px solid var(--line-strong);
+      background: var(--bg);
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 12px;
+    }
+
+    .starter-ask h3 {
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      word-break: keep-all;
+    }
+
+    .starter-ask p {
+      font-size: 13.5px;
+      line-height: 1.7;
+      color: var(--ink-secondary);
+      max-width: 62ch;
+      word-break: keep-all;
+    }
+
+    .starter-ask-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-top: 2px;
+    }
+
+    .starter-ask-list li {
+      position: relative;
+      padding-left: 13px;
+      font-size: 13px;
+      color: var(--ink-secondary);
+      word-break: keep-all;
+    }
+
+    .starter-ask-list li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 5px;
+      height: 5px;
+      background: var(--accent);
+    }
+
+    @media (max-width: 820px) {
+      .starter-lead-grid,
+      .starter-videos {
+        grid-template-columns: 1fr;
+      }
+
+      .starter-analogies {
+        grid-template-columns: 1fr;
+      }
+
+      .starter-sheet {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .starter-empathy {
+        padding: 20px 18px;
+      }
+
+      .starter-empathy p {
+        font-size: 14px;
+      }
+
+      .starter-block {
+        margin-top: 40px;
+      }
+
+      .starter-order li {
+        grid-template-columns: 34px minmax(0, 1fr);
+        gap: 0 10px;
+        padding: 16px 0;
+      }
+
+      .starter-order-no {
+        font-size: 18px;
+      }
+
+      .starter-row {
+        grid-template-columns: 62px minmax(0, 1fr);
+      }
+
+      table.starter-table {
+        min-width: 0;
+      }
+
+      table.starter-table thead {
+        display: none;
+      }
+
+      table.starter-table tbody tr {
+        display: block;
+        padding: 14px 16px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      table.starter-table tbody tr:last-child {
+        border-bottom: 0;
+      }
+
+      table.starter-table th,
+      table.starter-table td {
+        display: block;
+        border: 0;
+        padding: 0;
+      }
+
+      table.starter-table tbody th {
+        font-size: 14.5px;
+        margin-bottom: 5px;
+      }
+
+      table.starter-table td.starter-keys {
+        font-size: 12px;
+        color: var(--ink);
+        margin-bottom: 4px;
+      }
+
+      table.starter-table td:last-child {
+        font-size: 12.5px;
+        color: var(--ink-secondary);
+      }
+
+      .starter-ask {
+        padding: 20px 18px;
+      }
+
+      .starter-check-head {
+        padding: 13px 16px;
+      }
+
+      .starter-check-item {
+        padding: 14px 16px;
+        gap: 10px;
+      }
+
+      .starter-day {
+        flex: 0 0 40px;
+      }
+    }
+
+    /* Info cards */
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+
+    .info-card {
+      padding: 26px 24px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: var(--bg);
+    }
+
+    .info-card h3 {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+
+    .info-card p {
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      word-break: keep-all;
+    }
+
+    .info-card strong {
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    /* Schedule table */
+    .table-wrap {
+      border: 1px solid var(--line);
+      overflow-x: auto;
+    }
+
+    table.schedule {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      min-width: 760px;
+    }
+
+    table.schedule caption {
+      text-align: left;
+      padding: 14px 16px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      border-bottom: 1px solid var(--line);
+      background: var(--bg-subtle);
+    }
+
+    table.schedule th,
+    table.schedule td {
+      padding: 14px 14px;
+      border-bottom: 1px solid var(--line);
+      border-right: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+      white-space: nowrap;
+    }
+
+    table.schedule th:last-child,
+    table.schedule td:last-child {
+      border-right: 0;
+    }
+
+    table.schedule thead th {
+      background: var(--bg);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--ink-secondary);
+    }
+
+    table.schedule tbody tr:last-child td {
+      border-bottom: 0;
+    }
+
+    table.schedule tbody th {
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    table.schedule td .now[hidden] {
+      display: none;
+    }
+
+    table.schedule td .now {
+      display: inline-block;
+      margin-left: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #ffffff;
+      background: var(--accent);
+      padding: 1px 6px;
+      vertical-align: 1px;
+    }
+
+    table.schedule td small {
+      display: block;
+      color: var(--ink-muted);
+      font-size: 12px;
+      margin-top: 2px;
+    }
+
+    .schedule-note {
+      margin-top: 14px;
+      font-size: 13px;
+      color: var(--ink-secondary);
+      word-break: keep-all;
+    }
+
+    .schedule-note strong {
+      color: var(--ink);
+    }
+
+    /* Strategy */
+    .plan-grid {
+      margin-top: 36px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0;
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+
+    .plan-card {
+      padding: 24px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .plan-step {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+    }
+
+    .plan-title {
+      margin-top: 4px;
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .plan-body {
+      margin-top: 8px;
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      word-break: keep-all;
+    }
+
+    /* Lecture cards */
+    .lecture-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+
+    .lecture-card {
+      display: flex;
+      flex-direction: column;
+      padding: 26px 24px 22px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: var(--bg);
+      transition: background-color 0.15s ease;
+    }
+
+    .lecture-card:hover {
+      background: var(--bg-subtle);
+    }
+
+    .lecture-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+    }
+
+    .lecture-no {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .lecture-tag {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      padding: 1px 6px;
+      letter-spacing: 0.02em;
+    }
+
+    .lecture-subject {
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      word-break: keep-all;
+    }
+
+    .lecture-teacher {
+      margin-top: 3px;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .lecture-desc {
+      margin-top: 12px;
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      word-break: keep-all;
+      flex: 1 1 auto;
+    }
+
+    .lecture-meta {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .lecture-links {
+      margin-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .lecture-links a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink);
+      border-bottom: 1px solid transparent;
+      padding-bottom: 2px;
+    }
+
+    .lecture-links a:hover {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    .lecture-links a span.arrow {
+      color: var(--ink-muted);
+      font-weight: 400;
+    }
+
+    .lecture-links a:hover span.arrow {
+      color: var(--accent);
+    }
+
+    .lecture-note {
+      margin-top: 6px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      word-break: keep-all;
+    }
+
+    .lecture-footnote {
+      margin-top: 18px;
+      padding: 16px 18px;
+      border: 1px solid var(--line);
+      background: var(--bg-subtle);
+      font-size: 13px;
+      color: var(--ink-secondary);
+      word-break: keep-all;
+    }
+
+    .lecture-footnote strong {
+      color: var(--ink);
+    }
+
+    /* Tabs */
+    .tabs {
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+      margin-bottom: 26px;
+    }
+
+    .tab {
+      background: none;
+      border: none;
+      border-bottom: 2px solid transparent;
+      padding: 0 0 10px;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .tab:hover {
+      color: var(--ink);
+    }
+
+    .tab[aria-selected='true'] {
+      color: var(--ink);
+      border-bottom-color: var(--accent);
+      font-weight: 800;
+    }
+
+    .tab-panel[hidden] {
+      display: none;
+    }
+
+    .note-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+
+    .note-block {
+      padding: 22px 22px 20px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .note-block.is-wide {
+      grid-column: 1 / -1;
+    }
+
+    .note-block h4 {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .formula {
+      padding: 9px 0;
+      border-bottom: 1px dashed var(--line);
+    }
+
+    .formula:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .formula-expr {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0;
+      color: var(--ink);
+      word-break: break-word;
+    }
+
+    .formula-desc {
+      margin-top: 3px;
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+      word-break: keep-all;
+    }
+
+    .mini-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      margin-top: 4px;
+    }
+
+    .mini-table th,
+    .mini-table td {
+      border: 1px solid var(--line);
+      padding: 8px 10px;
+      text-align: left;
+      white-space: nowrap;
+    }
+
+    .mini-table th {
+      background: var(--bg-subtle);
+      font-size: 12px;
+      color: var(--ink-secondary);
+      font-weight: 700;
+    }
+
+    .mini-table td.num {
+      font-variant-numeric: tabular-nums;
+      font-weight: 600;
+    }
+
+    .note-caution {
+      margin-top: 18px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      word-break: keep-all;
+    }
+
+    /* Progress */
+    .progress-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 20px 22px;
+      border: 1px solid var(--line);
+      background: var(--bg-subtle);
+      margin-bottom: 26px;
+    }
+
+    .progress-summary {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .progress-value {
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      font-variant-numeric: tabular-nums;
+      color: var(--accent);
+    }
+
+    .progress-label {
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+    }
+
+    .progress-bar {
+      flex: 1 1 240px;
+      height: 6px;
+      background: #ececee;
+      position: relative;
+      min-width: 180px;
+    }
+
+    .progress-bar span {
+      position: absolute;
+      inset: 0 auto 0 0;
+      width: 0%;
+      background: var(--accent);
+      transition: width 0.25s ease;
+    }
+
+    .btn-reset {
+      background: none;
+      border: 1px solid var(--line-strong);
+      padding: 9px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-reset:hover {
+      background: #ffffff;
+    }
+
+    .check-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+
+    .check-group {
+      padding: 22px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .check-group-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .check-group h4 {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .check-count {
+      font-size: 12px;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .check-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 6px 0;
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      cursor: pointer;
+      word-break: keep-all;
+    }
+
+    .check-item input {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 16px;
+      height: 16px;
+      flex: 0 0 16px;
+      margin-top: 2px;
+      border: 1px solid #c9c9cf;
+      background: #ffffff;
+      position: relative;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .check-item input:checked {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .check-item input:checked::after {
+      content: '';
+      position: absolute;
+      left: 5px;
+      top: 1px;
+      width: 4px;
+      height: 9px;
+      border: solid #ffffff;
+      border-width: 0 2px 2px 0;
+      transform: rotate(45deg);
+    }
+
+    .check-item input:checked + span {
+      color: var(--ink-muted);
+      text-decoration: line-through;
+    }
+
+    /* Resources */
+    .resource-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+
+    .resource {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding: 24px 22px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      transition: background-color 0.15s ease;
+    }
+
+    .resource:hover {
+      background: var(--bg-subtle);
+    }
+
+    .resource-flag {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+    }
+
+    .resource-name {
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .resource-name span.arrow {
+      color: var(--ink-muted);
+      font-weight: 400;
+    }
+
+    .resource:hover .resource-name span.arrow {
+      color: var(--accent);
+    }
+
+    .resource-desc {
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      word-break: keep-all;
+    }
+
+    .resource-url {
+      font-size: 12px;
+      color: var(--ink-muted);
+      word-break: break-all;
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--line);
+      padding: 40px 0 56px;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    .footer-inner a {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    /* Study tools — 공통 버튼 · 칩 */
+    [hidden] {
+      display: none !important;
+    }
+
+    .btn-solid {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--ink);
+      color: #ffffff;
+      border: 1px solid var(--ink);
+      padding: 11px 20px;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-solid:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .btn-solid:disabled {
+      background: #c9c9cf;
+      border-color: #c9c9cf;
+      cursor: not-allowed;
+    }
+
+    .btn-line {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: #ffffff;
+      color: var(--ink);
+      border: 1px solid var(--line-strong);
+      padding: 11px 20px;
+      font-size: 14px;
+      font-weight: 600;
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-line:hover {
+      background: var(--bg-subtle);
+    }
+
+    .chip-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      color: var(--ink-secondary);
+      padding: 7px 13px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .chip:hover {
+      border-color: var(--ink-muted);
+      color: var(--ink);
+    }
+
+    .chip[aria-pressed='true'] {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #ffffff;
+    }
+
+    /* 암기표 */
+    .memo-summary {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px 20px;
+      padding: 16px 20px;
+      border: 1px solid var(--line);
+      background: var(--bg-subtle);
+      margin-bottom: 24px;
+    }
+
+    .memo-summary-copy {
+      font-size: 13px;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+    }
+
+    .memo-summary-copy b {
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .memo-summary .progress-bar {
+      flex: 1 1 240px;
+    }
+
+    .memo-matrix {
+      margin-bottom: 26px;
+    }
+
+    .memo-matrix table {
+      min-width: 680px;
+    }
+
+    .memo-matrix caption {
+      text-align: left;
+      padding: 12px 14px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      border-bottom: 1px solid var(--line);
+      background: var(--bg-subtle);
+    }
+
+    .memo-matrix th,
+    .memo-matrix td {
+      white-space: normal;
+      word-break: keep-all;
+      vertical-align: top;
+    }
+
+    .memo-matrix tbody th {
+      background: #ffffff;
+      color: var(--ink);
+      font-size: 13px;
+      width: 150px;
+    }
+
+    .memo-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .memo-table {
+      border: 1px solid var(--line);
+    }
+
+    .memo-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.25fr) 132px 92px;
+      gap: 14px;
+      padding: 10px 18px;
+      background: var(--bg-subtle);
+      border-bottom: 1px solid var(--line);
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+    }
+
+    .memo-list {
+      list-style: none;
+    }
+
+    .memo-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.25fr) 132px 92px;
+      grid-template-areas: 'name expr badge check';
+      gap: 14px;
+      align-items: start;
+      padding: 16px 18px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .memo-row:last-child {
+      border-bottom: 0;
+    }
+
+    .memo-name {
+      grid-area: name;
+    }
+
+    .memo-expr {
+      grid-area: expr;
+    }
+
+    .memo-badge-cell {
+      grid-area: badge;
+    }
+
+    .memo-check-cell {
+      grid-area: check;
+    }
+
+    .memo-row.is-learned {
+      background: var(--bg-subtle);
+    }
+
+    .memo-row.is-learned .memo-title,
+    .memo-row.is-learned .memo-expr {
+      color: var(--ink-muted);
+      text-decoration: line-through;
+      text-decoration-thickness: 1px;
+    }
+
+    .memo-subject {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--ink-muted);
+      margin-bottom: 3px;
+    }
+
+    .memo-title {
+      display: block;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      word-break: keep-all;
+    }
+
+    .memo-desc {
+      margin-top: 3px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      word-break: keep-all;
+    }
+
+    .memo-expr {
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.65;
+      letter-spacing: 0;
+      word-break: break-word;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .memo-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      line-height: 1.45;
+      color: var(--accent);
+      border: 1px solid rgba(217, 56, 30, 0.35);
+      padding: 3px 7px;
+      word-break: keep-all;
+    }
+
+    .memo-check {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: none;
+      border: 1px solid var(--line);
+      padding: 5px 9px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .memo-check:hover {
+      border-color: var(--ink-muted);
+      color: var(--ink);
+    }
+
+    .memo-check .box {
+      width: 12px;
+      height: 12px;
+      border: 1px solid #c9c9cf;
+      display: inline-block;
+      position: relative;
+      flex: 0 0 12px;
+      background: #ffffff;
+    }
+
+    .memo-check[aria-pressed='true'] {
+      color: var(--ink);
+      border-color: var(--ink);
+    }
+
+    .memo-check[aria-pressed='true'] .box {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .memo-check[aria-pressed='true'] .box::after {
+      content: '';
+      position: absolute;
+      left: 3px;
+      top: 0;
+      width: 3px;
+      height: 7px;
+      border: solid #ffffff;
+      border-width: 0 2px 2px 0;
+      transform: rotate(45deg);
+    }
+
+    .memo-empty {
+      padding: 26px 18px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    /* 랜덤 기출 CBT */
+    .quiz-setup {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      border: 1px solid var(--line);
+      padding: 22px;
+    }
+
+    .quiz-field {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 14px;
+    }
+
+    .quiz-field-label {
+      flex: 0 0 52px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+    }
+
+    .quiz-launch {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px 16px;
+      padding-top: 16px;
+      border-top: 1px dashed var(--line);
+    }
+
+    .quiz-hint {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      word-break: keep-all;
+    }
+
+    .quiz-stage {
+      border: 1px solid var(--line);
+    }
+
+    .quiz-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 12px;
+      padding: 11px 18px;
+      background: var(--bg-subtle);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .quiz-bar-left,
+    .quiz-bar-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .quiz-progress-text {
+      font-size: 13px;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .quiz-timer,
+    .quiz-score {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .quiz-progress-track {
+      height: 3px;
+      background: #ececee;
+    }
+
+    .quiz-progress-track span {
+      display: block;
+      height: 100%;
+      width: 0%;
+      background: var(--accent);
+      transition: width 0.25s ease;
+    }
+
+    .quiz-card {
+      padding: 26px 24px 24px;
+    }
+
+    .quiz-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .quiz-subject {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: var(--accent);
+      border: 1px solid rgba(217, 56, 30, 0.35);
+      padding: 2px 8px;
+    }
+
+    .quiz-num {
+      font-size: 12px;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.04em;
+    }
+
+    .quiz-question {
+      font-size: clamp(1.02rem, 2vw, 1.22rem);
+      font-weight: 700;
+      line-height: 1.55;
+      letter-spacing: -0.02em;
+      word-break: keep-all;
+      margin-bottom: 20px;
+    }
+
+    .quiz-options {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .opt {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      width: 100%;
+      text-align: left;
+      padding: 13px 16px;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      font-size: 14.5px;
+      line-height: 1.55;
+      color: var(--ink);
+      word-break: keep-all;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .opt:hover:not(:disabled) {
+      border-color: var(--ink);
+    }
+
+    .opt:disabled {
+      cursor: default;
+    }
+
+    .opt-no {
+      flex: 0 0 auto;
+      font-weight: 800;
+      font-size: 13px;
+      color: var(--ink-muted);
+      line-height: 1.7;
+    }
+
+    .opt-text {
+      flex: 1 1 auto;
+    }
+
+    .opt-mark {
+      flex: 0 0 auto;
+      font-size: 12px;
+      font-weight: 800;
+      line-height: 1.85;
+      letter-spacing: 0.02em;
+    }
+
+    .opt.is-correct {
+      border-color: var(--ink);
+      background: var(--bg-subtle);
+    }
+
+    .opt.is-correct .opt-no,
+    .opt.is-correct .opt-mark {
+      color: var(--ink);
+    }
+
+    .opt.is-wrong {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .opt.is-wrong .opt-no,
+    .opt.is-wrong .opt-mark {
+      color: var(--accent);
+    }
+
+    .quiz-explain {
+      margin-top: 20px;
+      padding: 16px 18px;
+      border: 1px solid var(--line);
+      background: var(--bg-subtle);
+    }
+
+    .quiz-explain-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+
+    .explain-label {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+    }
+
+    .explain-result {
+      font-size: 12.5px;
+      font-weight: 800;
+    }
+
+    .explain-result.is-ok {
+      color: var(--ink);
+    }
+
+    .explain-result.is-ng {
+      color: var(--accent);
+    }
+
+    .explain-body {
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      line-height: 1.75;
+      word-break: keep-all;
+    }
+
+    .explain-body b {
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    .explain-tip {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px dashed #dcdce0;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      line-height: 1.65;
+      word-break: keep-all;
+    }
+
+    .quiz-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .star {
+      background: none;
+      border: 0;
+      padding: 2px 4px;
+      font-size: 17px;
+      line-height: 1;
+      color: #c9c9cf;
+      transition: color 0.15s ease;
+    }
+
+    .star:hover {
+      color: var(--ink-muted);
+    }
+
+    .star[aria-pressed='true'] {
+      color: var(--accent);
+    }
+
+    .quiz-result {
+      border: 1px solid var(--line);
+      padding: 30px 24px;
+      text-align: center;
+    }
+
+    .result-label {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+    }
+
+    .result-score {
+      display: flex;
+      align-items: baseline;
+      justify-content: center;
+      gap: 6px;
+      margin-top: 10px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .result-score strong {
+      font-size: 54px;
+      font-weight: 800;
+      line-height: 1;
+      letter-spacing: -0.04em;
+    }
+
+    .result-score span {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+
+    .result-sub {
+      margin-top: 8px;
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      word-break: keep-all;
+    }
+
+    .result-breakdown {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 18px;
+    }
+
+    .result-breakdown li {
+      border: 1px solid var(--line);
+      padding: 6px 10px;
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+    }
+
+    .result-breakdown b {
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .result-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    /* 오답 노트 */
+    .wn-stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+
+    .wn-stat {
+      padding: 18px 20px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .wn-stat-value {
+      display: block;
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.2;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .wn-stat-label {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    .wn-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 22px 0 16px;
+    }
+
+    .wn-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .wn-actions .btn-solid,
+    .wn-actions .btn-line {
+      padding: 9px 14px;
+      font-size: 13px;
+    }
+
+    .wn-list {
+      list-style: none;
+      border-top: 1px solid var(--line);
+    }
+
+    .wn-item {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .wn-item-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 9px;
+    }
+
+    .wn-item-head .star {
+      margin-left: auto;
+    }
+
+    .wn-badge {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--ink-secondary);
+      border: 1px solid var(--line);
+      padding: 2px 7px;
+    }
+
+    .wn-badge.is-wrong {
+      color: var(--accent);
+      border-color: rgba(217, 56, 30, 0.35);
+    }
+
+    .wn-q {
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.6;
+      word-break: keep-all;
+    }
+
+    .wn-detail {
+      margin-top: 10px;
+      border: 1px solid var(--line);
+      background: var(--bg-subtle);
+    }
+
+    .wn-detail summary {
+      cursor: pointer;
+      padding: 9px 14px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink-secondary);
+    }
+
+    .wn-detail summary:hover {
+      color: var(--ink);
+    }
+
+    .wn-detail-body {
+      padding: 0 14px 14px;
+      font-size: 13px;
+      color: var(--ink-secondary);
+      line-height: 1.7;
+      word-break: keep-all;
+    }
+
+    .wn-ans {
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    .wn-item-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .wn-item-actions button {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      padding: 6px 11px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .wn-item-actions button:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+
+    .wn-empty {
+      border: 1px solid var(--line);
+      border-top: 0;
+      padding: 30px 20px;
+      text-align: center;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      word-break: keep-all;
+    }
+
+    /* 실기 단답형 */
+    .prac-summary {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+
+    .prac-stat {
+      padding: 16px 18px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .prac-stat-value {
+      display: block;
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.2;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .prac-stat-value.is-known {
+      color: var(--ink);
+    }
+
+    .prac-stat-value.is-confused {
+      color: var(--accent);
+    }
+
+    .prac-stat-label {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    .prac-progress-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 16px;
+      padding: 14px 18px;
+      border: 1px solid var(--line);
+      border-top: 0;
+      background: var(--bg-subtle);
+      margin-bottom: 22px;
+    }
+
+    .prac-progress-copy {
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .prac-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .prac-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .prac-actions .btn-line,
+    .prac-actions .btn-reset {
+      padding: 9px 14px;
+      font-size: 13px;
+    }
+
+    .prac-actions .btn-line[aria-pressed='true'] {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #ffffff;
+    }
+
+    .prac-stage {
+      border: 1px solid var(--line);
+    }
+
+    .prac-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 12px;
+      padding: 11px 18px;
+      background: var(--bg-subtle);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .prac-bar-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .prac-theme {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: var(--accent);
+      border: 1px solid rgba(217, 56, 30, 0.35);
+      padding: 2px 8px;
+    }
+
+    .prac-index {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .prac-state {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-muted);
+    }
+
+    .prac-state.is-know {
+      color: var(--ink);
+    }
+
+    .prac-state.is-confuse {
+      color: var(--accent);
+    }
+
+    .prac-progress-track {
+      height: 3px;
+      background: #ececee;
+    }
+
+    .prac-progress-track span {
+      display: block;
+      height: 100%;
+      width: 0%;
+      background: var(--accent);
+      transition: width 0.25s ease;
+    }
+
+    .prac-card {
+      padding: 26px 24px 24px;
+    }
+
+    .prac-question {
+      font-size: clamp(1.02rem, 2vw, 1.22rem);
+      font-weight: 700;
+      line-height: 1.6;
+      letter-spacing: -0.02em;
+      word-break: keep-all;
+      margin-bottom: 18px;
+    }
+
+    .prac-self {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .prac-self-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      padding: 8px 16px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink-secondary);
+      transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .prac-self-btn:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+
+    .prac-self-btn.is-known {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #ffffff;
+    }
+
+    .prac-self-btn.is-confused {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .prac-reveal {
+      width: 100%;
+    }
+
+    .prac-reveal.is-open {
+      background: #ffffff;
+      color: var(--ink);
+      border-color: var(--line-strong);
+    }
+
+    .prac-reveal.is-open:hover {
+      background: var(--bg-subtle);
+      color: var(--ink);
+      border-color: var(--line-strong);
+    }
+
+    .prac-answer {
+      margin-top: 16px;
+      padding: 16px 18px;
+      border: 1px solid var(--line);
+      background: var(--bg-subtle);
+    }
+
+    .prac-answer-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+
+    .prac-answer-body {
+      font-size: 14px;
+      line-height: 1.8;
+      color: var(--ink);
+      white-space: pre-line;
+      word-break: keep-all;
+    }
+
+    .prac-keywords {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px dashed #dcdce0;
+    }
+
+    .prac-keyword-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .prac-keyword {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      padding: 6px 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .prac-keyword:hover {
+      border-color: var(--ink-muted);
+      color: var(--ink);
+    }
+
+    .prac-keyword[aria-pressed='true'] {
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+
+    .prac-keyword[aria-pressed='true']::before {
+      content: '✓ ';
+      color: var(--accent);
+      font-weight: 800;
+    }
+
+    .prac-score {
+      margin-top: 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink-secondary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .prac-nav {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .prac-nav .btn-line:disabled,
+    .prac-nav .btn-solid:disabled {
+      opacity: 0.42;
+      cursor: default;
+    }
+
+    .prac-empty {
+      border: 1px solid var(--line);
+      padding: 30px 20px;
+      text-align: center;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+    }
+
+    /* 나만의 정리노트 */
+    .notes-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 340px) minmax(0, 1fr);
+      gap: 32px;
+      align-items: start;
+    }
+
+    .note-form {
+      border: 1px solid var(--line);
+      padding: 22px;
+      background: var(--bg);
+    }
+
+    .note-form-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .note-form-head h3 {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .note-form-mode {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+    }
+
+    .note-field {
+      display: block;
+      margin-bottom: 14px;
+    }
+
+    .note-field > span {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+    }
+
+    .note-field input[type='text'],
+    .note-field select,
+    .note-field textarea,
+    .notes-search input {
+      width: 100%;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      padding: 10px 12px;
+      font-family: inherit;
+      font-size: 14px;
+      line-height: 1.55;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+      border-radius: 0;
+    }
+
+    .note-field textarea {
+      resize: vertical;
+      min-height: 132px;
+    }
+
+    .note-field input:focus,
+    .note-field select:focus,
+    .note-field textarea:focus,
+    .notes-search input:focus {
+      outline: none;
+      border-color: var(--ink);
+    }
+
+    .note-field input::placeholder,
+    .note-field textarea::placeholder,
+    .notes-search input::placeholder {
+      color: #a8a8ae;
+    }
+
+    .note-form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .note-form-actions .btn-solid,
+    .note-form-actions .btn-line {
+      flex: 1 1 auto;
+      padding: 10px 16px;
+      font-size: 13.5px;
+    }
+
+    .note-form-msg {
+      min-height: 18px;
+      margin-top: 10px;
+      font-size: 12.5px;
+      color: var(--accent);
+      word-break: keep-all;
+    }
+
+    .note-form-msg.is-ok {
+      color: var(--ink-secondary);
+    }
+
+    .note-backup {
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px dashed var(--line);
+    }
+
+    .note-backup-label {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+      margin-bottom: 8px;
+    }
+
+    .note-backup-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .note-backup-actions .btn-line {
+      padding: 8px 12px;
+      font-size: 12.5px;
+      cursor: pointer;
+    }
+
+    .note-backup-hint {
+      margin-top: 8px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      line-height: 1.6;
+      word-break: keep-all;
+    }
+
+    .notes-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .notes-search input {
+      width: 220px;
+      max-width: 100%;
+      padding: 8px 12px;
+      font-size: 13px;
+    }
+
+    .notes-count {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      margin-bottom: 10px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .note-list {
+      list-style: none;
+      border-top: 1px solid var(--line);
+    }
+
+    .note-item {
+      padding: 18px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .note-item-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 7px;
+    }
+
+    .note-item-subject {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: var(--accent);
+      border: 1px solid rgba(217, 56, 30, 0.35);
+      padding: 2px 8px;
+    }
+
+    .note-item-tags {
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+
+    .note-item-title {
+      font-size: 15.5px;
+      font-weight: 800;
+      line-height: 1.5;
+      letter-spacing: -0.02em;
+      word-break: keep-all;
+    }
+
+    .note-item-body {
+      margin-top: 7px;
+      font-size: 13.5px;
+      line-height: 1.75;
+      color: var(--ink-secondary);
+      white-space: pre-line;
+      word-break: keep-all;
+    }
+
+    .note-item-foot {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 12px;
+      margin-top: 12px;
+    }
+
+    .note-item-source {
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+
+    .note-item-source a {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .note-item-actions {
+      display: flex;
+      gap: 6px;
+    }
+
+    .note-item-actions button {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      padding: 5px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .note-item-actions button:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+
+    .notes-empty {
+      border: 1px solid var(--line);
+      border-top: 0;
+      padding: 34px 20px;
+      text-align: center;
+      font-size: 13.5px;
+      line-height: 1.8;
+      color: var(--ink-muted);
+      word-break: keep-all;
+    }
+
+    .notes-empty strong {
+      color: var(--ink-secondary);
+      font-weight: 700;
+    }
+
+    /* 스크랩 공통 */
+    .btn-quiet {
+      background: none;
+      border: 1px solid transparent;
+      padding: 8px 10px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-quiet:hover {
+      color: var(--ink);
+    }
+
+    .btn-quiet.is-saved {
+      color: var(--ink-muted);
+      border-color: var(--line);
+      text-decoration: none;
+    }
+
+    .memo-scrap {
+      display: block;
+      margin-top: 6px;
+      background: none;
+      border: 1px solid transparent;
+      padding: 2px 0;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .memo-scrap:hover {
+      color: var(--ink);
+    }
+
+    .memo-scrap.is-saved {
+      color: var(--ink-muted);
+      text-decoration: none;
+      cursor: default;
+    }
+
+    .quiz-actions-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .scrap-toast {
+      position: fixed;
+      left: 50%;
+      bottom: 28px;
+      transform: translate(-50%, 14px);
+      background: var(--ink);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      padding: 11px 18px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 80;
+      max-width: calc(100% - 40px);
+      text-align: center;
+    }
+
+    .scrap-toast.is-on {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    /* Study tools — 반응형 */
+    .nav-short {
+      display: none;
+    }
+
+    @media (max-width: 820px) {
+      .table-wrap.memo-matrix {
+        overflow-x: auto;
+        border: 1px solid var(--line);
+      }
+
+      .memo-matrix table {
+        min-width: 560px;
+      }
+
+      .memo-head {
+        display: none;
+      }
+
+      .memo-row {
+        grid-template-columns: minmax(0, 1fr) auto;
+        grid-template-areas:
+          'name check'
+          'expr expr'
+          'badge badge';
+        gap: 10px 12px;
+        padding: 16px;
+      }
+
+      .memo-check-cell {
+        align-self: start;
+      }
+
+      .memo-badge-cell {
+        margin-top: 2px;
+      }
+
+      .memo-expr {
+        font-size: 13.5px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .nav-short {
+        display: inline;
+      }
+
+      .nav-long {
+        display: none;
+      }
+
+      .quiz-field-label {
+        flex: 0 0 100%;
+      }
+
+      .quiz-card,
+      .quiz-setup {
+        padding: 18px 16px;
+      }
+
+      .quiz-bar {
+        padding: 10px 14px;
+      }
+
+      .quiz-question {
+        font-size: 15.5px;
+      }
+
+      .opt {
+        padding: 12px 13px;
+        font-size: 14px;
+        gap: 9px;
+      }
+
+      .quiz-explain {
+        padding: 14px;
+      }
+
+      .wn-stat {
+        padding: 14px 12px;
+      }
+
+      .wn-stat-value {
+        font-size: 22px;
+      }
+
+      .wn-stat-label {
+        font-size: 11.5px;
+      }
+
+      .result-score strong {
+        font-size: 44px;
+      }
+
+      .quiz-actions .btn-solid,
+      .quiz-actions .btn-line,
+      .result-actions .btn-solid,
+      .result-actions .btn-line {
+        flex: 1 1 auto;
+        padding: 11px 14px;
+        font-size: 13.5px;
+      }
+
+      .memo-summary {
+        padding: 14px 16px;
+      }
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .lecture-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .hero-metrics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 820px) {
+      .info-grid,
+      .plan-grid,
+      .note-grid,
+      .check-grid,
+      .resource-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .note-block.is-wide {
+        grid-column: auto;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 0 20px;
+      }
+
+      .brand-handle,
+      .brand-full {
+        display: none;
+      }
+
+      .brand-short {
+        display: inline;
+        font-size: 15px;
+      }
+
+      .header-inner {
+        gap: 12px;
+      }
+
+      .nav-links {
+        gap: 13px;
+        font-size: 13px;
+        flex-wrap: nowrap;
+      }
+
+      .nav-links a.optional {
+        display: none;
+      }
+
+      .hero {
+        padding: 48px 0 52px;
+      }
+
+      .hero-metrics {
+        margin-top: 40px;
+        gap: 20px 16px;
+      }
+
+      .section {
+        padding: 56px 0;
+      }
+
+      .lecture-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .table-wrap {
+        border: 0;
+        overflow: visible;
+      }
+
+      table.schedule {
+        min-width: 0;
+        font-size: 13.5px;
+      }
+
+      table.schedule caption {
+        display: block;
+        width: 100%;
+        padding: 0 0 12px;
+        border-bottom: 0;
+        background: transparent;
+        white-space: normal;
+        word-break: keep-all;
+      }
+
+      table.schedule thead {
+        display: none;
+      }
+
+      table.schedule,
+      table.schedule tbody,
+      table.schedule tr,
+      table.schedule td,
+      table.schedule tbody th {
+        display: block;
+        width: 100%;
+      }
+
+      table.schedule tbody tr {
+        border: 1px solid var(--line);
+        margin-bottom: 12px;
+      }
+
+      table.schedule tbody th {
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+        background: var(--bg-subtle);
+        font-size: 14px;
+      }
+
+      table.schedule td {
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 2px 16px;
+        white-space: normal;
+        padding: 10px 14px;
+      }
+
+      table.schedule td::before {
+        content: attr(data-label);
+        flex: 0 0 92px;
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--ink-muted);
+      }
+
+      table.schedule td small {
+        display: block;
+        flex: 0 0 auto;
+        width: 100%;
+        text-align: right;
+        color: var(--ink-muted);
+        font-size: 12px;
+        margin-top: 0;
+      }
+
+      table.schedule tbody tr td:last-child {
+        border-bottom: 0;
+      }
+
+      .tabs {
+        gap: 16px;
+      }
+
+      .tab {
+        font-size: 13.5px;
+      }
+
+      .progress-head {
+        padding: 16px;
+      }
+
+      .progress-value {
+        font-size: 26px;
+      }
+    }
+
+    @media (max-width: 960px) {
+      .notes-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 26px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .header-inner {
+        flex-wrap: nowrap;
+        gap: 10px;
+      }
+
+      .brand {
+        flex: 0 0 auto;
+      }
+
+      .nav-links {
+        flex: 1 1 auto;
+        min-width: 0;
+        overflow-x: auto;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+      }
+
+      .nav-links::-webkit-scrollbar {
+        display: none;
+      }
+
+      .nav-links a {
+        flex: 0 0 auto;
+      }
+
+      .prac-stat {
+        padding: 13px 12px;
+      }
+
+      .prac-stat-value {
+        font-size: 20px;
+      }
+
+      .prac-card {
+        padding: 20px 16px;
+      }
+
+      .prac-bar {
+        padding: 10px 14px;
+      }
+
+      .prac-actions .btn-line,
+      .prac-actions .btn-reset {
+        flex: 1 1 auto;
+      }
+
+      .prac-nav .btn-line,
+      .prac-nav .btn-solid {
+        flex: 1 1 auto;
+        padding: 11px 12px;
+        font-size: 13.5px;
+      }
+
+      .prac-self-btn {
+        flex: 1 1 auto;
+      }
+
+      .note-form {
+        padding: 18px 16px;
+      }
+
+      .notes-search input {
+        width: 100%;
+      }
+
+      .notes-search {
+        width: 100%;
+      }
+
+      .quiz-actions-left {
+        width: 100%;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      * {
+        transition: none !important;
+      }
+    }
+  
+
+    /* ── 자동차정비기능사 공부방 전용 추가 스타일 ── */
+    .fact-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border: 1px solid var(--line);
+      margin-bottom: 28px;
+    }
+
+    .fact {
+      padding: 24px 22px;
+      border-right: 1px solid var(--line);
+    }
+
+    .fact:last-child {
+      border-right: 0;
+    }
+
+    .fact-value {
+      font-size: clamp(1.35rem, 2.6vw, 1.95rem);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink);
+    }
+
+    .fact-value small {
+      font-size: 0.55em;
+      font-weight: 700;
+      letter-spacing: 0;
+      color: var(--ink-secondary);
+      margin-left: 2px;
+    }
+
+    .fact-label {
+      margin-top: 8px;
+      font-size: 13px;
+      color: var(--ink-secondary);
+      word-break: keep-all;
+    }
+
+    .pass-block {
+      border: 1px solid var(--line);
+      padding: 26px 24px;
+      margin-bottom: 32px;
+    }
+
+    .pass-title {
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .pass-title strong {
+      color: var(--accent);
+    }
+
+    .pass-sub {
+      margin-top: 8px;
+      font-size: 14px;
+      color: var(--ink-secondary);
+      word-break: keep-all;
+    }
+
+    .pass-track {
+      position: relative;
+      height: 12px;
+      margin: 20px 0 9px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--line);
+    }
+
+    .pass-fill {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: 60%;
+      background-color: var(--accent);
+    }
+
+    .pass-mark {
+      position: absolute;
+      top: -6px;
+      bottom: -6px;
+      left: 60%;
+      width: 2px;
+      background-color: var(--ink);
+    }
+
+    .pass-labels {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .pass-labels span:nth-child(2) {
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .day-plan {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border: 1px solid var(--line);
+    }
+
+    .day-plan-item {
+      padding: 20px 20px 22px;
+      border-right: 1px solid var(--line);
+    }
+
+    .day-plan-item:last-child {
+      border-right: 0;
+    }
+
+    .day-plan-time {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .day-plan-title {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .day-plan-item p {
+      margin-top: 6px;
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      word-break: keep-all;
+    }
+
+    @media (max-width: 960px) {
+      .fact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .fact:nth-child(2) {
+        border-right: 0;
+      }
+
+      .fact:nth-child(-n + 2) {
+        border-bottom: 1px solid var(--line);
+      }
+
+      .day-plan {
+        grid-template-columns: 1fr;
+      }
+
+      .day-plan-item {
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .day-plan-item:last-child {
+        border-bottom: 0;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .nav-links {
+        overflow-x: auto;
+        scrollbar-width: none;
+        padding-bottom: 2px;
+      }
+
+      .nav-links::-webkit-scrollbar {
+        display: none;
+      }
+
+      .fact {
+        padding: 18px 16px;
+      }
+
+      .pass-block {
+        padding: 20px 16px;
+      }
+
+      .pass-labels {
+        font-size: 11px;
+      }
+    }
+  </style>
+</head>
+<body>
+<header class="site-header">
+    <div class="container header-inner">
+      <a href="../" class="brand">
+        <span class="brand-full">일상생활 30초 노트</span>
+        <span class="brand-short">자동차 공부방</span>
+        <span class="brand-handle">@daily30note</span>
+      </a>
+      <nav class="nav-links" aria-label="공부방 섹션 이동">
+        <a href="#guide">00 입문</a>
+        <a href="#videos">01 강의</a>
+        <a href="#memo" class="optional"><span class="nav-long">02 암기표</span><span class="nav-short">암기</span></a>
+        <a href="#quiz"><span class="nav-long">03 퀴즈</span><span class="nav-short">퀴즈</span></a>
+        <a href="#wrong" class="optional"><span class="nav-long">04 오답</span><span class="nav-short">오답</span></a>
+        <a href="#notes"><span class="nav-long">05 노트</span><span class="nav-short">노트</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-kicker">
+          <span class="hero-dot" aria-hidden="true"></span>
+          <span>2027년 1회 · 자동차정비기능사 필기 · 예비 고1 독학</span>
+        </div>
+
+        <h1 id="hero-heading" class="hero-title">
+          입학 전에 끝내는 <span class="accent-text">자동차정비기능사</span> 공부방
+        </h1>
+
+        <p class="hero-desc">
+          자동차를 처음 배우는 학생도 혼자 준비할 수 있게 만들었습니다. 4행정 사이클·배기량·점화순서부터 시작해
+          무료 유튜브 강의, 핵심 암기표, 랜덤 기출 퀴즈, 자동 오답 노트까지 한 페이지에 담았습니다. 하루 30분이면
+          충분합니다.
+        </p>
+
+        <div class="hero-cta-wrap">
+          <a href="#guide" class="btn-primary">
+            <span>00 입문 가이드부터</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+          <a href="#quiz" class="btn-ghost">
+            <span>30문항 퀴즈 풀기</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="hero-metrics" aria-label="자동차정비기능사 필기 핵심 지표">
+          <div>
+            <div class="metric-value" id="dday-value">D-41</div>
+            <div class="metric-label" id="dday-label">2027년 1회 필기시험 시작까지</div>
+          </div>
+          <div>
+            <div class="metric-value">60<small>문항</small></div>
+            <div class="metric-label">4지선다 CBT · 60분 · 한 과목</div>
+          </div>
+          <div>
+            <div class="metric-value">36<small>문항</small></div>
+            <div class="metric-label">60점 이상 합격 · 과락 없음</div>
+          </div>
+          <div>
+            <div class="metric-value">36<small>항목</small></div>
+            <div class="metric-label">핵심 암기표 · 30문항 기출 퀴즈</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 00 입문 가이드 & 시험 일정 -->
+    <section id="guide" class="section" aria-labelledby="guide-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index">00 / START HERE</span>
+            <h2 id="guide-heading" class="section-title">입문 가이드 &amp; 2027년 1회 일정</h2>
+            <p class="section-sub">
+              시험이 무엇을 묻는지 먼저 확인하고, 교재 한 권으로 4주 로드맵을 따라가면 됩니다. 처음 보는 용어는
+              아래 비유 카드 네 개로 먼저 이름을 붙여 두세요.
+            </p>
+          </div>
+          <p class="section-source">출처: 한국산업인력공단 2027년도 국가기술자격검정 시행공고(공고 제2026-195호)</p>
+        </div>
+
+        <div class="fact-grid">
+          <div class="fact">
+            <div class="fact-value">60<small>문항 · 60분</small></div>
+            <div class="fact-label">객관식 4지선다, 컴퓨터로 푸는 CBT</div>
+          </div>
+          <div class="fact">
+            <div class="fact-value">36<small>문항</small></div>
+            <div class="fact-label">100점 만점에 60점 이상이면 합격</div>
+          </div>
+          <div class="fact">
+            <div class="fact-value">14,500<small>원</small></div>
+            <div class="fact-label">필기 응시료 · 실기는 41,300원</div>
+          </div>
+          <div class="fact">
+            <div class="fact-value">제한<small>없음</small></div>
+            <div class="fact-label">나이·학력·경력 관계없이 응시 가능</div>
+          </div>
+        </div>
+
+        <div class="pass-block">
+          <p class="pass-title">합격선은 60문항 중 <strong>36문항</strong>입니다</p>
+          <p class="pass-sub">
+            기능사는 기사처럼 과목별 40점 과락을 따지지 않고 <strong>총점 60점</strong>만 넘으면 됩니다. 다시 말해
+            <strong>24문항까지 틀려도 합격</strong>입니다. 어려운 계산 문제 몇 개를 포기하고, 이름과 역할을 묻는
+            쉬운 문제를 놓치지 않는 쪽이 훨씬 빠릅니다.
+          </p>
+          <div class="pass-track" role="img" aria-label="60문항 중 36문항이 합격선">
+            <span class="pass-fill"></span>
+            <span class="pass-mark"></span>
+          </div>
+          <div class="pass-labels">
+            <span>0문항</span>
+            <span>36문항 · 60점</span>
+            <span>60문항</span>
+          </div>
+        </div>
+
+        <div class="info-grid">
+          <div class="info-card">
+            <h3>필기는 한 과목입니다</h3>
+            <p>
+              과목명은 <strong>「자동차 엔진, 섀시, 전기·전자장치 정비 및 안전관리」</strong> 하나이고, 그 안에서 엔진
+              ·섀시·전기·안전관리가 골고루 나옵니다. 종이 문제지 없이 시험장 컴퓨터로 풀고, 답안은 마지막에 한 번에
+              제출합니다.
+            </p>
+          </div>
+          <div class="info-card">
+            <h3>이름을 묻는 문제가 절반입니다</h3>
+            <p>
+              “이 장치의 역할은?”, “이 현상의 원인은?”처럼 <strong>부품 이름과 역할</strong>을 묻는 문제가 많습니다.
+              계산은 배기량·압축비·감속비·옴의 법칙 정도만 나오니, 공식은 그 네 개만 확실히 하면 됩니다.
+            </p>
+          </div>
+          <div class="info-card">
+            <h3>접수는 큐넷에서만, 4일뿐</h3>
+            <p>
+              원서접수는 <strong>첫날 10:00 ~ 마지막 날 18:00</strong>이고, 인기 지역은 마감됩니다. 시험 당일에는
+              <strong>신분증</strong>을 챙겨 시작 20분 전까지 입실하세요. 필기 합격 후 실기 접수를 따로 해야 합니다.
+            </p>
+          </div>
+        </div>
+
+        <div class="table-wrap" style="margin-top: 32px">
+          <table class="schedule">
+            <caption>
+              2027년 정기 기능사 필기 일정 · 시험일은 기간 중 시험장별로 지정되며, 원서접수 때 직접 고릅니다.
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">회차</th>
+                <th scope="col">필기 원서접수</th>
+                <th scope="col">필기시험</th>
+                <th scope="col">필기 합격 발표</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">제1회</th>
+                <td data-label="원서접수">1.5(화)~1.8(금)</td>
+                <td data-label="필기시험">1.19(화)~1.23(토)</td>
+                <td data-label="합격 발표">1.29(금)</td>
+              </tr>
+              <tr>
+                <th scope="row">제2회</th>
+                <td data-label="원서접수">3.15(월)~3.19(금)<small>3.18(목) 제외</small></td>
+                <td data-label="필기시험">4.3(토)~4.8(목)</td>
+                <td data-label="합격 발표">4.21(수)</td>
+              </tr>
+              <tr>
+                <th scope="row">제3회</th>
+                <td data-label="원서접수">6.7(월)~6.10(목)</td>
+                <td data-label="필기시험">6.26(토)~6.30(수)</td>
+                <td data-label="합격 발표">7.7(수)</td>
+              </tr>
+              <tr>
+                <th scope="row">제4회</th>
+                <td data-label="원서접수">8.23(월)~8.26(목)</td>
+                <td data-label="필기시험">9.21(화)~9.25(토)</td>
+                <td data-label="합격 발표">9.30(목)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="schedule-note">
+          <strong>제1회 실기까지 이어서</strong> — 실기 원서접수는 2.2(화)~2.5(금), 실기시험은 3.13(토)~3.31(수),
+          최종 합격자는 4.9(금)·4.16(금)에 발표됩니다. 필기 합격은 <strong>발표일로부터 2년간 유효</strong>하니,
+          실기는 여유를 두고 준비해도 됩니다. 일정과 응시료는 2026.11.27 공고 기준이므로, 접수 전 큐넷에서 한 번 더
+          확인하세요.
+        </p>
+
+        <div class="starter-block">
+          <div class="starter-block-head">
+            <h3>교재 한 권으로 4주 — 골든벨 2027 PASS 연계 로드맵</h3>
+            <p>새 책을 더 사지 않습니다. 가진 교재를 네 번 다르게 읽는 것이 핵심입니다</p>
+          </div>
+
+          <div class="plan-grid">
+            <div class="plan-card">
+              <span class="plan-step">STEP 1 · 12월 2~3주</span>
+              <div class="plan-title">교재 1회독 + 골든벨 TV 클립</div>
+              <p class="plan-body">
+                하루 한 단원씩, 교재를 펴 놓고 같은 단원의 골든벨 TV 클립(1~3분)을 먼저 봅니다. 그림에 부품 이름을
+                직접 적어 넣으세요. 이때 목표는 이해가 아니라 <strong>“이런 부품이 있구나”</strong>입니다. 계산 문제는
+                건너뜁니다.
+              </p>
+            </div>
+            <div class="plan-card">
+              <span class="plan-step">STEP 2 · 12월 4주~1월 초</span>
+              <div class="plan-title">dodoj 36강으로 정석 이론</div>
+              <p class="plan-body">
+                엔진 → 섀시 → 전기 순서로 1.5배속 1회독. 노트에는 “왜 그렇게 되는지” 한 줄만 적습니다. 이 단계에서
+                <a href="#memo" style="text-decoration: underline">02 암기표</a>의 엔진·섀시 항목을 함께 외우면
+                효율이 두 배입니다.
+              </p>
+            </div>
+            <div class="plan-card">
+              <span class="plan-step">STEP 3 · 1월 1~2주</span>
+              <div class="plan-title">스터디윤 15강 + 전자문제집 CBT</div>
+              <p class="plan-body">
+                최근 기출·예상문제로 감각을 잡고, 전자문제집 CBT에서 <strong>60문항·60분 타이머</strong>로 실제처럼
+                풉니다. 틀린 문제는 <a href="#quiz" style="text-decoration: underline">03 퀴즈</a>와 오답 노트에
+                쌓아 두고 반복하세요.
+              </p>
+            </div>
+            <div class="plan-card">
+              <span class="plan-step">STEP 4 · 시험 3일 전</span>
+              <div class="plan-title">택선생 족보 + 더쿡맨 1시간 특강</div>
+              <p class="plan-body">
+                새 내용은 보지 않습니다. 택선생 족보로 빠진 부분만 확인하고, 더쿡맨 1시간 속성 특강을 한 번 흘려
+                들으세요. 마지막 날은 <strong>암기표 36항목 + 오답 노트</strong>만 봅니다.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="starter-block">
+          <div class="starter-block-head">
+            <h3>예비 고1 눈높이 — 비유 네 개</h3>
+            <p>이 네 장면이 머리에 그려지면 교재 첫 장이 한국어로 읽힙니다</p>
+          </div>
+
+          <div class="starter-analogies">
+            <article class="starter-analogy">
+              <div class="starter-analogy-top">
+                <span class="starter-analogy-term">4행정 사이클</span>
+                <span class="starter-analogy-unit">흡입 · 압축 · 폭발 · 배기</span>
+              </div>
+              <span class="starter-analogy-metaphor">비유 · 숨 한 번 쉬기</span>
+              <p>
+                들이마시고(흡입), 숨을 막고 눌렀다가(압축), 터뜨리고(폭발), 내뱉습니다(배기). 이 네 동작에 크랭크축이
+                두 바퀴(720°) 돌고, 그 사이 캠축은 한 바퀴만 돕니다. 자동차가 “붕붕” 소리를 내는 간격이 바로
+                폭발 행정입니다.
+              </p>
+              <p class="starter-analogy-exam">
+                <strong>시험에서는</strong> — 행정 순서(흡입-압축-폭발-배기), 크랭크 2회전 = 캠축 1회전, 4기통의
+                점화간격 180°.
+              </p>
+            </article>
+
+            <article class="starter-analogy">
+              <div class="starter-analogy-top">
+                <span class="starter-analogy-term">배기량과 압축비</span>
+                <span class="starter-analogy-unit">cc · :1</span>
+              </div>
+              <span class="starter-analogy-metaphor">비유 · 주사기와 커피</span>
+              <p>
+                주사기 피스톤이 밀어낸 부피가 <strong>배기량</strong>입니다(내경² × 행정 × 기통수). 그리고 컵에 남은
+                커피 위의 빈 공간을 끝까지 눌러 줄인 비율이 <strong>압축비</strong>입니다. 많이 누를수록(압축비가
+                높을수록) 힘이 세고, 디젤은 이 압축 열로 불을 붙입니다.
+              </p>
+              <p class="starter-analogy-exam">
+                <strong>시험에서는</strong> — 배기량 = π/4 × 내경² × 행정 × 기통수, 압축비 = (행정체적 +
+                연소실체적) ÷ 연소실체적.
+              </p>
+            </article>
+
+            <article class="starter-analogy">
+              <div class="starter-analogy-top">
+                <span class="starter-analogy-term">옴의 법칙</span>
+                <span class="starter-analogy-unit">V = I × R</span>
+              </div>
+              <span class="starter-analogy-metaphor">비유 · 물탱크와 파이프</span>
+              <p>
+                물탱크 높이(전압)가 높으면 물이 세게 흐르고(전류), 파이프가 좁으면(저항) 덜 흐릅니다. 전기 문제도
+                똑같이 <strong>V = I × R</strong> 하나로 시작합니다. 12V에 4Ω을 걸면 3A가 흐른다는 것만 익히면
+                전기 영역 계산은 끝납니다.
+              </p>
+              <p class="starter-analogy-exam">
+                <strong>시험에서는</strong> — I = V ÷ R, P = V × I = I²R. 12V·5A면 60W.
+              </p>
+            </article>
+
+            <article class="starter-analogy is-wide">
+              <div class="starter-analogy-top">
+                <span class="starter-analogy-term">클러치 · 변속기 · 브레이크</span>
+                <span class="starter-analogy-unit">동력 전달과 정지</span>
+              </div>
+              <span class="starter-analogy-metaphor">비유 · 자전거</span>
+              <p>
+                클러치는 페달을 헛돌리는 순간처럼 <strong>엔진 힘을 잠깐 끊는 장치</strong>이고, 변속기는 작은 기어로
+                바꿔 오르막을 오르는 장치(기어비)입니다. 브레이크는 유압으로 바퀴를 붙잡습니다. 좁은 관에 힘을 주면
+                넓은 관에서 힘이 커지는 것(파스칼의 원리)이 유압 브레이크의 원리입니다.
+              </p>
+              <p class="starter-analogy-exam">
+                <strong>시험에서는</strong> — 클러치 자유간극, 총감속비 = 변속기 기어비 × 종감속비, 조향 기어비 =
+                핸들 회전각 ÷ 바퀴 조향각.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <div class="starter-block">
+          <div class="starter-block-head">
+            <h3>매일 30분 루틴</h3>
+            <p>학기 중에도 지킬 수 있는 분량입니다. 몰아서 4시간보다 매일 30분이 오래 남습니다</p>
+          </div>
+          <div class="day-plan">
+            <div class="day-plan-item">
+              <span class="day-plan-time">아침 · 10분</span>
+              <div class="day-plan-title">암기표 훑기</div>
+              <p>02 암기표에서 오늘 볼 영역 하나만 골라 소리 내어 읽고, 외운 항목은 체크합니다.</p>
+            </div>
+            <div class="day-plan-item">
+              <span class="day-plan-time">저녁 · 15분</span>
+              <div class="day-plan-title">강의 한 편 + 교재</div>
+              <p>골든벨 TV 클립이나 dodoj 강의 한 편을 보고, 교재 그림에 배운 부품 이름을 적습니다.</p>
+            </div>
+            <div class="day-plan-item">
+              <span class="day-plan-time">자기 전 · 5분</span>
+              <div class="day-plan-title">퀴즈 5문항</div>
+              <p>03 퀴즈에서 5문항만 풀고, 틀린 문제 해설을 읽습니다. 오답은 자동으로 노트에 쌓입니다.</p>
+            </div>
+          </div>
+        </div>
+
+        <p class="note-caution">
+          이 페이지의 수치는 교재·차종에 따라 조금씩 다를 수 있어 시험에 자주 나오는 대표값으로 적었습니다. 정비
+          현장에서 실제로 조립할 때는 반드시 해당 차종 정비 지침서의 규정값을 확인하세요.
+        </p>
+      </div>
+    </section>
+
+    <!-- 01 무료 유튜브 강의 & CBT -->
+    <section id="videos" class="section" aria-labelledby="videos-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index">01 / FREE LECTURES &amp; CBT</span>
+            <h2 id="videos-heading" class="section-title">무료 유튜브 강의 &amp; CBT 사이트</h2>
+            <p class="section-sub">
+              유튜브에 무료로 공개된 강의만 모았습니다. 위에서부터 순서대로 쓰면 되고, 급할 때는 04·05번으로 바로
+              달려가면 됩니다. 강의는 모두 새 창에서 열립니다.
+            </p>
+          </div>
+        </div>
+
+        <div class="lecture-grid">
+          <article class="lecture-card">
+            <div class="lecture-top">
+              <span class="lecture-no">01</span>
+              <span class="lecture-tag">교재 연계</span>
+            </div>
+            <h3 class="lecture-subject">골든벨 TV · 자동차정비기능사 필기</h3>
+            <div class="lecture-teacher">골든벨 TV · 재생목록 51강</div>
+            <p class="lecture-desc">
+              보유한 『골든벨 2027 PASS 자동차정비기능사 필기』와 같은 목차로 끊어 주는 개념 클립입니다. 한 편이
+              1~3분이라, 교재를 펴 놓고 해당 단원만 골라 보기에 가장 좋습니다.
+            </p>
+            <div class="lecture-meta">51강 · 편당 1~3분 · 개념 잡기</div>
+            <div class="lecture-links">
+              <a
+                href="https://www.youtube.com/playlist?list=PL7nSUs2P0sXnlUVE96TXlleEmtfTgbpcD"
+                target="_blank"
+                rel="noopener noreferrer"
+                >강의 재생목록 <span class="arrow" aria-hidden="true">↗</span></a
+              >
+            </div>
+            <p class="lecture-note">※ STEP 1에서 교재와 함께. 하루 한 단원씩.</p>
+          </article>
+
+          <article class="lecture-card">
+            <div class="lecture-top">
+              <span class="lecture-no">02</span>
+              <span class="lecture-tag">정석 이론</span>
+            </div>
+            <h3 class="lecture-subject">dodoj · 자동차정비기능사 필기</h3>
+            <div class="lecture-teacher">dodoj · 재생목록 36강</div>
+            <p class="lecture-desc">
+              엔진·섀시·전기를 판서로 차분하게 설명하는 정석 이론 강의입니다. 36강 전체가 한 흐름이라, 처음 배우는
+              사람이 1회독하기에 가장 무난합니다.
+            </p>
+            <div class="lecture-meta">36강 · 엔진→섀시→전기 순서 · 1.5배속 추천</div>
+            <div class="lecture-links">
+              <a
+                href="https://www.youtube.com/playlist?list=PL_cjur_kYLgwcV2vclP9u4rwXpiH6cmwA"
+                target="_blank"
+                rel="noopener noreferrer"
+                >강의 재생목록 <span class="arrow" aria-hidden="true">↗</span></a
+              >
+            </div>
+            <p class="lecture-note">※ STEP 2. 모르는 부분만 되감기, 전체를 다 외우려 하지 않기.</p>
+          </article>
+
+          <article class="lecture-card">
+            <div class="lecture-top">
+              <span class="lecture-no">03</span>
+              <span class="lecture-tag">최신 기출</span>
+            </div>
+            <h3 class="lecture-subject">스터디윤 · 자동차정비기능사</h3>
+            <div class="lecture-teacher">스터디윤 · 재생목록 15강</div>
+            <p class="lecture-desc">
+              2025~2026년 최신 기출과 예상문제를 유형별로 묶은 강의입니다. 최근에 어떤 표현으로 문제가 나오는지
+              감을 잡는 데 가장 빠릅니다.
+            </p>
+            <div class="lecture-meta">15강 · 최신 기출·예상 · 1월 초 추천</div>
+            <div class="lecture-links">
+              <a
+                href="https://www.youtube.com/playlist?list=PLgCx-2XfIP8BQPXXCXGqh5oLK76_7ZHJM"
+                target="_blank"
+                rel="noopener noreferrer"
+                >강의 재생목록 <span class="arrow" aria-hidden="true">↗</span></a
+              >
+            </div>
+            <p class="lecture-note">※ STEP 3. 강의에서 짚은 문제를 이 페이지 퀴즈로 다시 확인.</p>
+          </article>
+
+          <article class="lecture-card">
+            <div class="lecture-top">
+              <span class="lecture-no">04</span>
+              <span class="lecture-tag">벼락치기</span>
+            </div>
+            <h3 class="lecture-subject">택선생 · 자동차정비 기능사 필기</h3>
+            <div class="lecture-teacher">택선생 · 재생목록 24강</div>
+            <p class="lecture-desc">
+              시험에 반복해서 나오는 것만 모은 족보 강의입니다. 24강을 하루에 6~8편씩 나눠 시험 3~5일 전에
+              몰아보면 머릿속이 정리됩니다.
+            </p>
+            <div class="lecture-meta">24강 · 빈출 요약 · 시험 3~5일 전</div>
+            <div class="lecture-links">
+              <a
+                href="https://www.youtube.com/playlist?list=PLjl3U3UytxhePo7W-QmX3_WZ7XGiQGDhP"
+                target="_blank"
+                rel="noopener noreferrer"
+                >강의 재생목록 <span class="arrow" aria-hidden="true">↗</span></a
+              >
+            </div>
+            <p class="lecture-note">※ STEP 4. 새 내용은 금지, 빠진 부분 확인용.</p>
+          </article>
+
+          <article class="lecture-card">
+            <div class="lecture-top">
+              <span class="lecture-no">05</span>
+              <span class="lecture-tag">속성 특강</span>
+            </div>
+            <h3 class="lecture-subject">더쿡맨 · 필기 일주일 완성 1강</h3>
+            <div class="lecture-teacher">더쿡맨 · 단일 영상(약 1시간)</div>
+            <p class="lecture-desc">
+              최근에 올라온 1시간 속성 특강 한 편입니다. 시험 전날이나 이동하는 시간에 한 번 쭉 들으며 전체 지도를
+              다시 그리기 좋습니다.
+            </p>
+            <div class="lecture-meta">1강 · 약 1시간 · 시험 전날</div>
+            <div class="lecture-links">
+              <a
+                href="https://www.youtube.com/watch?v=wjwXhbD7ADk"
+                target="_blank"
+                rel="noopener noreferrer"
+                >강의 보기 <span class="arrow" aria-hidden="true">↗</span></a
+              >
+            </div>
+            <p class="lecture-note">※ STEP 4. 배속 없이 1회, 필기구 없이 듣기.</p>
+          </article>
+
+          <article class="lecture-card">
+            <div class="lecture-top">
+              <span class="lecture-no">CBT</span>
+              <span class="lecture-tag">실전</span>
+            </div>
+            <h3 class="lecture-subject">전자문제집 CBT · 큐넷</h3>
+            <div class="lecture-teacher">실제 시험처럼 풀어 보는 곳</div>
+            <p class="lecture-desc">
+              강의만 들으면 시험 감각이 늘지 않습니다. 전자문제집 CBT에서 회차별 기출을 60문항·60분으로 풀고,
+              큐넷에서 원서접수·수험표·합격 발표를 확인하세요.
+            </p>
+            <div class="lecture-meta">기출 CBT · 원서접수 · 합격 발표</div>
+            <div class="lecture-links">
+              <a href="https://www.comcbt.com" target="_blank" rel="noopener noreferrer"
+                >전자문제집 CBT <span class="arrow" aria-hidden="true">↗</span></a
+              >
+              <a href="https://www.q-net.or.kr" target="_blank" rel="noopener noreferrer"
+                >큐넷 Q-Net <span class="arrow" aria-hidden="true">↗</span></a
+              >
+            </div>
+            <p class="lecture-note">※ 아래 카드에 바로가기를 모아 두었습니다.</p>
+          </article>
+        </div>
+
+        <div class="resource-grid" style="margin-top: 28px">
+          <a href="https://www.comcbt.com" target="_blank" rel="noopener noreferrer" class="resource">
+            <span class="resource-flag">무료 CBT · 기출</span>
+            <span class="resource-name">전자문제집 CBT <span class="arrow" aria-hidden="true">↗</span></span>
+            <span class="resource-desc">
+              설치 없이 브라우저에서 회차별 기출을 풀고 자동 채점·해설을 볼 수 있습니다. 종목 목록에서
+              ‘자동차정비기능사’를 고르세요.
+            </span>
+            <span class="resource-url">comcbt.com</span>
+          </a>
+
+          <a href="https://www.q-net.or.kr" target="_blank" rel="noopener noreferrer" class="resource">
+            <span class="resource-flag">공식 · 원서접수</span>
+            <span class="resource-name">큐넷 Q-Net <span class="arrow" aria-hidden="true">↗</span></span>
+            <span class="resource-desc">
+              원서접수·수험표 출력·합격자 발표·자격증 발급까지 모두 여기서. 접수는 첫날 10시에 열리고 마지막 날
+              18시에 닫힙니다.
+            </span>
+            <span class="resource-url">q-net.or.kr</span>
+          </a>
+
+          <a
+            href="https://www.youtube.com/results?search_query=%EC%9E%90%EB%8F%99%EC%B0%A8%EC%A0%95%EB%B9%84%EA%B8%B0%EB%8A%A5%EC%82%AC+%ED%95%84%EA%B8%B0+%EA%B8%B0%EC%B6%9C"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="resource"
+          >
+            <span class="resource-flag">유튜브 · 기출 해설</span>
+            <span class="resource-name">기출 해설 영상 찾기 <span class="arrow" aria-hidden="true">↗</span></span>
+            <span class="resource-desc">
+              회차별 기출 해설 영상이 계속 올라옵니다. 이해가 안 되는 문제 하나만 검색해 그 문제만 골라 보는
+              방식이 효율적입니다.
+            </span>
+            <span class="resource-url">youtube.com 검색</span>
+          </a>
+
+          <a
+            href="https://www.q-net.or.kr/crf005.do?gSite=Q&id=crf00503s01"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="resource"
+          >
+            <span class="resource-flag">공식 · 출제기준</span>
+            <span class="resource-name">큐넷 종목 정보 <span class="arrow" aria-hidden="true">↗</span></span>
+            <span class="resource-desc">
+              시험과목·검정방법·합격기준과 출제기준 원문을 확인할 수 있습니다. 종목 검색창에 ‘자동차정비기능사’를
+              입력하세요.
+            </span>
+            <span class="resource-url">q-net.or.kr/crf005.do</span>
+          </a>
+        </div>
+
+        <div class="lecture-footnote">
+          <strong>어떤 강의를 먼저 볼까</strong> — 개념은 <strong>골든벨 TV</strong>(교재와 같은 목차)로 잡고,
+          이론은 <strong>dodoj</strong>로 한 바퀴, 최신 경향은 <strong>스터디윤</strong>, 마무리는
+          <strong>택선생·더쿡맨</strong>입니다.<br />
+          강의는 이해될 때까지 멈추지 말고, 한 번 끝까지 넘긴 뒤 두 번째에 멈추는 편이 시간이 덜 듭니다.
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 핵심 공식 & 암기표 -->
+    <section id="memo" class="section" aria-labelledby="memo-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index">02 / MEMO SHEET</span>
+            <h2 id="memo-heading" class="section-title">핵심 공식 &amp; 필수 암기표</h2>
+            <p class="section-sub">
+              시험에 그대로 나오는 항목만 영역별로 모았습니다. 외운 것은 체크하고, 헷갈리는 항목은
+              <strong>＋ 내 노트로</strong>를 눌러 05 정리노트에 담아 두세요.
+            </p>
+          </div>
+          <p class="section-source">암기 항목 <strong id="memo-count">36</strong>개 · 4영역</p>
+        </div>
+
+        <div class="memo-summary">
+          <span class="memo-summary-copy">외웠음 <b id="memo-progress-text">0 / 36</b></span>
+          <div
+            class="progress-bar"
+            role="progressbar"
+            aria-labelledby="memo-progress-text"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow="0"
+            id="memo-progress-bar"
+          >
+            <span id="memo-progress-fill"></span>
+          </div>
+          <button type="button" class="btn-reset" id="memo-reset">암기 기록 지우기</button>
+        </div>
+
+        <div class="memo-toolbar">
+          <div class="chip-group" role="group" aria-label="암기표 영역 필터" id="memo-filter">
+            <button type="button" class="chip" data-subject="all" aria-pressed="true">전체</button>
+            <button type="button" class="chip" data-subject="engine" aria-pressed="false">엔진</button>
+            <button type="button" class="chip" data-subject="chassis" aria-pressed="false">섀시</button>
+            <button type="button" class="chip" data-subject="electric" aria-pressed="false">전기·전자</button>
+            <button type="button" class="chip" data-subject="safety" aria-pressed="false">안전관리</button>
+          </div>
+          <button type="button" class="chip" id="memo-hide-learned" aria-pressed="false">안 외운 것만</button>
+        </div>
+
+        <div class="memo-table">
+          <div class="memo-head" aria-hidden="true">
+            <span>항목</span><span>공식 · 핵심 수치</span><span>구분</span><span>암기</span>
+          </div>
+          <ul class="memo-list" id="memo-list"></ul>
+          <p class="memo-empty" id="memo-empty" hidden>조건에 맞는 항목이 없습니다. 필터를 바꿔 보세요.</p>
+        </div>
+
+        <p class="note-caution">
+          수치는 교재·차종마다 조금씩 다릅니다. 여기에는 시험에 자주 나오는 대표값을 적었으니, 실제 정비에서는 해당
+          차종 정비 지침서를 따르세요.
+        </p>
+      </div>
+    </section>
+
+    <!-- 03 랜덤 기출 퀴즈 -->
+    <section id="quiz" class="section" aria-labelledby="quiz-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index">03 / RANDOM CBT</span>
+            <h2 id="quiz-heading" class="section-title">랜덤 기출 퀴즈</h2>
+            <p class="section-sub">
+              실제 시험과 같은 4지선다 30문항입니다. 영역과 문항 수를 고르고 시작하세요. 보기를 누르면 즉시
+              채점되고, 정답과 해설이 바로 나옵니다. 틀린 문제는 아래 오답 노트에 자동으로 쌓입니다.
+            </p>
+          </div>
+          <p class="section-source">문항 <strong id="quiz-bank-count">30</strong>개 · 엔진 10 · 섀시 8 · 전기 7 · 안전 5</p>
+        </div>
+
+        <div class="quiz-setup" id="quiz-setup">
+          <div class="quiz-field">
+            <span class="quiz-field-label">영역</span>
+            <div class="chip-group" role="group" aria-label="영역 선택" id="quiz-subject-filter">
+              <button type="button" class="chip" data-subject="all" aria-pressed="true">전체 랜덤</button>
+              <button type="button" class="chip" data-subject="engine" aria-pressed="false">엔진</button>
+              <button type="button" class="chip" data-subject="chassis" aria-pressed="false">섀시</button>
+              <button type="button" class="chip" data-subject="electric" aria-pressed="false">전기·전자</button>
+              <button type="button" class="chip" data-subject="safety" aria-pressed="false">안전관리</button>
+            </div>
+          </div>
+          <div class="quiz-field">
+            <span class="quiz-field-label">문항 수</span>
+            <div class="chip-group" role="group" aria-label="문항 수 선택" id="quiz-count-filter">
+              <button type="button" class="chip" data-count="10" aria-pressed="true">10문항</button>
+              <button type="button" class="chip" data-count="20" aria-pressed="false">20문항</button>
+              <button type="button" class="chip" data-count="all" aria-pressed="false">전체 30문항</button>
+            </div>
+          </div>
+          <div class="quiz-launch">
+            <button type="button" class="btn-solid" id="quiz-start">퀴즈 시작</button>
+            <span class="quiz-hint" id="quiz-hint">전체 30문항 중 10문항을 무작위로 뽑습니다.</span>
+          </div>
+        </div>
+
+        <div class="quiz-stage" id="quiz-stage" hidden>
+          <div class="quiz-bar">
+            <div class="quiz-bar-left">
+              <span class="quiz-progress-text" id="quiz-progress-text">1 / 10</span>
+              <span class="quiz-timer" id="quiz-timer">00:00</span>
+            </div>
+            <div class="quiz-bar-right">
+              <span class="quiz-score" id="quiz-score">정답 0</span>
+              <button type="button" class="star" id="quiz-star" aria-pressed="false" aria-label="이 문제 북마크">
+                ★
+              </button>
+            </div>
+          </div>
+          <div class="quiz-progress-track"><span id="quiz-progress-fill"></span></div>
+          <div class="quiz-card">
+            <div class="quiz-meta">
+              <span class="quiz-subject" id="quiz-subject">엔진</span>
+              <span class="quiz-num" id="quiz-num">Q1</span>
+            </div>
+            <h3 class="quiz-question" id="quiz-question">문제를 불러오는 중입니다.</h3>
+            <div class="quiz-options" id="quiz-options" role="group" aria-label="보기"></div>
+            <div class="quiz-explain" id="quiz-explain" aria-live="polite" hidden>
+              <div class="quiz-explain-head">
+                <span class="explain-label">해설</span>
+                <span class="explain-result" id="explain-result"></span>
+              </div>
+              <div class="explain-body" id="explain-body"></div>
+              <p class="explain-tip" id="explain-tip"></p>
+            </div>
+            <div class="quiz-actions">
+              <div class="quiz-actions-left">
+                <button type="button" class="btn-line" id="quiz-quit">그만두기</button>
+                <button type="button" class="btn-quiet" id="quiz-scrap" data-label="＋ 내 노트로 스크랩">
+                  ＋ 내 노트로 스크랩
+                </button>
+              </div>
+              <button type="button" class="btn-solid" id="quiz-next" hidden>다음 문제</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="quiz-result" id="quiz-result" aria-live="polite" hidden>
+          <span class="result-label">RESULT</span>
+          <div class="result-score">
+            <strong id="result-score">0</strong>
+            <span id="result-total">/ 10</span>
+          </div>
+          <p class="result-sub" id="result-sub"></p>
+          <ul class="result-breakdown" id="result-breakdown"></ul>
+          <div class="result-actions">
+            <button type="button" class="btn-solid" id="result-retry-wrong">오답만 다시 풀기</button>
+            <button type="button" class="btn-line" id="result-new">새 퀴즈</button>
+            <a class="btn-line" href="#wrong">오답 노트 보기</a>
+          </div>
+        </div>
+
+        <p class="note-caution">
+          문항은 공개된 기출의 유형을 바탕으로 다시 만든 연습용입니다(기출 원문 아님). 실제 시험은 문제은행식이라
+          사람마다 문제가 다르니, 여기서 약한 영역을 찾은 뒤 전자문제집 CBT로 실전 회차를 풀어 보세요.
+        </p>
+      </div>
+    </section>
+
+    <!-- 04 자동 오답 노트 -->
+    <section id="wrong" class="section" aria-labelledby="wrong-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index">04 / WRONG NOTES</span>
+            <h2 id="wrong-heading" class="section-title">자동 오답 노트</h2>
+            <p class="section-sub">
+              퀴즈에서 틀린 문제는 이 브라우저에 자동으로 저장됩니다. 북마크한 문제도 함께 모아 볼 수 있고, 다시
+              풀어 맞히거나 이해가 끝난 문제는 <strong>해결 완료</strong>로 목록에서 뺄 수 있습니다.
+            </p>
+          </div>
+          <p class="section-source">저장 위치: 이 브라우저(localStorage) · 로그인 없이 유지</p>
+        </div>
+
+        <div class="wn-stats">
+          <div class="wn-stat">
+            <span class="wn-stat-value" id="wn-wrong-count">0</span>
+            <span class="wn-stat-label">오답으로 남은 문제</span>
+          </div>
+          <div class="wn-stat">
+            <span class="wn-stat-value" id="wn-star-count">0</span>
+            <span class="wn-stat-label">북마크한 문제</span>
+          </div>
+          <div class="wn-stat">
+            <span class="wn-stat-value" id="wn-resolved-count">0</span>
+            <span class="wn-stat-label">해결 완료 누적</span>
+          </div>
+        </div>
+
+        <div class="wn-toolbar">
+          <div class="chip-group" role="group" aria-label="오답 노트 보기 필터" id="wn-filter">
+            <button type="button" class="chip" data-filter="wrong" aria-pressed="true">오답만</button>
+            <button type="button" class="chip" data-filter="star" aria-pressed="false">북마크만</button>
+            <button type="button" class="chip" data-filter="all" aria-pressed="false">전체</button>
+          </div>
+          <div class="wn-actions">
+            <button type="button" class="btn-solid" id="wn-retry">오답만 다시 풀기</button>
+            <button type="button" class="btn-line" id="wn-clear">목록 비우기</button>
+          </div>
+        </div>
+
+        <ul class="wn-list" id="wn-list"></ul>
+        <p class="wn-empty" id="wn-empty">
+          아직 쌓인 문제가 없습니다. 위의 <a href="#quiz" style="text-decoration: underline">03 랜덤 기출 퀴즈</a>에서
+          몇 문제 풀면 틀린 문제가 여기에 자동으로 담깁니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- 05 나만의 정리노트 -->
+    <section id="notes" class="section" aria-labelledby="notes-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index">05 / MY NOTES</span>
+            <h2 id="notes-heading" class="section-title">나만의 정리노트 &amp; 개념 스크랩</h2>
+            <p class="section-sub">
+              직접 쓴 메모와 02 암기표·03 퀴즈·04 오답 노트에서 스크랩한 항목을 한곳에 모읍니다. 이
+              브라우저(localStorage)에 저장되고, JSON으로 내보내 다른 기기로 옮기거나 지우기 전에 백업할 수
+              있습니다.
+            </p>
+          </div>
+          <p class="section-source">내 노트 <strong id="note-total">0</strong>개 · 이 브라우저 저장</p>
+        </div>
+
+        <div class="notes-layout">
+          <form class="note-form" id="note-form" novalidate>
+            <div class="note-form-head">
+              <h3 id="note-form-title">새 노트</h3>
+              <span class="note-form-mode" id="note-form-mode">직접 쓰기</span>
+            </div>
+
+            <label class="note-field">
+              <span>제목</span>
+              <input type="text" id="note-title" maxlength="90" placeholder="예: 4행정 점화순서 1-3-4-2 외우는 법" />
+            </label>
+
+            <label class="note-field">
+              <span>영역</span>
+              <select id="note-subject">
+                <option value="engine">엔진</option>
+                <option value="chassis">섀시</option>
+                <option value="electric">전기·전자</option>
+                <option value="safety">안전관리</option>
+                <option value="etc">기타</option>
+              </select>
+            </label>
+
+            <label class="note-field">
+              <span>태그 (선택)</span>
+              <input type="text" id="note-tags" placeholder="쉼표로 구분 · 예: 계산, 점화순서" />
+            </label>
+
+            <label class="note-field">
+              <span>본문</span>
+              <textarea
+                id="note-body"
+                rows="7"
+                placeholder="공식, 틀린 이유, 나만의 암기 문장을 자유롭게 적어 두세요."
+              ></textarea>
+            </label>
+
+            <div class="note-form-actions">
+              <button type="submit" class="btn-solid" id="note-save">노트 저장</button>
+              <button type="button" class="btn-line" id="note-cancel" hidden>수정 취소</button>
+            </div>
+            <p class="note-form-msg" id="note-msg" aria-live="polite"></p>
+
+            <div class="note-backup">
+              <span class="note-backup-label">백업 · 복원</span>
+              <div class="note-backup-actions">
+                <button type="button" class="btn-line" id="note-export">JSON 내보내기</button>
+                <label class="btn-line note-import">
+                  JSON 가져오기
+                  <input type="file" id="note-import" accept="application/json,.json" hidden />
+                </label>
+              </div>
+              <p class="note-backup-hint">브라우저를 바꾸거나 기록을 지우기 전에 내보내 두세요.</p>
+            </div>
+          </form>
+
+          <div class="notes-panel">
+            <div class="notes-toolbar">
+              <div class="chip-group" role="group" aria-label="정리노트 영역 필터" id="note-filter">
+                <button type="button" class="chip" data-note-subject="all" aria-pressed="true">전체</button>
+                <button type="button" class="chip" data-note-subject="engine" aria-pressed="false">엔진</button>
+                <button type="button" class="chip" data-note-subject="chassis" aria-pressed="false">섀시</button>
+                <button type="button" class="chip" data-note-subject="electric" aria-pressed="false">전기·전자</button>
+                <button type="button" class="chip" data-note-subject="safety" aria-pressed="false">안전관리</button>
+                <button type="button" class="chip" data-note-subject="etc" aria-pressed="false">기타</button>
+              </div>
+              <div class="notes-search">
+                <input type="search" id="note-search" placeholder="노트 검색" aria-label="정리노트 검색" />
+              </div>
+            </div>
+
+            <p class="notes-count" id="note-count">0개</p>
+            <ul class="note-list" id="note-list"></ul>
+            <p class="notes-empty" id="note-empty">
+              아직 저장한 노트가 없습니다. 왼쪽에서 직접 쓰거나, 02 암기표·03 퀴즈에서
+              <strong>＋ 내 노트로</strong>를 눌러 보세요.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 일상생활 30초 노트 · 자동차정비기능사 공부방</span>
+      <span class="footer-links">
+        <a href="../">홈으로</a>
+        <a href="#guide">입문·일정</a>
+        <a href="#videos">무료강의</a>
+        <a href="#memo">암기표</a>
+        <a href="#quiz">기출 퀴즈</a>
+        <a href="#wrong">오답 노트</a>
+        <a href="#notes">정리노트</a>
+      </span>
+    </div>
+  </footer>
+
+  <div class="scrap-toast" id="scrap-toast" role="status" aria-live="polite"></div>
+
+  <script>
+(function () {
+  'use strict';
+
+  /* ────────────────────────────── 기본 데이터 ────────────────────────────── */
+  var SUBJECT_NAME = { engine: '엔진', chassis: '섀시', electric: '전기·전자', safety: '안전관리' };
+  var NOTE_SUBJECT_NAME = { engine: '엔진', chassis: '섀시', electric: '전기·전자', safety: '안전관리', etc: '기타' };
+  var MARKS = ['①', '②', '③', '④'];
+
+  var MEMO = [
+    /* 엔진 */
+    {
+      id: 'm-e1',
+      subject: 'engine',
+      title: '행정·내경과 배기량',
+      expr: '배기량 = π/4 × 내경² × 행정 × 기통수<br><b>예) 80mm × 90mm × 4기통 = 약 1,810cc</b>',
+      badge: '계산',
+      desc: '피스톤이 밀어낸 부피의 합. mm로 계산한 뒤 1,000으로 나누면 cc가 됩니다.'
+    },
+    {
+      id: 'm-e2',
+      subject: 'engine',
+      title: '압축비',
+      expr: '압축비 = (행정체적 + 연소실체적) ÷ 연소실체적<br><b>예) (450 + 50) ÷ 50 = 10 : 1</b>',
+      badge: '계산',
+      desc: '압축비가 높을수록 열효율이 좋고, 디젤은 이 압축 열로 연료에 불을 붙입니다.'
+    },
+    {
+      id: 'm-e3',
+      subject: 'engine',
+      title: '4행정 사이클',
+      expr: '흡입 → 압축 → 폭발(팽창) → 배기<br>크랭크축 2회전(720°) = 캠축 1회전',
+      badge: '암기',
+      desc: '네 행정 중 동력이 나오는 것은 폭발 행정 하나뿐입니다.'
+    },
+    {
+      id: 'm-e4',
+      subject: 'engine',
+      title: '점화순서 1-3-4-2',
+      expr: '4기통 점화간격 <b>180°</b> · 1 → 3 → 4 → 2<br>1번 압축 말기일 때 3번은 압축 초기(BDC)',
+      badge: '암기',
+      desc: '점화가 180° 늦다는 것은 지금 그 실린더가 압축을 시작하는 자리라는 뜻입니다.'
+    },
+    {
+      id: 'm-e5',
+      subject: 'engine',
+      title: '디젤 vs 가솔린',
+      expr: '디젤 압축비 <b>16~20 : 1</b> · 압축착화<br>가솔린 <b>8~11 : 1</b> · 불꽃점화',
+      badge: '암기',
+      desc: '디젤은 압축열로, 가솔린은 점화플러그의 불꽃으로 연소를 시작합니다.'
+    },
+    {
+      id: 'm-e6',
+      subject: 'engine',
+      title: '밸브 클리어런스',
+      expr: '열팽창을 보상하는 틈새(흡입 0.2~0.3mm 대표)<br>작으면 압축 누설 · 크면 소음과 늦은 개폐',
+      badge: '암기',
+      desc: '규정보다 작으면 밸브가 완전히 닫히지 않아 화염이 새고 밸브가 상합니다.'
+    },
+    {
+      id: 'm-e7',
+      subject: 'engine',
+      title: '냉각장치',
+      expr: '서모스탯 개변 온도 <b>80~90℃</b><br>라디에이터 캡 = 압력으로 냉각수 비등점 상승',
+      badge: '암기',
+      desc: '캡은 압력, 서모스탯은 온도 조절. 역할을 바꿔 내는 문제가 자주 나옵니다.'
+    },
+    {
+      id: 'm-e8',
+      subject: 'engine',
+      title: '윤활장치',
+      expr: '오일팬 → 오일펌프 → 여과기 → 각부<br>작용: 윤활 · 냉각 · 밀봉 · 세정 · 방청',
+      badge: '암기',
+      desc: '오일 경고등이 들어오면 즉시 정지하세요. 몇 분 만에 베어링이 탑니다.'
+    },
+    {
+      id: 'm-e9',
+      subject: 'engine',
+      title: '연료 분사 방식',
+      expr: 'MPI = 포트 분사 · GDI = 실린더 직접 분사<br>CRDI = 디젤 커먼레일(고압 축압)',
+      badge: '암기',
+      desc: 'GDI와 CRDI는 고압펌프를 쓰기 때문에 연료 계통 점검 시 압력 해제가 먼저입니다.'
+    },
+    {
+      id: 'm-e10',
+      subject: 'engine',
+      title: 'EGR (배기가스 재순환)',
+      expr: '배기가스 일부를 흡입계로 다시 보냄<br>→ 연소 최고온도 ↓ → <b>NOx 저감</b>',
+      badge: '암기',
+      desc: '고온에서 생기는 NOx를 온도를 낮춰 줄이는 장치입니다.'
+    },
+    {
+      id: 'm-e11',
+      subject: 'engine',
+      title: '캐니스터 (증발가스)',
+      expr: '연료탱크 증발가스(<b>HC</b>)를 활성탄에 포집<br>→ 퍼지 밸브로 흡입계에 보내 연소',
+      badge: '암기',
+      desc: '주유 후 “쉬익” 소리나 연료 냄새가 나면 캐니스터·퍼지 계통을 확인합니다.'
+    },
+    {
+      id: 'm-e12',
+      subject: 'engine',
+      title: '삼원촉매',
+      expr: '<b>CO · HC · NOx</b>를 동시에 정화<br>이론공연비(14.7 : 1) 근처에서 효율 최대',
+      badge: '암기',
+      desc: 'CO₂·H₂O·N₂는 정화된 결과물입니다. 문제와 답을 헷갈리지 마세요.'
+    },
+
+    /* 섀시 */
+    {
+      id: 'm-c1',
+      subject: 'chassis',
+      title: '클러치',
+      expr: '엔진 동력을 끊거나 부드럽게 연결<br>페달 자유간극(유격) 필요',
+      badge: '암기',
+      desc: '자유간극이 없으면 릴리스 베어링이 상시 닿아 미끄럼과 소음이 생깁니다.'
+    },
+    {
+      id: 'm-c2',
+      subject: 'chassis',
+      title: '총감속비',
+      expr: '총감속비 = 변속기 기어비 × 종감속비<br><b>예) 3.5 × 4.1 = 14.35</b>',
+      badge: '계산',
+      desc: '감속비가 클수록 힘은 세고 속도는 느립니다. 오르막에서 유리합니다.'
+    },
+    {
+      id: 'm-c3',
+      subject: 'chassis',
+      title: '차동장치',
+      expr: '선회할 때 안쪽·바깥쪽 바퀴의<br>회전수 차이를 흡수',
+      badge: '암기',
+      desc: '차동장치가 없으면 코너마다 타이어가 끌리며 심하게 마모됩니다.'
+    },
+    {
+      id: 'm-c4',
+      subject: 'chassis',
+      title: '현가장치',
+      expr: '스프링(충격 흡수) + 쇽업소버(진동 억제)<br>매버슨 · 더블위시본 · 멀티링크',
+      badge: '암기',
+      desc: '스프링만 있으면 차가 계속 출렁입니다. 진동을 멈추는 것이 쇽업소버입니다.'
+    },
+    {
+      id: 'm-c5',
+      subject: 'chassis',
+      title: '조향 기어비',
+      expr: '조향 기어비 = 핸들 회전각 ÷ 바퀴 조향각<br><b>예) 720° ÷ 40° = 18 : 1</b>',
+      badge: '계산',
+      desc: '기어비가 크면 힘은 적게 들지만 핸들 반응이 둔해집니다.'
+    },
+    {
+      id: 'm-c6',
+      subject: 'chassis',
+      title: '캠버 / 캐스터',
+      expr: '캠버: 앞에서 본 바퀴 기울기(+ 바깥, - 안쪽)<br>캐스터: 옆에서 본 조향축 기울기',
+      badge: '암기',
+      desc: '캐스터가 정(+)이면 직진 안정성과 핸들 복원력이 커집니다.'
+    },
+    {
+      id: 'm-c7',
+      subject: 'chassis',
+      title: '토인 / 킹핀 경사각',
+      expr: '토인: 위에서 본 앞바퀴가 안쪽으로 모인 정도<br>킹핀 경사각: 조향축의 좌우 기울기(복원력)',
+      badge: '암기',
+      desc: '“옆은 캐스터, 앞은 캠버, 위는 토인”으로 보는 방향을 먼저 외우세요.'
+    },
+    {
+      id: 'm-c8',
+      subject: 'chassis',
+      title: '유압식 제동 (파스칼의 원리)',
+      expr: 'F₁/A₁ = F₂/A₂<br><b>예) 100N ÷ 2cm² × 8cm² = 400N</b>',
+      badge: '계산',
+      desc: '면적이 4배면 힘도 4배가 됩니다. 브레이크 오일에 공기가 들어가면 페달이 밀립니다.'
+    },
+    {
+      id: 'm-c9',
+      subject: 'chassis',
+      title: 'ABS (잠김 방지식 제동장치)',
+      expr: '급제동 때 바퀴 잠김 방지<br>→ 조향 능력 유지 · 제동거리 단축',
+      badge: '암기',
+      desc: '구성: 휠 속도 센서 + 유압 유닛 + ECU. 경고등이 계속 켜지면 ABS가 작동하지 않는 상태입니다.'
+    },
+
+    /* 전기·전자 */
+    {
+      id: 'm-v1',
+      subject: 'electric',
+      title: '옴의 법칙',
+      expr: '<b>V = I × R</b> → I = V ÷ R, R = V ÷ I<br>예) 12V ÷ 4Ω = 3A',
+      badge: '계산',
+      desc: '전기 계산 문제는 대부분 이 한 줄에서 시작합니다.'
+    },
+    {
+      id: 'm-v2',
+      subject: 'electric',
+      title: '전력과 전력량',
+      expr: '<b>P = V × I = I²R = V² ÷ R</b><br>전력량 = P × 시간 (Wh)',
+      badge: '계산',
+      desc: '12V · 5A = 60W, 2시간 쓰면 120Wh. 요금은 전력량으로 매깁니다.'
+    },
+    {
+      id: 'm-v3',
+      subject: 'electric',
+      title: '직렬 / 병렬 합성저항',
+      expr: '직렬 R = R₁ + R₂<br>병렬 1/R = 1/R₁ + 1/R₂ (6Ω∥3Ω = 2Ω)',
+      badge: '계산',
+      desc: '병렬 합성저항은 가장 작은 저항보다도 작아집니다.'
+    },
+    {
+      id: 'm-v4',
+      subject: 'electric',
+      title: '축전지',
+      expr: '12V = 2V 셀 × 6개<br>완충 비중 <b>1.26~1.28</b> · 방전되면 1.1대',
+      badge: '암기',
+      desc: '비중은 충전 상태의 체온계입니다. 낮아지면 충전이 부족하다는 뜻입니다.'
+    },
+    {
+      id: 'm-v5',
+      subject: 'electric',
+      title: '충전장치',
+      expr: '교류발전기 → 정류기(다이오드) → 레귤레이터<br>충전 전압 13.5~14.5V(대표)',
+      badge: '암기',
+      desc: '정류기는 교류를 직류로, 레귤레이터는 전압을 일정하게 만듭니다.'
+    },
+    {
+      id: 'm-v6',
+      subject: 'electric',
+      title: '시동장치',
+      expr: '기동전동기에 수백 A의 큰 전류<br>솔레노이드가 피니언을 밀어 링기어에 물림',
+      badge: '암기',
+      desc: '“딸깍” 소리만 나면 배터리 전압과 솔레노이드 접점을 먼저 확인합니다.'
+    },
+    {
+      id: 'm-v7',
+      subject: 'electric',
+      title: '점화장치',
+      expr: '점화코일 상호유도 → 2차 <b>15~30kV</b><br>DLI = 배전기 없이 실린더별 점화',
+      badge: '암기',
+      desc: '1차 전류를 끊는 순간 자기장이 급변해 2차에 고전압이 유도됩니다.'
+    },
+    {
+      id: 'm-v8',
+      subject: 'electric',
+      title: '등화·편의장치 / CAN 통신',
+      expr: '헤드램프 · 방향지시등 · 와이퍼 · 파워윈도<br>CAN = 여러 ECU가 2가닥 선으로 데이터 교환',
+      badge: '암기',
+      desc: '요즘 차는 스위치 신호도 컴퓨터를 거칩니다. 편의장치 고장은 통신부터 확인합니다.'
+    },
+
+    /* 안전관리 */
+    {
+      id: 'm-s1',
+      subject: 'safety',
+      title: '안전 표지 색',
+      expr: '빨강 = 금지·소화설비 · 파랑 = 지시<br>노랑 = 경고 · 초록 = 안전 상태·구호',
+      badge: '암기',
+      desc: '“빨파노초”로 색만 순서대로 외워 두면 대부분 풀립니다.'
+    },
+    {
+      id: 'm-s2',
+      subject: 'safety',
+      title: '화재 등급',
+      expr: 'A 일반(종이·목재) · B 유류 · C 전기 · D 금속<br>(K = 주방 기름)',
+      badge: '암기',
+      desc: '전기화재에는 분말·이산화탄소 소화기를 쓰고, 물을 뿌리면 감전 위험이 있습니다.'
+    },
+    {
+      id: 'm-s3',
+      subject: 'safety',
+      title: '잭과 안전스탠드',
+      expr: '잭은 드는 용도 · 작업은 반드시 <b>안전스탠드</b><br>바퀴에는 고임목',
+      badge: '암기',
+      desc: '잭은 유압이 빠지면 내려앉습니다. 차체 아래에 몸을 넣기 전 스탠드를 확인하세요.'
+    },
+    {
+      id: 'm-s4',
+      subject: 'safety',
+      title: '보호구와 회전기계',
+      expr: '회전기계 작업 시 <b>장갑 금지</b><br>보안경 · 안전화 · 귀마개 착용',
+      badge: '암기',
+      desc: '장갑·넥타이·긴 소매가 말려 들어가는 사고가 가장 많습니다.'
+    },
+    {
+      id: 'm-s5',
+      subject: 'safety',
+      title: '배기가스와 환기',
+      expr: 'CO 중독 위험 · 정비실은 반드시 환기<br>밀폐공간 단독 작업 금지',
+      badge: '암기',
+      desc: '일산화탄소는 냄새가 없습니다. 두통·졸림이 오면 이미 중독 초기입니다.'
+    },
+    {
+      id: 'm-s6',
+      subject: 'safety',
+      title: '측정 공구',
+      expr: '마이크로미터 0.01mm · 버니어캘리퍼스 0.05mm<br>다이얼게이지 0.01mm · 토크렌치 규정 토크',
+      badge: '암기',
+      desc: '측정 전 영점 확인, 측정 후 0으로 돌려 보관하는 것이 기본입니다.'
+    },
+    {
+      id: 'm-s7',
+      subject: 'safety',
+      title: '부동액·전해액 취급',
+      expr: '부동액(에틸렌글리콜)은 마시면 위험<br>전해액(묽은 황산) 접촉 시 다량의 물로 세척',
+      badge: '암기',
+      desc: '눈에 들어가면 즉시 흐르는 물로 15분 이상 씻고 병원으로 갑니다.'
+    }
+  ];
+
+  var QUESTIONS = [
+    /* 엔진 10 */
+    {
+      id: 'q-e1',
+      subject: 'engine',
+      q: '4행정 사이클 기관에서 크랭크축이 2회전하는 동안 일어나는 행정의 순서로 옳은 것은?',
+      opts: [
+        '흡입 → 압축 → 폭발 → 배기',
+        '흡입 → 폭발 → 압축 → 배기',
+        '압축 → 흡입 → 폭발 → 배기',
+        '흡입 → 압축 → 배기 → 폭발'
+      ],
+      a: 0,
+      sol: '4행정은 <b>흡입 - 압축 - 폭발(팽창) - 배기</b> 순서로 진행되고, 이때 크랭크축은 2회전(720°), 캠축은 1회전합니다.',
+      tip: '“들이마시고 - 막고 - 터뜨리고 - 내뱉기”로 외우면 순서가 뒤집히지 않습니다.'
+    },
+    {
+      id: 'q-e2',
+      subject: 'engine',
+      q: '내경 80mm, 행정 90mm인 4기통 기관의 총배기량은? (π = 3.14로 계산)',
+      opts: ['약 452cc', '약 1,130cc', '약 1,810cc', '약 7,240cc'],
+      a: 2,
+      sol: '배기량 = π/4 × d² × S × 기통수 = 0.785 × 80² × 90 × 4 = 1,808,640mm³ ≈ <b>1,810cc</b>입니다.',
+      tip: 'mm³를 cc로 바꿀 때 1,000으로 나누고, 마지막에 기통수를 곱하는 것을 잊지 마세요.'
+    },
+    {
+      id: 'q-e3',
+      subject: 'engine',
+      q: '실린더의 행정체적이 450cc, 연소실체적이 50cc일 때 압축비는?',
+      opts: ['8 : 1', '9 : 1', '10 : 1', '11 : 1'],
+      a: 2,
+      sol: '압축비 = (행정체적 + 연소실체적) ÷ 연소실체적 = (450 + 50) ÷ 50 = <b>10 : 1</b>입니다.',
+      tip: '분자에 연소실체적을 한 번 더 더해야 합니다. 450÷50 = 9로 계산하면 오답입니다.'
+    },
+    {
+      id: 'q-e4',
+      subject: 'engine',
+      q: '4행정 4기통 기관에서 점화순서가 1-3-4-2일 때 점화간격은?',
+      opts: ['90°', '180°', '360°', '720°'],
+      a: 1,
+      sol: '4기통은 크랭크축 2회전(720°) 동안 4번 폭발하므로 720 ÷ 4 = <b>180°</b>마다 점화합니다.',
+      tip: '6기통은 120°, 8기통은 90°입니다.'
+    },
+    {
+      id: 'q-e5',
+      subject: 'engine',
+      q: '점화순서가 1-3-4-2인 기관에서 1번 실린더가 압축행정 말기일 때, 3번 실린더의 행정은?',
+      opts: ['흡입행정', '압축행정 초기', '폭발행정', '배기행정'],
+      a: 1,
+      sol: '3번은 1번보다 180° 늦게 점화합니다. 1번이 압축 말기(TDC)일 때 3번은 그 180° 전인 하사점(BDC)에 있어 <b>압축을 막 시작하는 상태</b>입니다.',
+      tip: '“점화가 180° 뒤”라는 말은 “지금 그 실린더는 압축을 시작하는 자리”라는 뜻입니다.'
+    },
+    {
+      id: 'q-e6',
+      subject: 'engine',
+      q: '디젤기관의 압축비와 점화 방식으로 옳은 것은?',
+      opts: ['6~8 : 1, 불꽃점화', '8~11 : 1, 불꽃점화', '16~20 : 1, 압축착화', '16~20 : 1, 불꽃점화'],
+      a: 2,
+      sol: '디젤은 공기를 <b>16~20 : 1</b>로 압축해 온도를 높인 뒤 연료를 분사해 스스로 불붙는 <b>압축착화</b> 방식입니다. 가솔린은 8~11 : 1의 불꽃점화입니다.',
+      tip: '압축비가 높을수록 열효율이 좋지만, 그만큼 기관이 튼튼해야 합니다.'
+    },
+    {
+      id: 'q-e7',
+      subject: 'engine',
+      q: '냉각장치에서 서모스탯(thermostat)의 역할은?',
+      opts: [
+        '냉각수 온도에 따라 라디에이터로 가는 냉각수 양을 조절한다',
+        '냉각 계통의 압력을 높여 비등점을 올린다',
+        '엔진오일을 냉각한다',
+        '라디에이터 팬의 회전수를 조절한다'
+      ],
+      a: 0,
+      sol: '서모스탯은 <b>80~90℃</b> 부근에서 열려 냉각수를 라디에이터로 보내고, 차가울 때는 닫아 엔진이 빨리 데워지게 합니다. 압력을 높이는 것은 라디에이터 캡입니다.',
+      tip: '캡 = 압력, 서모스탯 = 온도 조절. 이 둘을 바꿔 내는 문제가 자주 나옵니다.'
+    },
+    {
+      id: 'q-e8',
+      subject: 'engine',
+      q: '윤활유의 작용으로 볼 수 없는 것은?',
+      opts: ['마찰면의 마모를 줄인다', '피스톤과 실린더 사이를 밀봉한다', '금속 부품의 열을 식힌다', '연소를 촉진한다'],
+      a: 3,
+      sol: '윤활유는 <b>윤활 · 냉각 · 밀봉 · 세정 · 방청</b> 작용을 합니다. 연소를 촉진하는 것은 윤활유의 역할이 아닙니다.',
+      tip: '“윤활·냉각·밀봉·세정·방청” 다섯 단어로 외워 두세요.'
+    },
+    {
+      id: 'q-e9',
+      subject: 'engine',
+      q: '배기가스 재순환장치(EGR)의 주된 목적은?',
+      opts: ['HC를 줄인다', 'NOx를 줄인다', 'CO를 줄인다', '기관 출력을 높인다'],
+      a: 1,
+      sol: 'EGR은 배기가스 일부를 다시 흡입계로 보내 <b>연소 최고온도를 낮춰 NOx를 줄입니다</b>. 출력은 오히려 조금 줄어듭니다.',
+      tip: 'NOx는 “고온에서 생기는 가스”입니다. 그래서 온도를 낮추는 EGR이 답입니다.'
+    },
+    {
+      id: 'q-e10',
+      subject: 'engine',
+      q: '삼원촉매장치가 동시에 정화하는 세 가지 물질은?',
+      opts: ['CO · HC · NOx', 'CO₂ · H₂O · N₂', 'SOx · Pb · CO', 'HC · 매연 · CO₂'],
+      a: 0,
+      sol: '삼원촉매는 <b>CO(일산화탄소) · HC(탄화수소) · NOx(질소산화물)</b>를 한꺼번에 정화합니다. 이론공연비(14.7 : 1) 근처에서 효율이 가장 좋습니다.',
+      tip: 'CO₂ · H₂O · N₂는 정화된 결과물입니다. 문제와 답을 헷갈리지 마세요.'
+    },
+
+    /* 섀시 8 */
+    {
+      id: 'q-c1',
+      subject: 'chassis',
+      q: '클러치의 역할로 가장 옳은 것은?',
+      opts: [
+        '엔진 동력을 끊거나 부드럽게 연결한다',
+        '바퀴의 회전수를 높인다',
+        '좌우 바퀴의 회전수 차이를 흡수한다',
+        '노면 충격을 흡수한다'
+      ],
+      a: 0,
+      sol: '클러치는 엔진과 변속기 사이에서 <b>동력의 단속과 부드러운 연결</b>을 담당합니다. 회전수 차 흡수는 차동장치, 충격 흡수는 현가장치입니다.',
+      tip: '수동변속기 차가 출발할 때 시동이 꺼지지 않는 이유가 클러치입니다.'
+    },
+    {
+      id: 'q-c2',
+      subject: 'chassis',
+      q: '변속기 기어비가 3.5, 종감속비가 4.1일 때 총감속비는?',
+      opts: ['7.6', '14.35', '0.85', '41'],
+      a: 1,
+      sol: '총감속비 = 변속기 기어비 × 종감속비 = 3.5 × 4.1 = <b>14.35</b>. 엔진이 14.35바퀴 돌 때 바퀴가 1바퀴 돕니다.',
+      tip: '감속비가 클수록 힘은 세고 속도는 느립니다(오르막에 유리).'
+    },
+    {
+      id: 'q-c3',
+      subject: 'chassis',
+      q: '차동장치의 목적은?',
+      opts: [
+        '선회할 때 안쪽과 바깥쪽 바퀴의 회전수 차이를 흡수한다',
+        '제동력을 앞뒤로 나눈다',
+        '엔진 진동을 줄인다',
+        '조향각을 크게 한다'
+      ],
+      a: 0,
+      sol: '선회하면 바깥쪽 바퀴가 더 멀리 가므로 더 빨리 돌아야 합니다. 차동장치는 이 <b>회전수 차이를 흡수</b>해 타이어가 끌리지 않게 합니다.',
+      tip: '차동장치가 없으면 코너에서 타이어가 미끄러지며 심하게 마모됩니다.'
+    },
+    {
+      id: 'q-c4',
+      subject: 'chassis',
+      q: '핸들을 720° 돌렸을 때 앞바퀴가 40° 움직였다. 조향 기어비는?',
+      opts: ['1 : 18', '18 : 1', '36 : 1', '9 : 1'],
+      a: 1,
+      sol: '조향 기어비 = 핸들 회전각 ÷ 바퀴 조향각 = 720 ÷ 40 = <b>18</b> → 18 : 1입니다.',
+      tip: '기어비가 크면 힘은 적게 들지만 핸들 조작이 둔해집니다.'
+    },
+    {
+      id: 'q-c5',
+      subject: 'chassis',
+      q: '자동차를 옆에서 보았을 때 조향축(킹핀)이 뒤로 기울어진 각도로, 직진 안정성과 핸들 복원력에 영향을 주는 것은?',
+      opts: ['캠버', '캐스터', '토인', '킹핀 경사각'],
+      a: 1,
+      sol: '<b>캐스터</b>는 옆에서 본 조향축의 기울기입니다. 바퀴 접지점이 조향축 연장선보다 앞에 있으면 정(+)캐스터라 직진이 안정됩니다.',
+      tip: '“옆에서 보면 캐스터, 앞에서 보면 캠버, 위에서 보면 토인”으로 구분하세요.'
+    },
+    {
+      id: 'q-c6',
+      subject: 'chassis',
+      q: '앞에서 보았을 때 바퀴 윗부분이 바깥쪽으로 기울어진 상태를 무엇이라 하는가?',
+      opts: ['정(+) 캠버', '부(-) 캠버', '토인', '캐스터'],
+      a: 0,
+      sol: '바퀴 윗부분이 바깥으로 기운 것이 <b>정(+) 캠버</b>, 안쪽으로 기운 것이 부(-) 캠버입니다. 캠버는 타이어 편마모와 직진성에 영향을 줍니다.',
+      tip: '“+”는 벌어짐, “-”는 모아짐으로 기억하면 편합니다.'
+    },
+    {
+      id: 'q-c7',
+      subject: 'chassis',
+      q: 'ABS(잠김 방지식 제동장치)의 목적은?',
+      opts: [
+        '급제동 때 바퀴가 잠기는 것을 막아 조향 능력을 유지한다',
+        '제동력을 항상 최대로 고정한다',
+        '주차 브레이크를 대신한다',
+        '타이어 공기압을 유지한다'
+      ],
+      a: 0,
+      sol: '바퀴가 잠기면 핸들이 듣지 않습니다. ABS는 휠 속도를 감지해 제동압을 반복 조절, <b>바퀴 잠김을 막고 조향 능력을 유지</b>합니다.',
+      tip: 'ABS는 “미끄러지지 않게”이지 “무조건 더 짧게”는 아닙니다. 노면에 따라 달라집니다.'
+    },
+    {
+      id: 'q-c8',
+      subject: 'chassis',
+      q: '유압 브레이크에서 마스터실린더 피스톤 면적이 2cm², 휠실린더 면적이 8cm²이다. 페달로 100N의 힘을 가하면 휠실린더에 작용하는 힘은? (마찰·손실 무시)',
+      opts: ['100N', '200N', '400N', '800N'],
+      a: 2,
+      sol: '파스칼의 원리로 압력이 같습니다. 100N ÷ 2cm² = 50N/cm²이고, 이것이 8cm²에 작용하면 <b>50 × 8 = 400N</b>입니다.',
+      tip: '면적비가 곧 힘의 비입니다. 4배 면적이면 4배 힘.'
+    },
+
+    /* 전기·전자 7 */
+    {
+      id: 'q-v1',
+      subject: 'electric',
+      q: '12V 축전지에 4Ω의 저항을 연결했을 때 흐르는 전류는?',
+      opts: ['0.3A', '3A', '16A', '48A'],
+      a: 1,
+      sol: '옴의 법칙 I = V ÷ R = 12 ÷ 4 = <b>3A</b>입니다.',
+      tip: 'V = IR만 외우고, 구하려는 값을 왼쪽에 두고 식을 바꿔 쓰세요.'
+    },
+    {
+      id: 'q-v2',
+      subject: 'electric',
+      q: '12V, 5A로 작동하는 장치의 소비전력은?',
+      opts: ['17W', '24W', '60W', '120W'],
+      a: 2,
+      sol: 'P = V × I = 12 × 5 = <b>60W</b>. 여기에 I = V ÷ R을 넣으면 P = I²R, P = V² ÷ R도 나옵니다.',
+      tip: '전력(W)은 1초에 쓰는 에너지, 전력량(Wh)은 여기에 시간을 곱한 값입니다.'
+    },
+    {
+      id: 'q-v3',
+      subject: 'electric',
+      q: '6Ω과 3Ω의 저항을 병렬로 연결했을 때 합성저항은?',
+      opts: ['2Ω', '3Ω', '9Ω', '18Ω'],
+      a: 0,
+      sol: '병렬은 1/R = 1/6 + 1/3 = 1/2 → R = <b>2Ω</b>입니다. 직렬이었다면 6 + 3 = 9Ω입니다.',
+      tip: '병렬 합성저항은 가장 작은 저항보다도 작아집니다.'
+    },
+    {
+      id: 'q-v4',
+      subject: 'electric',
+      q: '12V 납산 축전지의 셀 수와 완충 상태의 전해액 비중으로 옳은 것은?',
+      opts: ['3셀, 1.10', '6셀, 1.26~1.28', '6셀, 1.40', '12셀, 1.26'],
+      a: 1,
+      sol: '납산 축전지는 2V 셀 6개를 직렬로 묶어 12V를 만듭니다. 완충 시 비중은 <b>1.26~1.28</b>이고, 방전되면 1.1대까지 낮아집니다.',
+      tip: '비중은 충전 상태의 체온계입니다. 낮아지면 충전이 부족하다는 뜻입니다.'
+    },
+    {
+      id: 'q-v5',
+      subject: 'electric',
+      q: '교류발전기에서 발생한 교류를 직류로 바꾸는 부품은?',
+      opts: ['레귤레이터', '정류기(다이오드)', '계전기', '배전기'],
+      a: 1,
+      sol: '교류발전기의 <b>정류기(다이오드)</b>가 교류를 직류로 바꾸고, 레귤레이터는 전압을 일정하게 유지합니다.',
+      tip: '정류 = 교류→직류, 레귤레이터 = 전압 일정. 역할을 바꿔 내는 문제가 많습니다.'
+    },
+    {
+      id: 'q-v6',
+      subject: 'electric',
+      q: '기동전동기에서 피니언 기어를 플라이휠 쪽으로 밀어 물리게 하는 것은?',
+      opts: ['솔레노이드(마그네틱 스위치)', '레귤레이터', '정류기', '점화코일'],
+      a: 0,
+      sol: '시동 스위치를 켜면 <b>솔레노이드</b>가 피니언을 밀어 링기어에 물리고, 동시에 큰 전류를 기동전동기에 보냅니다.',
+      tip: '“딸깍” 소리만 나고 시동이 안 걸리면 배터리 전압이나 솔레노이드를 먼저 의심합니다.'
+    },
+    {
+      id: 'q-v7',
+      subject: 'electric',
+      q: '점화코일에서 고전압이 만들어지는 원리는?',
+      opts: ['상호유도 작용', '정전유도 작용', '압전 효과', '홀 효과'],
+      a: 0,
+      sol: '1차 코일에 흐르던 전류를 끊으면 자기장이 급격히 변하고, 이것이 2차 코일에 <b>상호유도</b>로 15~30kV의 고전압을 만듭니다.',
+      tip: '점화플러그가 불꽃을 튀기려면 수만 볼트가 필요합니다.'
+    },
+
+    /* 안전관리 5 */
+    {
+      id: 'q-s1',
+      subject: 'safety',
+      q: '산업안전 표지에서 “경고”를 나타내는 색은?',
+      opts: ['빨강', '파랑', '노랑', '초록'],
+      a: 2,
+      sol: '빨강은 금지·소화설비, 파랑은 지시, <b>노랑은 경고</b>, 초록은 안전 상태·구호를 나타냅니다.',
+      tip: '“빨파노초”로 색만 순서대로 외워 두면 대부분 풀립니다.'
+    },
+    {
+      id: 'q-s2',
+      subject: 'safety',
+      q: '전기 설비에서 발생한 화재의 화재 등급은?',
+      opts: ['A급', 'B급', 'C급', 'D급'],
+      a: 2,
+      sol: 'A급은 종이·목재 같은 일반화재, B급은 유류, <b>C급은 전기</b>, D급은 금속화재입니다. 전기화재에는 분말·이산화탄소 소화기를 씁니다.',
+      tip: '전기는 “C”, 주방 기름은 “K”로 덧붙여 외우세요.'
+    },
+    {
+      id: 'q-s3',
+      subject: 'safety',
+      q: '잭으로 차량을 들어 올린 뒤 정비할 때 가장 옳은 방법은?',
+      opts: [
+        '잭만으로 충분하니 그대로 작업한다',
+        '안전스탠드를 받치고 바퀴에 고임목을 댄다',
+        '차체 아래에 부품을 놓고 작업한다',
+        '한쪽 바퀴만 땅에 닿게 한다'
+      ],
+      a: 1,
+      sol: '잭은 차를 <b>드는 용도</b>일 뿐 작업을 지탱하지 못합니다. 반드시 <b>안전스탠드</b>로 받치고 바퀴에는 고임목을 댑니다.',
+      tip: '“잭은 들기만, 작업은 스탠드” 한 문장으로 기억하세요.'
+    },
+    {
+      id: 'q-s4',
+      subject: 'safety',
+      q: '회전하는 기계를 정비할 때 보호구 착용으로 옳은 것은?',
+      opts: [
+        '장갑을 반드시 낀다',
+        '장갑을 끼지 않고 보안경·안전화를 착용한다',
+        '넥타이나 목걸이를 착용한다',
+        '소매를 길게 늘어뜨린다'
+      ],
+      a: 1,
+      sol: '회전기계에 장갑·넥타이·긴 소매가 말려 들어가면 큰 사고가 됩니다. <b>장갑은 끼지 않고</b> 보안경·안전화·귀마개를 착용합니다.',
+      tip: '드릴·연삭기 작업도 같은 원칙입니다.'
+    },
+    {
+      id: 'q-s5',
+      subject: 'safety',
+      q: '문이 닫힌 정비실에서 엔진을 오래 공회전할 때 가장 위험한 것은?',
+      opts: ['일산화탄소(CO) 중독', '산소 농도 증가', '냉각수 동결', '타이어 마모'],
+      a: 0,
+      sol: '배기가스의 <b>일산화탄소</b>는 냄새가 없고 치명적입니다. 반드시 배기가스를 밖으로 빼고 환기하며, 밀폐공간에서 단독 작업은 금지입니다.',
+      tip: '두통·졸음이 오면 이미 중독 초기입니다. 즉시 환기하고 밖으로 나오세요.'
+    }
+  ];
+
+  /* ────────────────────────────── 저장소 ────────────────────────────── */
+  var KEY = 'autoStudy_state_v1';
+
+  function defaults() {
+    return { memo: {}, wrong: {}, bookmarks: {}, resolved: 0, notes: [] };
+  }
+
+  function load() {
+    var base = defaults();
+    try {
+      var raw = window.localStorage.getItem(KEY);
+      if (!raw) return base;
+      var s = JSON.parse(raw);
+      if (!s || typeof s !== 'object') return base;
+      base.memo = s.memo && typeof s.memo === 'object' ? s.memo : {};
+      base.wrong = s.wrong && typeof s.wrong === 'object' ? s.wrong : {};
+      base.bookmarks = s.bookmarks && typeof s.bookmarks === 'object' ? s.bookmarks : {};
+      base.resolved = Number(s.resolved) || 0;
+      base.notes = Array.isArray(s.notes) ? s.notes : [];
+    } catch (e) {
+      /* 저장된 값이 깨졌으면 빈 상태로 시작합니다 */
+    }
+    return base;
+  }
+
+  var store = load();
+
+  function save() {
+    try {
+      window.localStorage.setItem(KEY, JSON.stringify(store));
+    } catch (e) {
+      toast('브라우저 저장 공간이 부족해 저장하지 못했습니다');
+    }
+  }
+
+  /* ────────────────────────────── 도우미 ────────────────────────────── */
+  function el(id) {
+    return document.getElementById(id);
+  }
+
+  function make(tag, cls, text) {
+    var node = document.createElement(tag);
+    if (cls) node.className = cls;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+
+  function shuffle(list) {
+    for (var i = list.length - 1; i > 0; i -= 1) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = list[i];
+      list[i] = list[j];
+      list[j] = t;
+    }
+    return list;
+  }
+
+  function byId(id) {
+    for (var i = 0; i < QUESTIONS.length; i += 1) {
+      if (QUESTIONS[i].id === id) return QUESTIONS[i];
+    }
+    return null;
+  }
+
+  function plain(html) {
+    var d = document.createElement('div');
+    d.innerHTML = String(html || '');
+    return d.textContent || '';
+  }
+
+  function pad2(n) {
+    return n < 10 ? '0' + n : String(n);
+  }
+
+  var toastTimer = null;
+  function toast(message) {
+    var box = el('scrap-toast');
+    if (!box) return;
+    box.textContent = message;
+    box.classList.add('is-on');
+    if (toastTimer) window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(function () {
+      box.classList.remove('is-on');
+    }, 2200);
+  }
+
+  function findScrap(sourceKey) {
+    for (var i = 0; i < store.notes.length; i += 1) {
+      if (store.notes[i].scrapKey === sourceKey) return store.notes[i];
+    }
+    return null;
+  }
+
+  function newNoteId() {
+    return 'n-' + Date.now().toString(36) + '-' + Math.floor(Math.random() * 1000);
+  }
+
+  /* ────────────────────────────── D-day ────────────────────────────── */
+  (function () {
+    var value = el('dday-value');
+    var label = el('dday-label');
+    if (!value || !label) return;
+
+    var milestones = [
+      { date: '2027-01-05T10:00:00+09:00', label: '2027년 1회 원서접수 시작' },
+      { date: '2027-01-08T18:00:00+09:00', label: '2027년 1회 원서접수 마감' },
+      { date: '2027-01-19T00:00:00+09:00', label: '2027년 1회 필기시험 시작' },
+      { date: '2027-01-23T23:59:00+09:00', label: '2027년 1회 필기시험 마지막 날' },
+      { date: '2027-01-29T00:00:00+09:00', label: '2027년 1회 필기 합격 발표' }
+    ];
+
+    var now = Date.now();
+    var next = null;
+    for (var i = 0; i < milestones.length; i += 1) {
+      var t = new Date(milestones[i].date).getTime();
+      if (t > now) {
+        next = { time: t, label: milestones[i].label };
+        break;
+      }
+    }
+
+    if (!next) {
+      value.textContent = '2027';
+      label.textContent = '2027년 1회 일정이 끝났습니다. 큐넷에서 다음 회차를 확인하세요.';
+      return;
+    }
+
+    var days = Math.ceil((next.time - now) / 86400000);
+    value.textContent = days > 1 ? 'D-' + days : days === 1 ? 'D-1' : 'D-DAY';
+    label.textContent = next.label + '까지';
+  })();
+
+  /* ────────────────────────────── 암기표 ────────────────────────────── */
+  var memoState = { filter: 'all', hideLearned: false };
+
+  function learnedCount() {
+    var n = 0;
+    for (var i = 0; i < MEMO.length; i += 1) {
+      if (store.memo[MEMO[i].id]) n += 1;
+    }
+    return n;
+  }
+
+  function updateMemoProgress() {
+    var done = learnedCount();
+    var total = MEMO.length;
+    var pct = total ? Math.round((done / total) * 100) : 0;
+    var text = el('memo-progress-text');
+    var fill = el('memo-progress-fill');
+    var bar = el('memo-progress-bar');
+    if (text) text.textContent = done + ' / ' + total;
+    if (fill) fill.style.width = pct + '%';
+    if (bar) bar.setAttribute('aria-valuenow', String(pct));
+  }
+
+  function renderMemo() {
+    var list = el('memo-list');
+    if (!list) return;
+
+    var rows = MEMO.filter(function (m) {
+      if (memoState.filter !== 'all' && m.subject !== memoState.filter) return false;
+      if (memoState.hideLearned && store.memo[m.id]) return false;
+      return true;
+    });
+
+    list.innerHTML = '';
+    var empty = el('memo-empty');
+    if (empty) empty.hidden = rows.length > 0;
+
+    rows.forEach(function (m) {
+      var learned = !!store.memo[m.id];
+      var li = make('li', 'memo-row' + (learned ? ' is-learned' : ''));
+
+      var name = make('div', 'memo-cell memo-name');
+      name.appendChild(make('span', 'memo-subject', SUBJECT_NAME[m.subject]));
+      name.appendChild(make('span', 'memo-title', m.title));
+      if (m.desc) name.appendChild(make('p', 'memo-desc', m.desc));
+      li.appendChild(name);
+
+      var expr = make('div', 'memo-cell memo-expr');
+      expr.innerHTML = m.expr;
+      li.appendChild(expr);
+
+      var badgeCell = make('div', 'memo-cell memo-badge-cell');
+      badgeCell.appendChild(make('span', 'memo-badge', m.badge));
+      li.appendChild(badgeCell);
+
+      var checkCell = make('div', 'memo-cell memo-check-cell');
+
+      var btn = make('button', 'memo-check');
+      btn.type = 'button';
+      btn.setAttribute('aria-pressed', learned ? 'true' : 'false');
+      btn.setAttribute('aria-label', m.title + ' 외웠음 표시');
+      btn.appendChild(make('span', 'box', ''));
+      btn.appendChild(make('span', '', '외웠음'));
+      btn.addEventListener('click', function () {
+        if (store.memo[m.id]) delete store.memo[m.id];
+        else store.memo[m.id] = 1;
+        save();
+        updateMemoProgress();
+        if (memoState.hideLearned) {
+          renderMemo();
+        } else {
+          var on = !!store.memo[m.id];
+          li.classList.toggle('is-learned', on);
+          btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        }
+      });
+      checkCell.appendChild(btn);
+
+      var scrap = make('button', 'memo-scrap', findScrap('memo:' + m.id) ? '✓ 정리노트에 저장됨' : '＋ 내 노트로');
+      scrap.type = 'button';
+      if (findScrap('memo:' + m.id)) scrap.classList.add('is-saved');
+      scrap.setAttribute('aria-label', m.title + ' 정리노트로 스크랩');
+      scrap.addEventListener('click', function () {
+        scrapMemo(m, scrap);
+      });
+      checkCell.appendChild(scrap);
+
+      li.appendChild(checkCell);
+      list.appendChild(li);
+    });
+
+    updateMemoProgress();
+  }
+
+  (function () {
+    var filter = el('memo-filter');
+    var hide = el('memo-hide-learned');
+    var reset = el('memo-reset');
+
+    if (filter) {
+      filter.addEventListener('click', function (e) {
+        var chip = e.target.closest ? e.target.closest('.chip') : null;
+        if (!chip) return;
+        Array.prototype.forEach.call(filter.querySelectorAll('.chip'), function (c) {
+          c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+        });
+        memoState.filter = chip.getAttribute('data-subject');
+        renderMemo();
+      });
+    }
+
+    if (hide) {
+      hide.addEventListener('click', function () {
+        memoState.hideLearned = !memoState.hideLearned;
+        hide.setAttribute('aria-pressed', memoState.hideLearned ? 'true' : 'false');
+        renderMemo();
+      });
+    }
+
+    if (reset) {
+      reset.addEventListener('click', function () {
+        if (!window.confirm('암기표의 외웠음 표시를 모두 지울까요?')) return;
+        store.memo = {};
+        save();
+        renderMemo();
+        toast('암기 기록을 지웠습니다');
+      });
+    }
+  })();
+
+  /* ────────────────────────────── 퀴즈 ────────────────────────────── */
+  var quizState = {
+    list: [],
+    index: 0,
+    answers: [],
+    correct: 0,
+    answered: false,
+    filter: 'all',
+    count: 10,
+    timerId: null,
+    elapsed: 0,
+    fromWrong: false
+  };
+
+  function poolFor(filter, count) {
+    var base = QUESTIONS.filter(function (q) {
+      return filter === 'all' || q.subject === filter;
+    });
+    var pool = base.slice();
+    if (count !== 'all' && base.length > count) {
+      shuffle(pool);
+      pool = pool.slice(0, count);
+    }
+    return pool;
+  }
+
+  function updateHint() {
+    var hint = el('quiz-hint');
+    if (!hint) return;
+    var base = QUESTIONS.filter(function (q) {
+      return quizState.filter === 'all' || q.subject === quizState.filter;
+    }).length;
+    var picked = quizState.count === 'all' ? base : Math.min(quizState.count, base);
+    var area = quizState.filter === 'all' ? '전체' : SUBJECT_NAME[quizState.filter];
+    hint.textContent = area + ' ' + base + '문항 중 ' + picked + '문항을 무작위로 뽑습니다.';
+  }
+
+  function quizUi() {
+    return {
+      setup: el('quiz-setup'),
+      stage: el('quiz-stage'),
+      result: el('quiz-result'),
+      progressText: el('quiz-progress-text'),
+      progressFill: el('quiz-progress-fill'),
+      timer: el('quiz-timer'),
+      score: el('quiz-score'),
+      subject: el('quiz-subject'),
+      num: el('quiz-num'),
+      question: el('quiz-question'),
+      options: el('quiz-options'),
+      explain: el('quiz-explain'),
+      explainResult: el('explain-result'),
+      explainBody: el('explain-body'),
+      explainTip: el('explain-tip'),
+      next: el('quiz-next'),
+      star: el('quiz-star'),
+      scrap: el('quiz-scrap')
+    };
+  }
+
+  function stopTimer() {
+    if (quizState.timerId) {
+      window.clearInterval(quizState.timerId);
+      quizState.timerId = null;
+    }
+  }
+
+  function startTimer() {
+    var ui = quizUi();
+    quizState.elapsed = 0;
+    if (ui.timer) ui.timer.textContent = '00:00';
+    quizState.timerId = window.setInterval(function () {
+      quizState.elapsed += 1;
+      if (ui.timer) {
+        ui.timer.textContent = pad2(Math.floor(quizState.elapsed / 60)) + ':' + pad2(quizState.elapsed % 60);
+      }
+    }, 1000);
+  }
+
+  function syncStar() {
+    var ui = quizUi();
+    if (!ui.star) return;
+    var q = quizState.list[quizState.index];
+    if (!q) return;
+    var on = !!store.bookmarks[q.id];
+    ui.star.setAttribute('aria-pressed', on ? 'true' : 'false');
+    ui.star.setAttribute('aria-label', on ? '이 문제 북마크 해제' : '이 문제 북마크');
+  }
+
+  function syncQuizScrap() {
+    var ui = quizUi();
+    if (!ui.scrap) return;
+    var q = quizState.list[quizState.index];
+    if (!q) return;
+    var saved = !!findScrap('quiz:' + q.id);
+    ui.scrap.textContent = saved ? '✓ 정리노트에 저장됨' : '＋ 내 노트로 스크랩';
+  }
+
+  function startQuiz(options) {
+    var opts = options || {};
+    var pool = opts.pool ? opts.pool.slice() : poolFor(quizState.filter, quizState.count);
+    if (!pool.length) {
+      toast('조건에 맞는 문항이 없습니다');
+      return;
+    }
+    if (!opts.pool) shuffle(pool);
+
+    quizState.list = pool;
+    quizState.index = 0;
+    quizState.answers = [];
+    quizState.correct = 0;
+    quizState.answered = false;
+
+    var ui = quizUi();
+    if (ui.setup) ui.setup.hidden = true;
+    if (ui.result) ui.result.hidden = true;
+    if (ui.stage) ui.stage.hidden = false;
+
+    stopTimer();
+    startTimer();
+    renderQuestion();
+
+    if (ui.stage && ui.stage.scrollIntoView) {
+      ui.stage.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }
+
+  function renderQuestion() {
+    var ui = quizUi();
+    var q = quizState.list[quizState.index];
+    if (!q || !ui.question) return;
+
+    quizState.answered = false;
+    ui.progressText.textContent = quizState.index + 1 + ' / ' + quizState.list.length;
+    ui.progressFill.style.width = (quizState.index / quizState.list.length) * 100 + '%';
+    ui.score.textContent = '정답 ' + quizState.correct;
+    ui.subject.textContent = SUBJECT_NAME[q.subject];
+    ui.num.textContent = 'Q' + (quizState.index + 1);
+    ui.question.textContent = q.q;
+    ui.explain.hidden = true;
+    ui.next.hidden = true;
+    ui.next.textContent = quizState.index === quizState.list.length - 1 ? '결과 보기' : '다음 문제';
+
+    ui.options.innerHTML = '';
+    q.opts.forEach(function (text, i) {
+      var btn = make('button', 'opt');
+      btn.type = 'button';
+      btn.appendChild(make('span', 'opt-no', MARKS[i]));
+      btn.appendChild(make('span', 'opt-text', text));
+      btn.appendChild(make('span', 'opt-mark', ''));
+      btn.addEventListener('click', function () {
+        pickAnswer(i);
+      });
+      ui.options.appendChild(btn);
+    });
+
+    syncStar();
+    syncQuizScrap();
+  }
+
+  function pickAnswer(picked) {
+    var ui = quizUi();
+    if (quizState.answered) return;
+    var q = quizState.list[quizState.index];
+    if (!q) return;
+    quizState.answered = true;
+
+    var ok = picked === q.a;
+    if (ok) {
+      quizState.correct += 1;
+    } else {
+      store.wrong[q.id] = (Number(store.wrong[q.id]) || 0) + 1;
+      save();
+    }
+    quizState.answers.push({ id: q.id, subject: q.subject, ok: ok });
+
+    Array.prototype.forEach.call(ui.options.querySelectorAll('.opt'), function (btn, idx) {
+      btn.disabled = true;
+      if (idx === q.a) {
+        btn.classList.add('is-correct');
+        btn.querySelector('.opt-mark').textContent = '정답';
+      }
+      if (idx === picked && !ok) {
+        btn.classList.add('is-wrong');
+        btn.querySelector('.opt-mark').textContent = '내 선택';
+      }
+    });
+
+    ui.score.textContent = '정답 ' + quizState.correct;
+    ui.explainResult.textContent = ok ? '정답입니다' : '오답입니다';
+    ui.explainResult.className = 'explain-result ' + (ok ? 'is-ok' : 'is-ng');
+    ui.explainBody.innerHTML = q.sol;
+    ui.explainTip.textContent = q.tip || '';
+    ui.explain.hidden = false;
+    ui.next.hidden = false;
+
+    if (!ok) renderWrongNote();
+  }
+
+  function nextQuestion() {
+    if (quizState.index >= quizState.list.length - 1) {
+      finishQuiz();
+      return;
+    }
+    quizState.index += 1;
+    renderQuestion();
+  }
+
+  function finishQuiz() {
+    stopTimer();
+    var ui = quizUi();
+    var total = quizState.list.length;
+    var correct = quizState.correct;
+    var pct = total ? Math.round((correct / total) * 100) : 0;
+
+    ui.stage.hidden = true;
+    ui.result.hidden = false;
+    el('result-score').textContent = String(correct);
+    el('result-total').textContent = '/ ' + total + '  (' + pct + '점)';
+
+    var sub = el('result-sub');
+    if (pct >= 80) {
+      sub.textContent = '합격선(60점)을 여유 있게 넘었습니다. 이 감각으로 전자문제집 CBT 실전 회차를 풀어 보세요.';
+    } else if (pct >= 60) {
+      sub.textContent = '합격선입니다. 틀린 영역만 오답 노트로 정리하면 안정권에 들어갑니다.';
+    } else {
+      sub.textContent = '아직 합격선(36/60) 아래입니다. 점수보다 “왜 틀렸는지”를 먼저 확인하고 오답 노트부터 다시 보세요.';
+    }
+
+    var bySubject = {};
+    quizState.list.forEach(function (q) {
+      if (!bySubject[q.subject]) bySubject[q.subject] = { total: 0, correct: 0 };
+      bySubject[q.subject].total += 1;
+    });
+    quizState.answers.forEach(function (a) {
+      if (a.ok && bySubject[a.subject]) bySubject[a.subject].correct += 1;
+    });
+
+    var breakdown = el('result-breakdown');
+    breakdown.innerHTML = '';
+    Object.keys(bySubject).forEach(function (key) {
+      var row = make('li', '');
+      row.textContent = SUBJECT_NAME[key] + '  ' + bySubject[key].correct + ' / ' + bySubject[key].total;
+      breakdown.appendChild(row);
+    });
+
+    var retry = el('result-retry-wrong');
+    if (retry) retry.disabled = quizState.answers.every(function (a) {
+      return a.ok;
+    });
+
+    renderWrongNote();
+    ui.result.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+
+  function backToSetup() {
+    stopTimer();
+    var ui = quizUi();
+    ui.stage.hidden = true;
+    ui.result.hidden = true;
+    ui.setup.hidden = false;
+  }
+
+  function bindChips(container, attr, onPick) {
+    if (!container) return;
+    container.addEventListener('click', function (e) {
+      var chip = e.target.closest ? e.target.closest('.chip') : null;
+      if (!chip || !container.contains(chip)) return;
+      Array.prototype.forEach.call(container.querySelectorAll('.chip'), function (c) {
+        c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+      });
+      onPick(chip.getAttribute(attr));
+    });
+  }
+
+  (function () {
+    var ui = quizUi();
+    if (!ui.setup) return;
+
+    bindChips(el('quiz-subject-filter'), 'data-subject', function (v) {
+      quizState.filter = v;
+      updateHint();
+    });
+
+    bindChips(el('quiz-count-filter'), 'data-count', function (v) {
+      quizState.count = v === 'all' ? 'all' : Number(v);
+      updateHint();
+    });
+
+    updateHint();
+
+    el('quiz-start').addEventListener('click', function () {
+      startQuiz();
+    });
+
+    ui.star.addEventListener('click', function () {
+      var q = quizState.list[quizState.index];
+      if (!q) return;
+      if (store.bookmarks[q.id]) delete store.bookmarks[q.id];
+      else store.bookmarks[q.id] = 1;
+      save();
+      syncStar();
+      renderWrongNote();
+    });
+
+    ui.scrap.addEventListener('click', function () {
+      var q = quizState.list[quizState.index];
+      if (!q) return;
+      scrapQuestion(q, ui.scrap);
+    });
+
+    el('quiz-quit').addEventListener('click', function () {
+      if (!window.confirm('퀴즈를 그만둘까요? 지금까지 푼 기록은 오답 노트에 남습니다.')) return;
+      backToSetup();
+      updateHint();
+    });
+
+    ui.next.addEventListener('click', nextQuestion);
+
+    el('result-new').addEventListener('click', function () {
+      backToSetup();
+    });
+
+    el('result-retry-wrong').addEventListener('click', function () {
+      var wrong = quizState.answers
+        .filter(function (a) {
+          return !a.ok;
+        })
+        .map(function (a) {
+          return byId(a.id);
+        })
+        .filter(function (q) {
+          return !!q;
+        });
+      if (!wrong.length) {
+        toast('이번 퀴즈에는 오답이 없습니다');
+        return;
+      }
+      startQuiz({ pool: wrong });
+    });
+  })();
+
+  /* ────────────────────────────── 오답 노트 ────────────────────────────── */
+  var wnState = { filter: 'wrong' };
+
+  function wrongEntries() {
+    return Object.keys(store.wrong)
+      .map(function (id) {
+        var q = byId(id);
+        return q ? { q: q, count: Number(store.wrong[id]) || 0 } : null;
+      })
+      .filter(function (e) {
+        return !!e;
+      })
+      .sort(function (a, b) {
+        return b.count - a.count;
+      });
+  }
+
+  function starEntries() {
+    return Object.keys(store.bookmarks)
+      .map(function (id) {
+        return byId(id);
+      })
+      .filter(function (q) {
+        return !!q;
+      });
+  }
+
+  function currentEntries() {
+    var out = [];
+    if (wnState.filter === 'wrong' || wnState.filter === 'all') out = out.concat(wrongEntries());
+    if (wnState.filter === 'star' || wnState.filter === 'all') {
+      starEntries().forEach(function (q) {
+        var exists = out.some(function (e) {
+          return e.q.id === q.id;
+        });
+        if (!exists) out.push({ q: q, count: Number(store.wrong[q.id]) || 0 });
+      });
+    }
+    return out;
+  }
+
+  function renderWrongNote() {
+    var list = el('wn-list');
+    if (!list) return;
+
+    var wrongs = wrongEntries();
+    var stars = starEntries();
+    el('wn-wrong-count').textContent = String(wrongs.length);
+    el('wn-star-count').textContent = String(stars.length);
+    el('wn-resolved-count').textContent = String(store.resolved || 0);
+
+    var retry = el('wn-retry');
+    if (retry) retry.disabled = wrongs.length === 0;
+
+    var entries = currentEntries();
+    list.innerHTML = '';
+
+    var empty = el('wn-empty');
+    if (!entries.length) {
+      list.hidden = true;
+      if (empty) empty.hidden = false;
+      return;
+    }
+    list.hidden = false;
+    if (empty) empty.hidden = true;
+
+    entries.forEach(function (entry) {
+      var q = entry.q;
+      var li = make('li', 'wn-item');
+
+      var head = make('div', 'wn-item-head');
+      head.appendChild(make('span', 'quiz-subject', SUBJECT_NAME[q.subject]));
+      if (entry.count > 0) head.appendChild(make('span', 'wn-badge is-wrong', entry.count + '회 틀림'));
+
+      var starBtn = make('button', 'star', '★');
+      starBtn.type = 'button';
+      var starred = !!store.bookmarks[q.id];
+      starBtn.setAttribute('aria-pressed', starred ? 'true' : 'false');
+      starBtn.setAttribute('aria-label', starred ? '북마크 해제' : '북마크');
+      starBtn.addEventListener('click', function () {
+        if (store.bookmarks[q.id]) delete store.bookmarks[q.id];
+        else store.bookmarks[q.id] = 1;
+        save();
+        renderWrongNote();
+        syncStar();
+      });
+      head.appendChild(starBtn);
+      li.appendChild(head);
+
+      li.appendChild(make('p', 'wn-q', q.q));
+
+      var details = make('details', 'wn-detail');
+      var summary = make('summary', '', '정답 · 해설 보기');
+      details.appendChild(summary);
+      var body = make('div', 'wn-detail-body');
+      body.appendChild(make('p', 'wn-ans', '정답 ' + MARKS[q.a] + ' ' + q.opts[q.a]));
+      var sol = make('p', '');
+      sol.innerHTML = q.sol;
+      body.appendChild(sol);
+      if (q.tip) body.appendChild(make('p', 'explain-tip', q.tip));
+      details.appendChild(body);
+      li.appendChild(details);
+
+      var actions = make('div', 'wn-item-actions');
+
+      if (store.wrong[q.id]) {
+        var solve = make('button', '', '해결 완료 (목록에서 빼기)');
+        solve.type = 'button';
+        solve.addEventListener('click', function () {
+          delete store.wrong[q.id];
+          store.resolved = (Number(store.resolved) || 0) + 1;
+          save();
+          renderWrongNote();
+        });
+        actions.appendChild(solve);
+      }
+
+      var again = make('button', '', '이 문제 다시 풀기');
+      again.type = 'button';
+      again.addEventListener('click', function () {
+        startQuiz({ pool: [q] });
+      });
+      actions.appendChild(again);
+
+      var scrapBtn = make('button', '', findScrap('quiz:' + q.id) ? '✓ 정리노트에 저장됨' : '＋ 내 노트로');
+      scrapBtn.type = 'button';
+      if (findScrap('quiz:' + q.id)) scrapBtn.classList.add('is-saved');
+      scrapBtn.addEventListener('click', function () {
+        scrapQuestion(q, scrapBtn);
+      });
+      actions.appendChild(scrapBtn);
+
+      li.appendChild(actions);
+      list.appendChild(li);
+    });
+  }
+
+  (function () {
+    var filter = el('wn-filter');
+    if (!filter) return;
+
+    bindChips(filter, 'data-filter', function (v) {
+      wnState.filter = v;
+      renderWrongNote();
+    });
+
+    el('wn-retry').addEventListener('click', function () {
+      var pool = wrongEntries().map(function (e) {
+        return e.q;
+      });
+      if (!pool.length) {
+        toast('다시 풀 오답이 없습니다');
+        return;
+      }
+      startQuiz({ pool: pool });
+    });
+
+    el('wn-clear').addEventListener('click', function () {
+      if (!window.confirm('오답 노트와 북마크를 모두 지울까요? 해결 완료 누적 수는 그대로 둡니다.')) return;
+      store.wrong = {};
+      store.bookmarks = {};
+      save();
+      renderWrongNote();
+      toast('오답 노트를 비웠습니다');
+    });
+  })();
+
+  /* ────────────────────────────── 정리노트 ────────────────────────────── */
+  var noteState = { filter: 'all', search: '', editingId: null };
+
+  function noteMatches(n) {
+    if (noteState.filter !== 'all' && n.subject !== noteState.filter) return false;
+    if (!noteState.search) return true;
+    var needle = noteState.search.toLowerCase();
+    var hay = [n.title, n.body, (n.tags || []).join(' '), NOTE_SUBJECT_NAME[n.subject] || '']
+      .join(' ')
+      .toLowerCase();
+    return hay.indexOf(needle) !== -1;
+  }
+
+  function fmtStamp(iso) {
+    if (!iso) return '';
+    var d = new Date(iso);
+    if (isNaN(d.getTime())) return '';
+    return d.getFullYear() + '.' + pad2(d.getMonth() + 1) + '.' + pad2(d.getDate());
+  }
+
+  function buildNoteItem(n) {
+    var li = make('li', 'note-item');
+
+    var head = make('div', 'note-item-head');
+    head.appendChild(make('span', 'note-item-subject', NOTE_SUBJECT_NAME[n.subject] || '기타'));
+    if (n.tags && n.tags.length) {
+      head.appendChild(
+        make(
+          'span',
+          'note-item-tags',
+          n.tags
+            .map(function (t) {
+              return '#' + t;
+            })
+            .join(' ')
+        )
+      );
+    }
+    li.appendChild(head);
+
+    li.appendChild(make('h3', 'note-item-title', n.title));
+    if (n.body) li.appendChild(make('p', 'note-item-body', n.body));
+
+    var foot = make('div', 'note-item-foot');
+    var src = make('span', 'note-item-source');
+    var stamp = fmtStamp(n.updatedAt || n.createdAt);
+    if (n.sourceHash) {
+      var link = make('a', '', n.sourceLabel || '원문 보기');
+      link.href = n.sourceHash;
+      src.appendChild(link);
+      if (stamp) src.appendChild(document.createTextNode(' · ' + stamp));
+    } else {
+      src.textContent = (n.sourceLabel || '직접 작성') + (stamp ? ' · ' + stamp : '');
+    }
+    foot.appendChild(src);
+
+    var acts = make('div', 'note-item-actions');
+    var edit = make('button', '', '수정');
+    edit.type = 'button';
+    edit.addEventListener('click', function () {
+      startNoteEdit(n);
+    });
+    acts.appendChild(edit);
+
+    var del = make('button', '', '삭제');
+    del.type = 'button';
+    del.addEventListener('click', function () {
+      if (!window.confirm('이 노트를 지울까요?\n\n' + n.title)) return;
+      store.notes = store.notes.filter(function (x) {
+        return x.id !== n.id;
+      });
+      if (noteState.editingId === n.id) resetNoteForm();
+      save();
+      renderNotes();
+      toast('노트를 지웠습니다');
+    });
+    acts.appendChild(del);
+
+    foot.appendChild(acts);
+    li.appendChild(foot);
+    return li;
+  }
+
+  function renderNotes() {
+    var list = el('note-list');
+    if (!list) return;
+
+    var total = store.notes.length;
+    el('note-total').textContent = String(total);
+    list.innerHTML = '';
+
+    var rows = store.notes
+      .filter(noteMatches)
+      .sort(function (a, b) {
+        return new Date(b.updatedAt || b.createdAt) - new Date(a.updatedAt || a.createdAt);
+      });
+
+    var count = el('note-count');
+    if (count) {
+      count.textContent =
+        noteState.filter === 'all' && !noteState.search ? total + '개' : rows.length + ' / ' + total + '개';
+    }
+
+    var empty = el('note-empty');
+    list.hidden = rows.length === 0;
+    if (empty) empty.hidden = rows.length > 0;
+
+    rows.forEach(function (n) {
+      list.appendChild(buildNoteItem(n));
+    });
+
+    syncQuizScrap();
+  }
+
+  function resetNoteForm() {
+    var form = el('note-form');
+    if (!form) return;
+    noteState.editingId = null;
+    form.reset();
+    el('note-subject').value = 'engine';
+    el('note-form-title').textContent = '새 노트';
+    el('note-form-mode').textContent = '직접 쓰기';
+    el('note-cancel').hidden = true;
+    var msg = el('note-msg');
+    msg.textContent = '';
+    msg.classList.remove('is-ok');
+  }
+
+  function startNoteEdit(n) {
+    noteState.editingId = n.id;
+    el('note-title').value = n.title || '';
+    el('note-subject').value = n.subject || 'etc';
+    el('note-tags').value = (n.tags || []).join(', ');
+    el('note-body').value = n.body || '';
+    el('note-form-title').textContent = '노트 수정';
+    el('note-form-mode').textContent = n.sourceLabel || '직접 작성';
+    el('note-cancel').hidden = false;
+    var msg = el('note-msg');
+    msg.textContent = '';
+    msg.classList.remove('is-ok');
+    document.getElementById('notes').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    el('note-title').focus();
+  }
+
+  function parseTags(raw) {
+    return String(raw || '')
+      .split(',')
+      .map(function (t) {
+        return t.trim().replace(/^#/, '');
+      })
+      .filter(function (t) {
+        return !!t;
+      })
+      .slice(0, 6);
+  }
+
+  (function () {
+    var form = el('note-form');
+    if (!form) return;
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var title = el('note-title').value.trim();
+      var body = el('note-body').value.trim();
+      var subject = el('note-subject').value;
+      var tags = parseTags(el('note-tags').value);
+      var msg = el('note-msg');
+
+      if (!title && !body) {
+        msg.textContent = '제목이나 본문을 한 줄이라도 적어 주세요.';
+        msg.classList.remove('is-ok');
+        return;
+      }
+
+      var stamp = new Date().toISOString();
+
+      if (noteState.editingId) {
+        var target = null;
+        store.notes.forEach(function (n) {
+          if (n.id === noteState.editingId) target = n;
+        });
+        if (target) {
+          target.title = title || body.slice(0, 40);
+          target.body = body;
+          target.subject = subject;
+          target.tags = tags;
+          target.updatedAt = stamp;
+        }
+        msg.textContent = '노트를 고쳤습니다.';
+      } else {
+        store.notes.push({
+          id: newNoteId(),
+          title: title || body.slice(0, 40),
+          body: body,
+          subject: subject,
+          tags: tags,
+          createdAt: stamp,
+          updatedAt: stamp,
+          sourceLabel: '직접 작성',
+          sourceHash: '',
+          scrapKey: ''
+        });
+        msg.textContent = '노트를 저장했습니다.';
+      }
+
+      msg.classList.add('is-ok');
+      save();
+      resetNoteForm();
+      renderNotes();
+      toast('정리노트에 저장했습니다');
+    });
+
+    el('note-cancel').addEventListener('click', resetNoteForm);
+
+    bindChips(el('note-filter'), 'data-note-subject', function (v) {
+      noteState.filter = v;
+      renderNotes();
+    });
+
+    var search = el('note-search');
+    search.addEventListener('input', function () {
+      noteState.search = search.value.trim();
+      renderNotes();
+    });
+
+    el('note-export').addEventListener('click', function () {
+      var payload = {
+        app: 'auto-study',
+        title: '자동차정비기능사 필기 공부방',
+        version: 1,
+        exportedAt: new Date().toISOString(),
+        notes: store.notes,
+        memo: store.memo,
+        wrong: store.wrong,
+        bookmarks: store.bookmarks,
+        resolved: store.resolved
+      };
+      var blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url;
+      a.download = 'auto-study-notes-' + new Date().toISOString().slice(0, 10) + '.json';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      window.setTimeout(function () {
+        URL.revokeObjectURL(url);
+      }, 1000);
+      toast('JSON 파일로 내보냈습니다');
+    });
+
+    el('note-import').addEventListener('change', function (e) {
+      var file = e.target.files && e.target.files[0];
+      if (!file) return;
+      var reader = new FileReader();
+      reader.onload = function () {
+        try {
+          var data = JSON.parse(String(reader.result));
+          var incoming = Array.isArray(data) ? data : data && Array.isArray(data.notes) ? data.notes : null;
+          if (!incoming) throw new Error('notes 배열이 없습니다');
+
+          var added = 0;
+          incoming.forEach(function (n) {
+            if (!n || !n.title) return;
+            var exists = store.notes.some(function (x) {
+              return x.id === n.id || (n.scrapKey && x.scrapKey === n.scrapKey);
+            });
+            if (exists) return;
+            store.notes.push({
+              id: n.id || newNoteId(),
+              title: String(n.title).slice(0, 120),
+              body: String(n.body || ''),
+              subject: NOTE_SUBJECT_NAME[n.subject] ? n.subject : 'etc',
+              tags: Array.isArray(n.tags) ? n.tags.slice(0, 6) : [],
+              createdAt: n.createdAt || new Date().toISOString(),
+              updatedAt: n.updatedAt || n.createdAt || new Date().toISOString(),
+              sourceLabel: n.sourceLabel || '가져온 노트',
+              sourceHash: n.sourceHash || '',
+              scrapKey: n.scrapKey || ''
+            });
+            added += 1;
+          });
+
+          if (data && data.memo && typeof data.memo === 'object') {
+            Object.keys(data.memo).forEach(function (k) {
+              store.memo[k] = 1;
+            });
+          }
+
+          save();
+          renderNotes();
+          renderMemo();
+          toast(added ? added + '개 노트를 가져왔습니다' : '새로 가져올 노트가 없습니다');
+        } catch (err) {
+          toast('JSON 파일을 읽지 못했습니다');
+        }
+      };
+      reader.readAsText(file);
+      e.target.value = '';
+    });
+  })();
+
+  /* ────────────────────────────── 스크랩 ────────────────────────────── */
+  function addScrap(payload, btn) {
+    if (findScrap(payload.scrapKey)) {
+      toast('이미 정리노트에 있습니다');
+      return;
+    }
+    var stamp = new Date().toISOString();
+    store.notes.push({
+      id: newNoteId(),
+      title: payload.title,
+      body: payload.body,
+      subject: payload.subject,
+      tags: payload.tags,
+      createdAt: stamp,
+      updatedAt: stamp,
+      sourceLabel: payload.sourceLabel,
+      sourceHash: payload.sourceHash,
+      scrapKey: payload.scrapKey
+    });
+    save();
+    renderNotes();
+    toast('정리노트에 담았습니다');
+    if (btn) {
+      btn.textContent = '✓ 정리노트에 저장됨';
+      btn.classList.add('is-saved');
+    }
+  }
+
+  function scrapMemo(m, btn) {
+    addScrap(
+      {
+        title: m.title,
+        body: plain(m.expr) + (m.desc ? '\n\n' + m.desc : ''),
+        subject: m.subject,
+        tags: ['암기표', m.badge],
+        sourceLabel: '02 암기표',
+        sourceHash: '#memo',
+        scrapKey: 'memo:' + m.id
+      },
+      btn
+    );
+  }
+
+  function scrapQuestion(q, btn) {
+    addScrap(
+      {
+        title: q.q.length > 40 ? q.q.slice(0, 40) + '…' : q.q,
+        body:
+          q.q +
+          '\n\n정답: ' +
+          MARKS[q.a] +
+          ' ' +
+          q.opts[q.a] +
+          '\n해설: ' +
+          plain(q.sol) +
+          (q.tip ? '\n\nTIP: ' + q.tip : ''),
+        subject: q.subject,
+        tags: ['기출퀴즈'],
+        sourceLabel: '03 랜덤 기출 퀴즈',
+        sourceHash: '#quiz',
+        scrapKey: 'quiz:' + q.id
+      },
+      btn
+    );
+  }
+
+  /* ────────────────────────────── 시작 ────────────────────────────── */
+  renderMemo();
+  renderWrongNote();
+  renderNotes();
+})();
+  </script>
+</body>
+</html>
