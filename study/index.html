@@ -3732,7 +3732,7 @@
                 </p>
                 <p class="starter-order-body">
                   옴의 법칙 하나에서 시작해 직렬·병렬, 키르히호프로 갑니다. 제어공학이 한 과목에 붙어 있어서, 회로이론만
-                  잡으면 그 절반은 따라옵니다. 공식을 외우지 말고 계산기 SOLVE로 넘기세요.
+                  잡으면 그 절반은 따라옵니다. 공식을 외우지 말고 계산기 Solver로 넘기세요.
                 </p>
                 <p class="starter-order-goal">
                   목표 <strong>기본 계산 문제만</strong> — 손계산으로 버티려 하면 여기서 시간이 다 갑니다.
@@ -3785,7 +3785,7 @@
                 <div class="starter-row"><dt>나누면</dt><dd>지수끼리 빼기 · 10³ ÷ 10⁻⁶ = 10⁹</dd></div>
                 <div class="starter-row"><dt>예</dt><dd>3kW = 3,000W · 250mA = 0.25A</dd></div>
               </dl>
-              <p class="starter-formula">계산기 ENG 키가 0의 개수를 대신 세어 줍니다.</p>
+              <p class="starter-formula">계산기 FORMAT → ENG Notation이 0의 개수를 대신 세어 줍니다.</p>
             </article>
 
             <article class="starter-card">
@@ -3826,11 +3826,11 @@
         <div class="starter-block">
           <div class="starter-block-head">
             <h3>공학용 계산기 치트키</h3>
-            <p>카시오 fx-570EX · 991EX 기준. 손계산으로 버티는 게 더 위험합니다</p>
+            <p>카시오 <strong>fx-991CW</strong> 기준. 손계산으로 버티는 게 더 위험합니다</p>
           </div>
 
           <div class="starter-table-wrap">
-            <table class="starter-table" aria-label="공학용 계산기 필수 기능과 버튼 순서">
+            <table class="starter-table" aria-label="공학용 계산기 fx-991CW 필수 기능과 버튼 순서">
               <thead>
                 <tr>
                   <th scope="col">기능</th>
@@ -3841,59 +3841,80 @@
               <tbody>
                 <tr>
                   <th scope="row">초기화</th>
-                  <td class="starter-keys">SHIFT → 9(RESET) → 3(Initialize All) → = → AC</td>
-                  <td>설정이 꼬였거나 남의 계산기를 쓸 때</td>
+                  <td class="starter-keys">SETTINGS → Reset → Initialize All → Yes</td>
+                  <td>시험장에서는 초기화한 상태로 들어가야 합니다. 설정과 메모가 한 번에 지워집니다</td>
                 </tr>
                 <tr>
                   <th scope="row">각도 단위</th>
-                  <td class="starter-keys">SHIFT → MENU(SETUP) → 2(Angle Unit) → 1(Degree)</td>
+                  <td class="starter-keys">SETTINGS → Calc Settings → Angle Unit → Degree</td>
                   <td>화면 위에 <strong>D</strong>가 떠 있어야 합니다. R·G면 sin·cos 값이 다르게 나옵니다</td>
                 </tr>
                 <tr>
                   <th scope="row">복소수 모드</th>
-                  <td class="starter-keys">MENU → 2(Complex)</td>
-                  <td>화면 위에 i나 ∠ 표시가 뜨면 진입 성공</td>
+                  <td class="starter-keys">HOME → Complex</td>
+                  <td>화면 위에 <strong>i</strong>(또는 ∠)가 뜨면 진입 성공. Calculate 앱에서는 i 입력 자체가 안 됩니다</td>
                 </tr>
                 <tr>
                   <th scope="row">허수 입력</th>
-                  <td class="starter-keys">j 대신 i · 3 + j4 → 3 + 4 i (i는 숫자 뒤에)</td>
-                  <td>회로·전력 계산은 대부분 복소수입니다</td>
+                  <td class="starter-keys">3 + 4 입력 → SHIFT + 9(i)</td>
+                  <td>계산기에 j는 없습니다. i는 반드시 숫자 뒤에 붙여 <strong>3 + 4i</strong></td>
                 </tr>
                 <tr>
-                  <th scope="row">극좌표로 보기</th>
-                  <td class="starter-keys">OPTN → ▼ → 1(r∠θ)</td>
-                  <td>3 + j4를 5∠53.1°로. 계속 쓰려면 SHIFT → MENU → ▼ → 2</td>
+                  <th scope="row">극좌표 입력</th>
+                  <td class="starter-keys">5 → CATALOG → Complex → ∠ → 30</td>
+                  <td>∠는 키패드에 따로 없습니다. 책 모양 CATALOG 키 안에 있습니다</td>
                 </tr>
                 <tr>
-                  <th scope="row">직교좌표로 되돌리기</th>
-                  <td class="starter-keys">OPTN → ▼ → 2(a + bi)</td>
-                  <td>더하기·빼기는 a + jb 쪽이 편합니다</td>
+                  <th scope="row">결과를 극좌표로</th>
+                  <td class="starter-keys">답이 나온 뒤 → FORMAT → Polar Coord</td>
+                  <td>3 + 4i를 5∠53.13°로. 계속 그렇게 보려면 SETTINGS → Calc Settings → Complex Result → r∠θ</td>
                 </tr>
                 <tr>
-                  <th scope="row">방정식 한 번에</th>
-                  <td class="starter-keys">식 입력 → SHIFT → CALC(SOLVE) → 초기값 = → =</td>
-                  <td>V = IR에서 R 구하기. 등호는 ALPHA → CALC</td>
+                  <th scope="row">결과를 직교좌표로</th>
+                  <td class="starter-keys">답이 나온 뒤 → FORMAT → Rectangular Coord</td>
+                  <td>더하기·빼기는 a + bi 쪽이 편합니다</td>
                 </tr>
                 <tr>
-                  <th scope="row">공학 단위</th>
-                  <td class="starter-keys">ENG</td>
-                  <td>0.00025 → 250×10⁻⁶. 0의 개수를 손으로 세지 마세요</td>
+                  <th scope="row">방정식·미지수 풀기</th>
+                  <td class="starter-keys">HOME → Equation → Solver → 식 입력 → EXE → Solve Target에서 x 선택 → 초기값 → Execute에서 EXE</td>
+                  <td>등호는 <strong>SHIFT + (</strong>. 아래 L-R이 0에 가까우면 답이 맞습니다</td>
+                </tr>
+                <tr>
+                  <th scope="row">공학 표기</th>
+                  <td class="starter-keys">FORMAT → ENG Notation</td>
+                  <td>0.00025 → 250×10⁻⁶. k·M·μ 기호로 보려면 SETTINGS → Calc Settings → Engineer Symbol → On</td>
                 </tr>
                 <tr>
                   <th scope="row">소수 자릿수</th>
-                  <td class="starter-keys">SHIFT → MENU → 3(Number Format) → 1(Fix) → 2</td>
+                  <td class="starter-keys">SETTINGS → Calc Settings → Number Format → Fix → 2</td>
                   <td>답을 소수 둘째 자리로 고정</td>
                 </tr>
                 <tr>
                   <th scope="row">분수 ↔ 소수</th>
-                  <td class="starter-keys">S⇔D</td>
-                  <td>3/4 → 0.75. 답이 분수로 나와 당황할 때</td>
+                  <td class="starter-keys">FORMAT → Decimal (되돌릴 때 Standard)</td>
+                  <td>3/4 → 0.75. 답이 분수로 나와 당황할 때. 구형 S⇔D 자리입니다</td>
+                </tr>
+                <tr>
+                  <th scope="row">분수·루트·거듭제곱</th>
+                  <td class="starter-keys">분수 □/□ · 루트 √ · 제곱 □² · 거듭제곱 □^□ · 역수 SHIFT + □^□</td>
+                  <td>문제에 적힌 모양 그대로 입력하면 됩니다. 손계산으로 바꾸지 마세요</td>
+                </tr>
+                <tr>
+                  <th scope="row">절댓값·편각·켤레</th>
+                  <td class="starter-keys">CATALOG → Numeric Calc → Absolute Value · CATALOG → Complex → Argument / Conjugate</td>
+                  <td>|Z|와 θ, 공액복소수를 한 번에. 복소수 답 검산에 씁니다</td>
+                </tr>
+                <tr>
+                  <th scope="row">상수·변수</th>
+                  <td class="starter-keys">π는 SHIFT + 7 · e는 SHIFT + 8 · x는 SHIFT + 0 · 저장은 VARIABLE</td>
+                  <td>반복되는 값은 VARIABLE에 넣어 두고 꺼내 쓰세요</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p class="starter-note">
-            991EX는 같은 MENU 번호를 씁니다. 구형 ES PLUS는 MENU 대신 MODE, SHIFT MENU 대신 SHIFT MODE를 누르세요.
+            fx-991CW(570CW 포함)는 시험 허용 기종입니다. CW에는 ALPHA·MENU·S⇔D 키가 없어서 CATALOG·FORMAT·SETTINGS가
+            그 자리를 대신합니다. 예전 570EX·991EX를 쓰는 사람은 MENU → 번호로 모드를 고르고 S⇔D로 분수·소수를 바꾸면 됩니다.
             버튼 위치가 헷갈리면 계산기 뒷면 설명서 1~2장만 봐도 충분합니다.
           </p>
         </div>
@@ -3972,8 +3993,8 @@
                   <span class="starter-day">2일차</span>
                   <input type="checkbox" data-starter-key="day-2" />
                   <span class="starter-check-text">
-                    <strong>계산기 복소수 모드 켜기 — MENU → 2</strong>
-                    3 + j4를 3 + 4i로 입력해 3+4i가 나오면 성공. 오늘은 이것만 해도 됩니다.
+                    <strong>계산기 복소수 모드 켜기 — HOME → Complex</strong>
+                    3 + j4를 3 + 4i(i는 SHIFT + 9)로 입력해 3+4i가 나오면 성공. 오늘은 이것만 해도 됩니다.
                   </span>
                 </label>
               </li>
@@ -4349,7 +4370,7 @@
             style="text-decoration: underline; text-underline-offset: 3px"
             >초보자용 공학용 계산기 사용법(핵심 예제 10가지) ↗</a
           >
-          를 20분만 먼저 보세요. 복소수(CMPLX)·각도(DEG) 설정만 익혀도 회로이론 계산 속도가 달라집니다.
+          를 20분만 먼저 보세요. 복소수(Complex)·각도(Degree) 설정만 익혀도 회로이론 계산 속도가 달라집니다.
         </div>
       </div>
     </section>
