@@ -1658,6 +1658,364 @@
       gap: 16px;
     }
 
+    /* ---- 내 수준: 합격 준비도 대시보드 ---- */
+    .level-section {
+      background: var(--bg-subtle);
+      padding: 64px 0 72px;
+    }
+
+    .level-head {
+      align-items: flex-start;
+      margin-bottom: 28px;
+    }
+
+    .level-stamp {
+      align-self: center;
+      flex: 0 0 auto;
+      padding: 7px 12px 6px;
+      border: 2px solid var(--accent);
+      color: var(--accent);
+      background: #ffffff;
+      font-size: 12.5px;
+      font-weight: 800;
+      letter-spacing: 0.09em;
+      transform: rotate(-3.5deg);
+      white-space: nowrap;
+    }
+
+    .level-stamp[data-state='empty'] {
+      border-color: var(--ink-muted);
+      color: var(--ink-muted);
+    }
+
+    .level-body {
+      display: grid;
+      grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+      border: 1px solid var(--line);
+      background: var(--bg);
+    }
+
+    .level-gauge {
+      min-width: 0;
+      padding: 26px 26px 22px;
+      border-right: 1px solid var(--line);
+    }
+
+    .level-gauge-label {
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+    }
+
+    .level-gauge-value {
+      display: flex;
+      align-items: baseline;
+      gap: 4px;
+      margin-top: 4px;
+      font-size: clamp(3.2rem, 7vw, 4.4rem);
+      font-weight: 800;
+      line-height: 1;
+      letter-spacing: -0.05em;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .level-gauge-value small {
+      font-size: 0.36em;
+      font-weight: 700;
+      letter-spacing: 0;
+      color: var(--ink-muted);
+    }
+
+    .level-track {
+      position: relative;
+      height: 14px;
+      margin-top: 24px;
+      background: #ececee;
+    }
+
+    .level-track-fill {
+      position: absolute;
+      inset: 0 auto 0 0;
+      width: 0%;
+      background: var(--ink);
+      transition: width 0.5s cubic-bezier(0.22, 0.61, 0.36, 1);
+    }
+
+    .level-mark {
+      position: absolute;
+      top: -6px;
+      bottom: -6px;
+      border-left: 1px dashed rgba(17, 17, 17, 0.5);
+    }
+
+    .level-mark.is-fail {
+      border-left-style: dotted;
+      border-left-color: var(--ink-muted);
+    }
+
+    .level-mark > span {
+      position: absolute;
+      top: calc(100% + 5px);
+      left: 0;
+      transform: translateX(-50%);
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+
+    .level-mark.is-pass > span {
+      color: var(--ink);
+    }
+
+    .level-here {
+      position: absolute;
+      top: -9px;
+      bottom: -9px;
+      width: 2px;
+      background: var(--accent);
+      transition: left 0.5s cubic-bezier(0.22, 0.61, 0.36, 1);
+    }
+
+    .level-track-desc {
+      margin-top: 30px;
+      font-size: 12.5px;
+      line-height: 1.6;
+      color: var(--ink-secondary);
+      word-break: keep-all;
+    }
+
+    .level-parts {
+      list-style: none;
+      margin-top: 14px;
+      border-top: 1px solid var(--line);
+    }
+
+    .level-part {
+      padding: 10px 0 9px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .level-part-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .level-part-name {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .level-part-val {
+      flex: 0 0 auto;
+      font-size: 13px;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .level-part-meter {
+      position: relative;
+      height: 3px;
+      margin-top: 6px;
+      background: #ececee;
+    }
+
+    .level-part-meter span {
+      position: absolute;
+      inset: 0 auto 0 0;
+      background: var(--ink);
+      transition: width 0.5s cubic-bezier(0.22, 0.61, 0.36, 1);
+    }
+
+    .level-part-meta {
+      margin-top: 5px;
+      font-size: 11px;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+      word-break: keep-all;
+    }
+
+    .level-note {
+      margin-top: 12px;
+      font-size: 11px;
+      color: var(--ink-muted);
+      word-break: keep-all;
+    }
+
+    .level-subjects {
+      min-width: 0;
+      padding: 26px 26px 20px;
+    }
+
+    .level-subjects-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 4px 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    .level-subjects-title {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+
+    .level-subjects-legend {
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+
+    .level-bars {
+      list-style: none;
+    }
+
+    .level-bar {
+      padding: 14px 0 12px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .level-bar:last-child {
+      border-bottom: 0;
+      padding-bottom: 4px;
+    }
+
+    .level-bar-top {
+      display: flex;
+      align-items: baseline;
+      gap: 7px;
+    }
+
+    .level-bar-name {
+      font-size: 13.5px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      word-break: keep-all;
+    }
+
+    .level-bar-tag {
+      flex: 0 0 auto;
+      padding: 0 5px 1px;
+      border: 1px solid var(--line);
+      background: var(--bg-subtle);
+      color: var(--ink-muted);
+      font-size: 10px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .level-bar-value {
+      margin-left: auto;
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .level-bar-value small {
+      margin-left: 1px;
+      font-size: 0.62em;
+      font-weight: 700;
+      color: var(--ink-muted);
+    }
+
+    .level-bar-value.is-pass,
+    .level-bar-value.is-pass small {
+      color: var(--accent);
+    }
+
+    .level-bar-track {
+      position: relative;
+      height: 9px;
+      margin-top: 8px;
+      background: #ececee;
+    }
+
+    .level-bar-fill {
+      position: absolute;
+      inset: 0 auto 0 0;
+      background: var(--ink);
+      transition: width 0.5s cubic-bezier(0.22, 0.61, 0.36, 1);
+    }
+
+    .level-bar-fill.is-pass {
+      background: var(--accent);
+    }
+
+    .level-bar-mark {
+      position: absolute;
+      top: -4px;
+      bottom: -4px;
+      border-left: 1px dashed rgba(17, 17, 17, 0.45);
+    }
+
+    .level-bar-mark.is-fail {
+      border-left-style: dotted;
+      border-left-color: var(--ink-muted);
+    }
+
+    .level-bar-meta {
+      margin-top: 7px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+      word-break: keep-all;
+    }
+
+    .level-weak {
+      margin-top: 12px;
+      padding-top: 11px;
+      border-top: 1px dashed var(--line);
+      font-size: 12px;
+      color: var(--ink-secondary);
+      word-break: keep-all;
+    }
+
+    @media (max-width: 820px) {
+      .level-section {
+        padding: 52px 0 56px;
+      }
+
+      .level-body {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .level-gauge {
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .level-stamp {
+        padding: 6px 10px 5px;
+        font-size: 11.5px;
+      }
+
+      .level-gauge {
+        padding: 20px 18px 18px;
+      }
+
+      .level-subjects {
+        padding: 20px 18px 16px;
+      }
+
+      .level-bar-name {
+        font-size: 13px;
+      }
+    }
+
     /* Study tools — 공통 버튼 · 칩 */
     [hidden] {
       display: none !important;
@@ -3560,6 +3918,58 @@
           <div>
             <div class="metric-value">60<small>점</small></div>
             <div class="metric-label">평균 60점 이상 + 과목별 40점 이상(과락 주의)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 내 수준: 합격 준비도 -->
+    <section id="level" class="section level-section" aria-labelledby="level-heading">
+      <div class="container">
+        <div class="section-header level-head">
+          <div>
+            <span class="section-index">MY LEVEL / 합격 준비도</span>
+            <h2 id="level-heading" class="section-title">내 수준은 지금 어디쯤</h2>
+            <p class="section-sub">
+              기출 퀴즈 정답률, 암기표 '외웠음', 실기 단답 '알아요', 진도·입문 체크를 합쳐 지금 내 위치를 계산합니다.
+              아래에서 문제를 풀거나 체크를 누르면 이 그래프가 바로 따라 올라갑니다.
+            </p>
+          </div>
+          <p class="level-stamp" id="level-stamp" data-state="empty">기록 없음</p>
+        </div>
+
+        <div class="level-body">
+          <div class="level-gauge">
+            <p class="level-gauge-label">전체 합격 준비도</p>
+            <p class="level-gauge-value" aria-live="polite"><span id="level-total">0</span><small>%</small></p>
+            <div
+              class="level-track"
+              id="level-track"
+              role="img"
+              aria-label="전체 합격 준비도 0%, 합격 평균 60%·과락 40% 기준"
+            >
+              <span class="level-track-fill" id="level-track-fill"></span>
+              <span class="level-here" id="level-here"></span>
+              <span class="level-mark is-fail" style="left: 40%" aria-hidden="true"><span>과락 40</span></span>
+              <span class="level-mark is-pass" style="left: 60%" aria-hidden="true"><span>합격 60</span></span>
+            </div>
+            <p class="level-track-desc" id="level-track-desc">
+              아직 기록이 없습니다. 기출 퀴즈 5문항이나 암기표 체크 한 번이면 첫 %가 찍힙니다.
+            </p>
+            <ul class="level-parts" id="level-parts"></ul>
+            <p class="level-note">
+              반영 비율 — 퀴즈 40% · 암기표 20% · 실기 단답 20% · 진도 15% · 입문 5%. 퀴즈는 맞힌 비율에
+              과목별 출제 범위를 얼마나 풀었는지를 함께 곱해 봅니다.
+            </p>
+          </div>
+
+          <div class="level-subjects">
+            <div class="level-subjects-head">
+              <p class="level-subjects-title">과목별 수준</p>
+              <p class="level-subjects-legend">점선 = 합격 60% 기준 · 퀴즈를 안 푼 과목은 '미응시'</p>
+            </div>
+            <ul class="level-bars" id="level-bars"></ul>
+            <p class="level-weak" id="level-weak" hidden></p>
           </div>
         </div>
       </div>
@@ -6493,7 +6903,7 @@
       }
 
       /* ---------- 저장소 ---------- */
-      var store = { wrong: {}, bookmarks: {}, memo: {}, practical: {}, notes: [], resolved: 0 };
+      var store = { wrong: {}, bookmarks: {}, memo: {}, practical: {}, notes: [], resolved: 0, stats: {} };
 
       try {
         var saved = JSON.parse(localStorage.getItem(STORE_KEY) || 'null');
@@ -6504,6 +6914,7 @@
           store.practical = saved.practical && typeof saved.practical === 'object' ? saved.practical : {};
           store.notes = Array.isArray(saved.notes) ? saved.notes : [];
           store.resolved = typeof saved.resolved === 'number' ? saved.resolved : 0;
+          store.stats = saved.stats && typeof saved.stats === 'object' ? saved.stats : {};
         }
       } catch (err) {
         /* 저장소를 쓸 수 없는 브라우저에서는 화면 상태만 유지 */
@@ -6720,6 +7131,12 @@
           save();
         }
         quiz.answers.push({ id: q.id, subject: q.subject, ok: ok });
+
+        var stat = store.stats[q.subject] || { c: 0, t: 0 };
+        stat.t = (Number(stat.t) || 0) + 1;
+        if (ok) stat.c = (Number(stat.c) || 0) + 1;
+        store.stats[q.subject] = stat;
+        save();
 
         var buttons = ui.options.querySelectorAll('.opt');
         Array.prototype.forEach.call(buttons, function (btn, idx) {
@@ -8249,6 +8666,415 @@
 
         renderNotes();
       }
+
+      /* ==========================================================
+         내 수준: 합격 준비도 대시보드
+         --------------------------------------------------------
+         퀴즈 정답률·암기표 '외웠음'·실기 '알아요'·진도/입문 체크를 모아
+         전체 준비도와 과목별 막대를 그린다. 다른 도구를 손댈 때마다
+         document 단계에서 다시 계산한다.
+         ========================================================== */
+      (function () {
+        var root = document.getElementById('level');
+        if (!root) return;
+
+        var el = {
+          total: document.getElementById('level-total'),
+          track: document.getElementById('level-track'),
+          fill: document.getElementById('level-track-fill'),
+          here: document.getElementById('level-here'),
+          desc: document.getElementById('level-track-desc'),
+          stamp: document.getElementById('level-stamp'),
+          parts: document.getElementById('level-parts'),
+          bars: document.getElementById('level-bars'),
+          weak: document.getElementById('level-weak')
+        };
+
+        var PASS = 60;
+        var FAIL = 40;
+
+        /* 진도 체크리스트의 그룹 이름 → 과목 키 */
+        var GROUP_KEY = {
+          '전기자기학': 'mag',
+          '전력공학': 'power',
+          '전기기기': 'machine',
+          '회로이론': 'circuit',
+          '전기설비기술기준': 'kec'
+        };
+
+        var W = { quiz: 0.4, memo: 0.2, prac: 0.2, prog: 0.15, starter: 0.05 };
+
+        function ratio(done, all) {
+          return all > 0 ? done / all : 0;
+        }
+
+        function toPct(v) {
+          return Math.round(v * 100);
+        }
+
+        function num(v) {
+          var n = Number(v);
+          return isFinite(n) && n > 0 ? n : 0;
+        }
+
+        function countBoxes(list) {
+          var done = 0;
+          Array.prototype.forEach.call(list, function (box) {
+            if (box.checked) done += 1;
+          });
+          return { done: done, all: list.length };
+        }
+
+        function readProgress() {
+          var all = { done: 0, all: 0 };
+          var bySubject = {};
+          var groups = document.querySelectorAll('#progress .check-group');
+          Array.prototype.forEach.call(groups, function (group) {
+            var stat = countBoxes(group.querySelectorAll('input[type="checkbox"]'));
+            all.done += stat.done;
+            all.all += stat.all;
+            var key = GROUP_KEY[group.getAttribute('data-subject')];
+            if (key) bySubject[key] = stat;
+          });
+          return { all: all, bySubject: bySubject };
+        }
+
+        function collect() {
+          var progress = readProgress();
+          var starter = countBoxes(document.querySelectorAll('#starter input[data-starter-key]'));
+          var quizAll = { c: 0, t: 0 };
+          var memoAll = { done: 0, all: 0 };
+          var subjects = [];
+
+          SUBJECTS.forEach(function (s) {
+            var rec = store.stats && store.stats[s.key] ? store.stats[s.key] : null;
+            var quiz = { c: rec ? num(rec.c) : 0, t: rec ? num(rec.t) : 0 };
+            if (quiz.c > quiz.t) quiz.c = quiz.t;
+
+            var memoPool = MEMO.filter(function (m) {
+              return m.subject === s.key;
+            });
+            var memo = {
+              done: memoPool.filter(function (m) {
+                return !!store.memo[m.id];
+              }).length,
+              all: memoPool.length
+            };
+
+            var prog = progress.bySubject[s.key] || { done: 0, all: 0 };
+
+            /* 퀴즈는 '맞힌 비율'에 '출제 범위를 얼마나 풀었는지'를 곱해서 본다.
+               한두 문항만 찍어 맞혀도 100%가 되지 않도록. */
+            var bank = QUESTIONS.filter(function (q) {
+              return q.subject === s.key;
+            }).length;
+            var cover = Math.min(1, ratio(quiz.t, bank));
+
+            quizAll.c += quiz.c;
+            quizAll.t += quiz.t;
+            memoAll.done += memo.done;
+            memoAll.all += memo.all;
+
+            subjects.push({
+              name: s.name,
+              quiz: quiz,
+              bank: bank,
+              cover: cover,
+              memo: memo,
+              prog: prog,
+              level: toPct(
+                0.5 * ratio(quiz.c, quiz.t) * cover +
+                  0.3 * ratio(memo.done, memo.all) +
+                  0.2 * ratio(prog.done, prog.all)
+              )
+            });
+          });
+
+          var prac = {
+            done: PRACTICAL.filter(function (q) {
+              return store.practical[q.id] === 'know';
+            }).length,
+            all: PRACTICAL.length
+          };
+
+          var quizEff = ratio(quizAll.c, quizAll.t) * Math.min(1, ratio(quizAll.t, QUESTIONS.length));
+
+          var total =
+            W.quiz * quizEff +
+            W.memo * ratio(memoAll.done, memoAll.all) +
+            W.prac * ratio(prac.done, prac.all) +
+            W.prog * ratio(progress.all.done, progress.all.all) +
+            W.starter * ratio(starter.done, starter.all);
+
+          return {
+            subjects: subjects,
+            quiz: quizAll,
+            quizEff: quizEff,
+            memo: memoAll,
+            prac: prac,
+            prog: progress.all,
+            starter: starter,
+            total: Math.min(100, toPct(total)),
+            empty:
+              quizAll.t === 0 &&
+              memoAll.done === 0 &&
+              prac.done === 0 &&
+              progress.all.done === 0 &&
+              starter.done === 0
+          };
+        }
+
+        /* 전체 %는 숫자가 올라가는 모습을 보여 준다 */
+        var shown = null;
+        var tweenId = null;
+
+        function setTotal(value, first) {
+          if (!el.total) return;
+          var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          if (first || reduce || shown === null || shown === value) {
+            shown = value;
+            el.total.textContent = String(value);
+            return;
+          }
+          var from = shown;
+          shown = value;
+          var startedAt = Date.now();
+          if (tweenId) window.clearTimeout(tweenId);
+          (function step() {
+            var p = Math.min(1, (Date.now() - startedAt) / 450);
+            var eased = 1 - Math.pow(1 - p, 3);
+            el.total.textContent = String(Math.round(from + (value - from) * eased));
+            if (p < 1) tweenId = window.setTimeout(step, 16);
+          })();
+        }
+
+        function buildPart(name, value, meta) {
+          var li = document.createElement('li');
+          li.className = 'level-part';
+
+          var top = document.createElement('div');
+          top.className = 'level-part-top';
+          var nameEl = document.createElement('span');
+          nameEl.className = 'level-part-name';
+          nameEl.textContent = name;
+          var valEl = document.createElement('span');
+          valEl.className = 'level-part-val';
+          valEl.textContent = value + '%';
+          top.appendChild(nameEl);
+          top.appendChild(valEl);
+
+          var meter = document.createElement('div');
+          meter.className = 'level-part-meter';
+          var fill = document.createElement('span');
+          fill.style.width = Math.max(0, Math.min(100, value)) + '%';
+          meter.appendChild(fill);
+
+          var metaEl = document.createElement('p');
+          metaEl.className = 'level-part-meta';
+          metaEl.textContent = meta;
+
+          li.appendChild(top);
+          li.appendChild(meter);
+          li.appendChild(metaEl);
+          return li;
+        }
+
+        function buildBar(s) {
+          var li = document.createElement('li');
+          li.className = 'level-bar';
+
+          var top = document.createElement('div');
+          top.className = 'level-bar-top';
+          var name = document.createElement('span');
+          name.className = 'level-bar-name';
+          name.textContent = s.name;
+          top.appendChild(name);
+
+          if (s.quiz.t === 0) {
+            var tag = document.createElement('span');
+            tag.className = 'level-bar-tag';
+            tag.textContent = '미응시';
+            top.appendChild(tag);
+          }
+
+          var isPass = s.level >= PASS;
+          var val = document.createElement('span');
+          val.className = 'level-bar-value' + (isPass ? ' is-pass' : '');
+          val.textContent = String(s.level);
+          var unit = document.createElement('small');
+          unit.textContent = '%';
+          val.appendChild(unit);
+          top.appendChild(val);
+
+          var track = document.createElement('div');
+          track.className = 'level-bar-track';
+          track.setAttribute('role', 'img');
+          track.setAttribute(
+            'aria-label',
+            s.name + ' 준비도 ' + s.level + '% (합격 기준 ' + PASS + '%, 과락 ' + FAIL + '%)'
+          );
+
+          var fill = document.createElement('span');
+          fill.className = 'level-bar-fill' + (isPass ? ' is-pass' : '');
+          fill.style.width = Math.max(0, Math.min(100, s.level)) + '%';
+          track.appendChild(fill);
+
+          var fail = document.createElement('span');
+          fail.className = 'level-bar-mark is-fail';
+          fail.style.left = FAIL + '%';
+          track.appendChild(fail);
+
+          var pass = document.createElement('span');
+          pass.className = 'level-bar-mark';
+          pass.style.left = PASS + '%';
+          track.appendChild(pass);
+
+          var meta = document.createElement('p');
+          meta.className = 'level-bar-meta';
+          meta.textContent =
+            '퀴즈 풀이 ' + s.quiz.t + '/' + s.bank + '문항' +
+            ' · 암기 ' + s.memo.done + '/' + s.memo.all +
+            ' · 진도 ' + s.prog.done + '/' + s.prog.all;
+
+          li.appendChild(top);
+          li.appendChild(track);
+          li.appendChild(meta);
+          return li;
+        }
+
+        function render(first) {
+          var data = collect();
+          var total = data.total;
+
+          setTotal(total, first);
+          if (el.fill) el.fill.style.width = total + '%';
+          if (el.here) {
+            el.here.style.left = total + '%';
+            el.here.hidden = total <= 0;
+          }
+          if (el.track) {
+            el.track.setAttribute(
+              'aria-label',
+              '전체 합격 준비도 ' + total + '%. 합격 평균 ' + PASS + '%, 과락 ' + FAIL + '% 기준.'
+            );
+          }
+
+          if (el.desc) {
+            if (data.empty) {
+              el.desc.textContent =
+                '아직 기록이 없습니다. 기출 퀴즈 5문항을 풀거나 암기표를 하나 체크하면 첫 %가 찍힙니다.';
+            } else if (total < FAIL) {
+              el.desc.textContent =
+                '과락 기준 40% 아래입니다. 범위를 넓히기보다 암기표와 진도 체크를 한 과목씩 채우는 구간입니다.';
+            } else if (total < PASS) {
+              el.desc.textContent = '합격 평균 60%까지 ' + (PASS - total) + '%p 남았습니다.';
+            } else {
+              el.desc.textContent = '평균 60% 합격선 위입니다. 퀴즈 정답률이 40% 아래인 과목만 막으면 됩니다.';
+            }
+          }
+
+          if (el.stamp) {
+            var state = data.empty ? 'empty' : total >= PASS ? 'pass' : total >= FAIL ? 'near' : 'low';
+            el.stamp.textContent = data.empty
+              ? '기록 없음'
+              : total >= PASS
+              ? '합격권'
+              : total >= FAIL
+              ? '합격선 근접'
+              : '기초 다지기';
+            el.stamp.setAttribute('data-state', state);
+          }
+
+          if (el.parts) {
+            el.parts.innerHTML = '';
+            el.parts.appendChild(
+              buildPart(
+                '기출 퀴즈 정답률',
+                toPct(data.quizEff),
+                data.quiz.t
+                  ? '정답 ' + data.quiz.c + ' / ' + data.quiz.t + '문항 · 출제 범위 ' + QUESTIONS.length + '문항'
+                  : '아직 푼 문항 0 · 출제 범위 ' + QUESTIONS.length + '문항'
+              )
+            );
+            el.parts.appendChild(
+              buildPart(
+                '암기표 외웠음',
+                toPct(ratio(data.memo.done, data.memo.all)),
+                data.memo.done + ' / ' + data.memo.all + '항목 · 반영 20%'
+              )
+            );
+            el.parts.appendChild(
+              buildPart(
+                '실기 단답 알아요',
+                toPct(ratio(data.prac.done, data.prac.all)),
+                data.prac.done + ' / ' + data.prac.all + '문항 · 반영 20%'
+              )
+            );
+            el.parts.appendChild(
+              buildPart(
+                '진도 체크',
+                toPct(ratio(data.prog.done, data.prog.all)),
+                data.prog.done + ' / ' + data.prog.all + '단원 · 반영 15%'
+              )
+            );
+            el.parts.appendChild(
+              buildPart(
+                '입문 체크',
+                toPct(ratio(data.starter.done, data.starter.all)),
+                data.starter.done + ' / ' + data.starter.all + '일 · 반영 5%'
+              )
+            );
+          }
+
+          if (el.bars) {
+            el.bars.innerHTML = '';
+            data.subjects.forEach(function (s) {
+              el.bars.appendChild(buildBar(s));
+            });
+          }
+
+          if (el.weak) {
+            if (data.empty) {
+              el.weak.hidden = true;
+            } else {
+              var sorted = data.subjects.slice().sort(function (a, b) {
+                return a.level - b.level;
+              });
+              var text = ' 지금 가장 약한 과목: ' + sorted[0].name + ' ' + sorted[0].level + '%';
+              var over = data.subjects.filter(function (s) {
+                return s.quiz.t >= 2 && toPct(ratio(s.quiz.c, s.quiz.t)) < FAIL;
+              });
+              if (over.length) {
+                text += ' · 퀴즈 정답률 40% 미만: ' + over
+                  .map(function (s) {
+                    return s.name;
+                  })
+                  .join(', ');
+              }
+              el.weak.textContent = text.replace(/^ /, '') + '.';
+              el.weak.hidden = false;
+            }
+          }
+        }
+
+        /* 다른 도구를 손대면(클릭·체크) 저장이 끝난 뒤 다시 계산한다 */
+        var queued = null;
+
+        function schedule() {
+          if (queued) window.clearTimeout(queued);
+          queued = window.setTimeout(function () {
+            queued = null;
+            render(false);
+          }, 40);
+        }
+
+        document.addEventListener('click', schedule);
+        document.addEventListener('change', schedule);
+        window.addEventListener('focus', schedule);
+        window.addEventListener('pageshow', schedule);
+
+        render(true);
+      })();
     })();
 
   </script>
