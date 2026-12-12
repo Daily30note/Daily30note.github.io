@@ -308,7 +308,140 @@
       word-break: keep-all;
     }
 
-    /* 3. Showcase Section */
+    /* 3. Recommended Links Section */
+    .link-groups {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 44px 48px;
+    }
+
+    .link-group-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    .link-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      padding: 4px 9px;
+      border: 1px solid var(--line);
+    }
+
+    .link-badge.is-item {
+      color: #b45309;
+      border-color: #f2d6b4;
+      background-color: #fdf7f0;
+    }
+
+    .link-badge.is-benefit {
+      color: #1d4ed8;
+      border-color: #cfdcf7;
+      background-color: #f4f8ff;
+    }
+
+    .link-count {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .link-list {
+      list-style: none;
+    }
+
+    .link-list li {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .link-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 17px 6px;
+      transition: background-color 0.15s ease;
+    }
+
+    .link-row:hover {
+      background-color: var(--bg-subtle);
+    }
+
+    .link-body {
+      min-width: 0;
+    }
+
+    .link-title {
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1.35;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      word-break: keep-all;
+    }
+
+    .link-desc {
+      margin-top: 4px;
+      font-size: 13px;
+      color: var(--ink-secondary);
+      line-height: 1.5;
+      word-break: keep-all;
+    }
+
+    .link-side {
+      flex: 0 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding-top: 1px;
+    }
+
+    .link-value {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .link-arrow {
+      font-size: 15px;
+      color: var(--ink-muted);
+      transition: transform 0.15s ease, color 0.15s ease;
+    }
+
+    .link-row:hover .link-arrow {
+      color: var(--accent);
+      transform: translate(2px, -2px);
+    }
+
+    .links-foot {
+      margin-top: 30px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px 32px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    .links-disclosure {
+      max-width: 70ch;
+      line-height: 1.55;
+      word-break: keep-all;
+    }
+
+    /* 4. Showcase Section */
     .filter-bar {
       display: flex;
       flex-wrap: wrap;
@@ -570,6 +703,12 @@
       color: var(--ink-muted);
     }
 
+    .footer-bottom .links-disclosure {
+      flex-basis: 100%;
+      max-width: 72ch;
+      line-height: 1.5;
+    }
+
     /* Responsive */
     @media (max-width: 900px) {
       .channel-grid {
@@ -584,6 +723,11 @@
       .contact-grid {
         grid-template-columns: 1fr;
         gap: 32px;
+      }
+
+      .link-groups {
+        grid-template-columns: 1fr;
+        gap: 36px;
       }
     }
 
@@ -636,6 +780,23 @@
       .item-desc {
         font-size: 13px;
       }
+
+      .link-row {
+        padding: 15px 2px;
+      }
+
+      .link-title {
+        font-size: 14.5px;
+      }
+
+      .link-desc {
+        font-size: 12.5px;
+      }
+
+      .links-foot {
+        flex-direction: column;
+        gap: 6px;
+      }
     }
   </style>
 </head>
@@ -649,6 +810,7 @@
       </a>
       <nav class="nav-links" aria-label="주요 섹션 이동">
         <a href="#channels">운영 채널</a>
+        <a href="#links">추천 링크</a>
         <a href="#showcase">영상 아카이브</a>
         <a href="study/">공부방</a>
         <a href="#contact">협찬·문의</a>
@@ -785,12 +947,204 @@
       </div>
     </section>
 
-    <!-- 3. Popular Content & Recommended Items Showcase -->
+    <!-- 3. Recommended Items & Benefit Links -->
+    <section id="links" class="section" aria-labelledby="links-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index">02 / LINKS</span>
+            <h2 id="links-heading" class="section-title">추천 꿀템 · 혜택 바로가기</h2>
+            <p class="section-sub">영상에서 비교한 제품과 신청 기한이 있는 생활 혜택을 한곳에 모았습니다. 카드를 누르면 바로 이동합니다.</p>
+          </div>
+        </div>
+
+        <div class="link-groups">
+          <div class="link-group">
+            <div class="link-group-head">
+              <span class="link-badge is-item">🟠 가성비 꿀템</span>
+              <span class="link-count">06</span>
+            </div>
+            <ul class="link-list">
+              <li>
+                <a
+                  class="link-row"
+                  href="https://link.coupang.com/a/jpfx4IAh7k"
+                  target="_blank"
+                  rel="noopener noreferrer sponsored"
+                >
+                  <div class="link-body">
+                    <div class="link-title">듀플렉스 PTC 욕실 무타공 온풍기 DP-AC30FH</div>
+                    <p class="link-desc">2,000W · 무타공 벽걸이 · 2단 풍량·타이머. 샤워 전 20분만 돌리는 욕실 전용.</p>
+                  </div>
+                  <div class="link-side">
+                    <span class="link-value">55,560원</span>
+                    <span class="link-arrow" aria-hidden="true">↗</span>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a
+                  class="link-row"
+                  href="https://link.coupang.com/a/jpfzZTyw2K"
+                  target="_blank"
+                  rel="noopener noreferrer sponsored"
+                >
+                  <div class="link-body">
+                    <div class="link-title">모리츠 PTC 무타공 욕실 온풍기 MO-BH800PT</div>
+                    <p class="link-desc">2,000W · 벽걸이+스탠드 겸용 · 3단(중간 1,100W 절전) · 1.95kg.</p>
+                  </div>
+                  <div class="link-side">
+                    <span class="link-value">44,730원</span>
+                    <span class="link-arrow" aria-hidden="true">↗</span>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a
+                  class="link-row"
+                  href="https://link.coupang.com/a/jgWN4i7JqS"
+                  target="_blank"
+                  rel="noopener noreferrer sponsored"
+                >
+                  <div class="link-body">
+                    <div class="link-title">한일의료기 헤리티지 EMF 탄소매트 HI-601 (싱글)</div>
+                    <p class="link-desc">95×180 · 190W 워셔블. 소비자원 시험 기준 월 전기료 2,200~4,300원.</p>
+                  </div>
+                  <div class="link-side">
+                    <span class="link-value">79,800원</span>
+                    <span class="link-arrow" aria-hidden="true">↗</span>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a
+                  class="link-row"
+                  href="https://link.coupang.com/a/jgWPiT2jJc"
+                  target="_blank"
+                  rel="noopener noreferrer sponsored"
+                >
+                  <div class="link-body">
+                    <div class="link-title">일신한일의료기 워셔블 카본매트 HI-401 (슈퍼싱글)</div>
+                    <p class="link-desc">100×200 · 130~200W · 3cm 두께. 보일러 대신 내 자리만 데우는 매트.</p>
+                  </div>
+                  <div class="link-side">
+                    <span class="link-value">75,900원</span>
+                    <span class="link-arrow" aria-hidden="true">↗</span>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a
+                  class="link-row"
+                  href="https://link.coupang.com/a/jeTXad36yq"
+                  target="_blank"
+                  rel="noopener noreferrer sponsored"
+                >
+                  <div class="link-body">
+                    <div class="link-title">카프 PTC 미니 온풍기 KF-FH01</div>
+                    <p class="link-desc">450W · 37.5dB · 521g 손바닥 크기. 책상 밑 발밑만 데우는 사무실용.</p>
+                  </div>
+                  <div class="link-side">
+                    <span class="link-value">22,510원</span>
+                    <span class="link-arrow" aria-hidden="true">↗</span>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a
+                  class="link-row"
+                  href="https://link.coupang.com/a/jeTV1Yx4TY"
+                  target="_blank"
+                  rel="noopener noreferrer sponsored"
+                >
+                  <div class="link-body">
+                    <div class="link-title">한경희 실리콘 양면 발열 USB 온열 방석 HP-400R</div>
+                    <p class="link-desc">USB 5V·10W · 온도조절. 콘센트 없이 책상에서 쓰는 발열 방석.</p>
+                  </div>
+                  <div class="link-side">
+                    <span class="link-value">29,900원</span>
+                    <span class="link-arrow" aria-hidden="true">↗</span>
+                  </div>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="link-group">
+            <div class="link-group-head">
+              <span class="link-badge is-benefit">🔵 돈되는 혜택</span>
+              <span class="link-count">03</span>
+            </div>
+            <ul class="link-list">
+              <li>
+                <a
+                  class="link-row"
+                  href="https://www.nhis.or.kr/nhis/minwon/minwonServiceBoard.do?articleNo=10945830&amp;mode=view"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <div class="link-body">
+                    <div class="link-title">건강보험 본인부담상한액 초과금 조회·신청</div>
+                    <p class="link-desc">1인당 평균 136만 원, 3년 지나면 소멸. 안내문을 받았으면 직접 신청해야 들어옵니다.</p>
+                  </div>
+                  <div class="link-side">
+                    <span class="link-arrow" aria-hidden="true">↗</span>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a
+                  class="link-row"
+                  href="https://www.gov.kr/mw/hconfRefundCert.do"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <div class="link-body">
+                    <div class="link-title">정부24 미환급금 찾기</div>
+                    <p class="link-desc">국세·지방세·건강보험 환급금을 한 번에 조회. 1분이면 끝납니다.</p>
+                  </div>
+                  <div class="link-side">
+                    <span class="link-arrow" aria-hidden="true">↗</span>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a
+                  class="link-row"
+                  href="https://kakaomap.tistory.com/473"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <div class="link-body">
+                    <div class="link-title">카카오맵 초정밀교통 연말 이벤트</div>
+                    <p class="link-desc">12월 31일까지, 초정밀 버스·지하철 켜고 캡처만 하면 응모. 경품 61명.</p>
+                  </div>
+                  <div class="link-side">
+                    <span class="link-value">~12/31</span>
+                    <span class="link-arrow" aria-hidden="true">↗</span>
+                  </div>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="links-foot">
+          <p class="links-disclosure">
+            이 페이지의 쿠팡 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+            가격과 조건은 2026년 12월 12일 확인 기준이며, 판매처 사정에 따라 바뀔 수 있습니다. 결제 전 금액을 다시 확인하세요.
+          </p>
+          <span>최근 영상 기준 최신순 · 매주 갱신</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Popular Content & Recommended Items Showcase -->
     <section id="showcase" class="section" aria-labelledby="showcase-heading">
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-index">02 / ARCHIVE</span>
+            <span class="section-index">03 / ARCHIVE</span>
             <h2 id="showcase-heading" class="section-title">영상 아카이브</h2>
             <p class="section-sub">채널에 공개된 쇼츠 32편 전체입니다. 카드를 누르면 유튜브에서 바로 재생됩니다.</p>
           </div>
@@ -1611,7 +1965,7 @@
     <!-- 4. Bottom Inquiry / Sponsorship -->
     <footer id="contact" class="section" aria-labelledby="contact-heading">
       <div class="container">
-        <span class="section-index">03 / CONTACT</span>
+        <span class="section-index">04 / CONTACT</span>
         <div class="contact-grid">
           <div>
             <h2 id="contact-heading" class="contact-lead">콘텐츠 협업 및 제품 협찬 안내</h2>
@@ -1643,6 +1997,9 @@
         <div class="footer-bottom">
           <span>© 2026 일상생활 30초 노트 (@daily30note). All rights reserved.</span>
           <span>30-Second Practical Life Notes</span>
+          <span class="links-disclosure">
+            이 페이지의 쿠팡 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+          </span>
         </div>
       </div>
     </footer>
