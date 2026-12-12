@@ -740,9 +740,30 @@
         display: none;
       }
 
+      .header-inner {
+        height: 56px;
+        gap: 10px;
+      }
+
+      .brand {
+        flex: 0 0 auto;
+      }
+
+      .brand span:first-child {
+        font-size: 15px;
+        white-space: nowrap;
+      }
+
       .nav-links {
-        gap: 16px;
-        font-size: 13px;
+        flex: 1 1 auto;
+        justify-content: flex-end;
+        gap: 14px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+
+      .nav-hide-sm {
+        display: none;
       }
 
       .hero {
@@ -809,9 +830,9 @@
         <span class="brand-handle">@daily30note</span>
       </a>
       <nav class="nav-links" aria-label="주요 섹션 이동">
-        <a href="#channels">운영 채널</a>
+        <a href="#channels" class="nav-hide-sm">운영 채널</a>
         <a href="#links">추천 링크</a>
-        <a href="#showcase">영상 아카이브</a>
+        <a href="#showcase" class="nav-hide-sm">영상 아카이브</a>
         <a href="study/">공부방</a>
         <a href="#contact">협찬·문의</a>
       </nav>
