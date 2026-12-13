@@ -430,8 +430,8 @@
 
     .link-thumb {
       flex: 0 0 auto;
-      width: 96px;
-      aspect-ratio: 16 / 9;
+      width: 68px;
+      aspect-ratio: 1 / 1;
       display: block;
       overflow: hidden;
       border: 1px solid var(--line);
@@ -443,6 +443,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: center;
     }
 
     .link-body {
@@ -930,7 +931,7 @@
       }
 
       .link-thumb {
-        width: 74px;
+        width: 60px;
       }
 
       .link-no {
@@ -939,7 +940,9 @@
 
       .link-search-note {
         flex: 1 1 100%;
-        justify-content: space-between;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2px;
       }
 
       .link-title {
@@ -2449,12 +2452,31 @@
       function apply() {
         const raw = input.value.trim();
         const q = raw.toLowerCase().replace(/[\[\]#\s]/g, '').replace(/\uBC88/g, '');
-        let shown = 0;
-        rows.forEach(function (li, i) {
-          const hit = !q || texts[i].indexOf(q) !== -1;
-          li.hidden = !hit;
-          if (hit) shown++;
-        });
+        const numeric = /^[0-9]+$/.test(q);
+
+        function test(match) {
+          let n = 0;
+          rows.forEach(function (li, i) {
+            const hit = match(li, i);
+            li.hidden = !hit;
+            if (hit) n++;
+          });
+          return n;
+        }
+
+        let shown;
+        if (!q) {
+          shown = test(function () { return true; });
+        } else if (numeric) {
+          // 번호는 번호로만 찾고("10"이 "1,100W"·"100×200"에 걸리지 않게), 번호에 없으면 본문으로 다시 찾는다
+          shown = test(function (li) { return li.dataset.no.indexOf(q) === 0; });
+          if (shown === 0) {
+            shown = test(function (li, i) { return texts[i].indexOf(q) !== -1; });
+          }
+        } else {
+          shown = test(function (li, i) { return texts[i].indexOf(q) !== -1; });
+        }
+
         countEl.textContent = q ? '검색 결과 ' + shown + '개' : '전체 ' + total + '개';
         emptyEl.hidden = shown !== 0;
         if (emptyQuery) emptyQuery.textContent = raw;
