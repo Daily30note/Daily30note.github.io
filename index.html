@@ -309,65 +309,118 @@
     }
 
     /* 3. Recommended Links Section */
-    .link-groups {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 44px 48px;
-    }
-
-    .link-group-head {
+    .link-search {
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--line-strong);
+      gap: 12px 24px;
+      margin-bottom: 22px;
     }
 
-    .link-badge {
-      display: inline-flex;
+    .link-search-field {
+      flex: 1 1 320px;
+      max-width: 520px;
+      display: flex;
       align-items: center;
-      gap: 6px;
-      font-size: 12.5px;
-      font-weight: 700;
-      letter-spacing: -0.01em;
-      padding: 4px 9px;
+      gap: 10px;
+      height: 46px;
+      padding: 0 14px;
       border: 1px solid var(--line);
+      background-color: var(--bg-subtle);
+      transition: border-color 0.15s ease, background-color 0.15s ease;
     }
 
-    .link-badge.is-item {
-      color: #b45309;
-      border-color: #f2d6b4;
-      background-color: #fdf7f0;
+    .link-search-field:focus-within {
+      border-color: var(--line-strong);
+      background-color: #ffffff;
     }
 
-    .link-badge.is-benefit {
-      color: #1d4ed8;
-      border-color: #cfdcf7;
-      background-color: #f4f8ff;
+    .link-search-icon {
+      flex: 0 0 auto;
+      font-size: 13px;
+      opacity: 0.6;
     }
 
-    .link-count {
-      font-size: 12px;
-      font-weight: 700;
+    .link-search-field input {
+      flex: 1 1 auto;
+      min-width: 0;
+      height: 100%;
+      border: none;
+      background: transparent;
+      font-family: inherit;
+      font-size: 14.5px;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+      outline: none;
+    }
+
+    .link-search-field input::placeholder {
       color: var(--ink-muted);
+    }
+
+    .link-search-field input::-webkit-search-cancel-button,
+    .link-search-field input::-webkit-search-decoration {
+      -webkit-appearance: none;
+      appearance: none;
+    }
+
+    .link-search-clear {
+      flex: 0 0 auto;
+      border: none;
+      background: none;
+      padding: 4px 2px;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .link-search-clear:hover {
+      color: var(--ink);
+    }
+
+    .link-search-note {
+      flex: 0 1 auto;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      word-break: keep-all;
+    }
+
+    .link-search-count {
+      flex: 0 0 auto;
+      font-weight: 700;
+      color: var(--ink);
       font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .link-search-hint {
+      line-height: 1.4;
     }
 
     .link-list {
       list-style: none;
+      border-top: 1px solid var(--line-strong);
     }
 
     .link-list li {
       border-bottom: 1px solid var(--line);
+      break-inside: avoid;
+      -webkit-column-break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .link-list li[hidden] {
+      display: none;
     }
 
     .link-row {
       display: flex;
       align-items: flex-start;
-      justify-content: space-between;
-      gap: 16px;
-      padding: 17px 6px;
+      gap: 14px;
+      padding: 16px 6px;
       transition: background-color 0.15s ease;
     }
 
@@ -375,8 +428,67 @@
       background-color: var(--bg-subtle);
     }
 
+    .link-thumb {
+      flex: 0 0 auto;
+      width: 96px;
+      aspect-ratio: 16 / 9;
+      display: block;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background-color: var(--bg-subtle);
+    }
+
+    .link-thumb img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
     .link-body {
+      flex: 1 1 auto;
       min-width: 0;
+    }
+
+    .link-head {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .link-no {
+      flex: 0 0 auto;
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--accent);
+      letter-spacing: 0.005em;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .link-tag {
+      flex: 0 0 auto;
+      font-size: 10.5px;
+      font-weight: 700;
+      line-height: 1.35;
+      letter-spacing: -0.01em;
+      padding: 2px 6px;
+      border: 1px solid var(--line);
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+
+    .link-tag.is-item {
+      color: #b45309;
+      border-color: #f2d6b4;
+      background-color: #fdf7f0;
+    }
+
+    .link-tag.is-benefit {
+      color: #1d4ed8;
+      border-color: #cfdcf7;
+      background-color: #f4f8ff;
     }
 
     .link-title {
@@ -396,16 +508,10 @@
       word-break: keep-all;
     }
 
-    .link-side {
-      flex: 0 0 auto;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding-top: 1px;
-    }
-
     .link-value {
-      font-size: 13px;
+      flex: 0 0 auto;
+      margin-left: auto;
+      font-size: 12.5px;
       font-weight: 700;
       color: var(--ink);
       font-variant-numeric: tabular-nums;
@@ -413,7 +519,8 @@
     }
 
     .link-arrow {
-      font-size: 15px;
+      flex: 0 0 auto;
+      font-size: 13px;
       color: var(--ink-muted);
       transition: transform 0.15s ease, color 0.15s ease;
     }
@@ -421,6 +528,19 @@
     .link-row:hover .link-arrow {
       color: var(--accent);
       transform: translate(2px, -2px);
+    }
+
+    .link-empty {
+      padding: 26px 6px;
+      border-bottom: 1px solid var(--line);
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      line-height: 1.55;
+      word-break: keep-all;
+    }
+
+    .link-empty strong {
+      color: var(--ink);
     }
 
     .links-foot {
@@ -710,6 +830,13 @@
     }
 
     /* Responsive */
+    @media (min-width: 901px) {
+      .link-list {
+        columns: 2;
+        column-gap: 48px;
+      }
+    }
+
     @media (max-width: 900px) {
       .channel-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -723,11 +850,6 @@
       .contact-grid {
         grid-template-columns: 1fr;
         gap: 32px;
-      }
-
-      .link-groups {
-        grid-template-columns: 1fr;
-        gap: 36px;
       }
     }
 
@@ -803,7 +925,21 @@
       }
 
       .link-row {
-        padding: 15px 2px;
+        gap: 12px;
+        padding: 14px 2px;
+      }
+
+      .link-thumb {
+        width: 74px;
+      }
+
+      .link-no {
+        font-size: 12px;
+      }
+
+      .link-search-note {
+        flex: 1 1 100%;
+        justify-content: space-between;
       }
 
       .link-title {
@@ -975,203 +1111,330 @@
           <div>
             <span class="section-index">02 / LINKS</span>
             <h2 id="links-heading" class="section-title">추천 꿀템 · 혜택 바로가기</h2>
-            <p class="section-sub">영상에서 비교한 제품과 신청 기한이 있는 생활 혜택을 한곳에 모았습니다. 카드를 누르면 바로 이동합니다.</p>
+            <p class="section-sub">영상에서 비교한 제품과 신청 기한이 있는 생활 혜택 10개를 번호순으로 모았습니다. 번호나 제품명으로 바로 찾고, 카드를 누르면 새 창으로 이동합니다.</p>
           </div>
         </div>
 
-        <div class="link-groups">
-          <div class="link-group">
-            <div class="link-group-head">
-              <span class="link-badge is-item">🟠 가성비 꿀템</span>
-              <span class="link-count">06</span>
-            </div>
-            <ul class="link-list">
-              <li>
+        <div class="link-search" role="search" aria-label="추천 링크 번호·키워드 검색">
+          <div class="link-search-field">
+            <span class="link-search-icon" aria-hidden="true">🔍</span>
+            <input
+              type="search"
+              id="linkSearch"
+              inputmode="search"
+              autocomplete="off"
+              placeholder="번호(예: 10) 또는 제품명·혜택 검색"
+              aria-label="번호 또는 제품명·혜택으로 링크 검색"
+              aria-controls="linkList"
+            />
+            <button type="button" class="link-search-clear" id="linkSearchClear" aria-label="검색어 지우기" hidden>✕</button>
+          </div>
+          <p class="link-search-note">
+            <span class="link-search-count" id="linkSearchCount" aria-live="polite">전체 10개</span>
+            <span class="link-search-hint">번호는 영상 고정 댓글과 같습니다 · 새 항목이 올라와도 기존 번호는 그대로</span>
+          </p>
+        </div>
+
+        <ul class="link-list" id="linkList">
+              <li data-no="10" data-tags="꿀템 욕실 온풍기 듀플렉스 PTC 무타공 벽걸이 화장실 2000W">
                 <a
                   class="link-row"
                   href="https://link.coupang.com/a/jpfx4IAh7k"
                   target="_blank"
                   rel="noopener noreferrer sponsored"
                 >
+                  <span class="link-thumb">
+                    <img
+                      src="https://i.ytimg.com/vi/6uLXJMoSUxo/mqdefault.jpg"
+                      alt=""
+                      width="320"
+                      height="180"
+                      loading="lazy"
+                      onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/6uLXJMoSUxo/hqdefault.jpg';"
+                    />
+                  </span>
                   <div class="link-body">
+                    <div class="link-head">
+                      <span class="link-no">[10번]</span>
+                      <span class="link-tag is-item">꿀템</span>
+                      <span class="link-value">55,560원</span>
+                      <span class="link-arrow" aria-hidden="true">↗</span>
+                    </div>
                     <div class="link-title">듀플렉스 PTC 욕실 무타공 온풍기 DP-AC30FH</div>
                     <p class="link-desc">2,000W · 무타공 벽걸이 · 2단 풍량·타이머. 샤워 전 20분만 돌리는 욕실 전용.</p>
                   </div>
-                  <div class="link-side">
-                    <span class="link-value">55,560원</span>
-                    <span class="link-arrow" aria-hidden="true">↗</span>
-                  </div>
                 </a>
               </li>
-              <li>
+              <li data-no="09" data-tags="꿀템 욕실 온풍기 모리츠 PTC 무타공 스탠드 화장실 2000W">
                 <a
                   class="link-row"
                   href="https://link.coupang.com/a/jpfzZTyw2K"
                   target="_blank"
                   rel="noopener noreferrer sponsored"
                 >
+                  <span class="link-thumb">
+                    <img
+                      src="https://i.ytimg.com/vi/6uLXJMoSUxo/mqdefault.jpg"
+                      alt=""
+                      width="320"
+                      height="180"
+                      loading="lazy"
+                      onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/6uLXJMoSUxo/hqdefault.jpg';"
+                    />
+                  </span>
                   <div class="link-body">
+                    <div class="link-head">
+                      <span class="link-no">[09번]</span>
+                      <span class="link-tag is-item">꿀템</span>
+                      <span class="link-value">44,730원</span>
+                      <span class="link-arrow" aria-hidden="true">↗</span>
+                    </div>
                     <div class="link-title">모리츠 PTC 무타공 욕실 온풍기 MO-BH800PT</div>
                     <p class="link-desc">2,000W · 벽걸이+스탠드 겸용 · 3단(중간 1,100W 절전) · 1.95kg.</p>
                   </div>
-                  <div class="link-side">
-                    <span class="link-value">44,730원</span>
-                    <span class="link-arrow" aria-hidden="true">↗</span>
-                  </div>
                 </a>
               </li>
-              <li>
-                <a
-                  class="link-row"
-                  href="https://link.coupang.com/a/jgWN4i7JqS"
-                  target="_blank"
-                  rel="noopener noreferrer sponsored"
-                >
-                  <div class="link-body">
-                    <div class="link-title">한일의료기 헤리티지 EMF 탄소매트 HI-601 (싱글)</div>
-                    <p class="link-desc">95×180 · 190W 워셔블. 소비자원 시험 기준 월 전기료 2,200~4,300원.</p>
-                  </div>
-                  <div class="link-side">
-                    <span class="link-value">79,800원</span>
-                    <span class="link-arrow" aria-hidden="true">↗</span>
-                  </div>
-                </a>
-              </li>
-              <li>
-                <a
-                  class="link-row"
-                  href="https://link.coupang.com/a/jgWPiT2jJc"
-                  target="_blank"
-                  rel="noopener noreferrer sponsored"
-                >
-                  <div class="link-body">
-                    <div class="link-title">일신한일의료기 워셔블 카본매트 HI-401 (슈퍼싱글)</div>
-                    <p class="link-desc">100×200 · 130~200W · 3cm 두께. 보일러 대신 내 자리만 데우는 매트.</p>
-                  </div>
-                  <div class="link-side">
-                    <span class="link-value">75,900원</span>
-                    <span class="link-arrow" aria-hidden="true">↗</span>
-                  </div>
-                </a>
-              </li>
-              <li>
-                <a
-                  class="link-row"
-                  href="https://link.coupang.com/a/jeTXad36yq"
-                  target="_blank"
-                  rel="noopener noreferrer sponsored"
-                >
-                  <div class="link-body">
-                    <div class="link-title">카프 PTC 미니 온풍기 KF-FH01</div>
-                    <p class="link-desc">450W · 37.5dB · 521g 손바닥 크기. 책상 밑 발밑만 데우는 사무실용.</p>
-                  </div>
-                  <div class="link-side">
-                    <span class="link-value">22,510원</span>
-                    <span class="link-arrow" aria-hidden="true">↗</span>
-                  </div>
-                </a>
-              </li>
-              <li>
-                <a
-                  class="link-row"
-                  href="https://link.coupang.com/a/jeTV1Yx4TY"
-                  target="_blank"
-                  rel="noopener noreferrer sponsored"
-                >
-                  <div class="link-body">
-                    <div class="link-title">한경희 실리콘 양면 발열 USB 온열 방석 HP-400R</div>
-                    <p class="link-desc">USB 5V·10W · 온도조절. 콘센트 없이 책상에서 쓰는 발열 방석.</p>
-                  </div>
-                  <div class="link-side">
-                    <span class="link-value">29,900원</span>
-                    <span class="link-arrow" aria-hidden="true">↗</span>
-                  </div>
-                </a>
-              </li>
-            </ul>
-          </div>
-
-          <div class="link-group">
-            <div class="link-group-head">
-              <span class="link-badge is-benefit">🔵 돈되는 혜택</span>
-              <span class="link-count">04</span>
-            </div>
-            <ul class="link-list">
-              <li>
-                <a
-                  class="link-row"
-                  href="https://www.nhis.or.kr/nhis/minwon/minwonServiceBoard.do?articleNo=10945830&amp;mode=view"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <div class="link-body">
-                    <div class="link-title">건강보험 본인부담상한액 초과금 조회·신청</div>
-                    <p class="link-desc">1인당 평균 136만 원, 3년 지나면 소멸. 안내문을 받았으면 직접 신청해야 들어옵니다.</p>
-                  </div>
-                  <div class="link-side">
-                    <span class="link-arrow" aria-hidden="true">↗</span>
-                  </div>
-                </a>
-              </li>
-              <li>
-                <a
-                  class="link-row"
-                  href="https://www.nhis.or.kr/nhis/minwon/minwonServiceBoard.do?articleNo=10945831&amp;mode=view"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <div class="link-body">
-                    <div class="link-title">건강보험 보험료 환급금 조회·신청</div>
-                    <p class="link-desc">보험료를 더 냈거나 돌려받을 돈이 있으면 여기서 바로 확인합니다.</p>
-                  </div>
-                  <div class="link-side">
-                    <span class="link-arrow" aria-hidden="true">↗</span>
-                  </div>
-                </a>
-              </li>
-              <li>
-                <a
-                  class="link-row"
-                  href="https://www.gov.kr/mw/hconfRefundCert.do"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <div class="link-body">
-                    <div class="link-title">정부24 미환급금 찾기</div>
-                    <p class="link-desc">국세·지방세·건강보험 환급금을 한 번에 조회. 1분이면 끝납니다.</p>
-                  </div>
-                  <div class="link-side">
-                    <span class="link-arrow" aria-hidden="true">↗</span>
-                  </div>
-                </a>
-              </li>
-              <li>
+              <li data-no="08" data-tags="혜택 카카오맵 초정밀교통 버스 지하철 연말 이벤트 경품 응모 교통">
                 <a
                   class="link-row"
                   href="https://kakaomap.tistory.com/473"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
+                  <span class="link-thumb">
+                    <img
+                      src="https://i.ytimg.com/vi/g01xzWTwaE4/mqdefault.jpg"
+                      alt=""
+                      width="320"
+                      height="180"
+                      loading="lazy"
+                      onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/g01xzWTwaE4/hqdefault.jpg';"
+                    />
+                  </span>
                   <div class="link-body">
+                    <div class="link-head">
+                      <span class="link-no">[08번]</span>
+                      <span class="link-tag is-benefit">혜택</span>
+                      <span class="link-value">~12/31</span>
+                      <span class="link-arrow" aria-hidden="true">↗</span>
+                    </div>
                     <div class="link-title">카카오맵 초정밀교통 연말 이벤트</div>
                     <p class="link-desc">12월 31일까지, 초정밀 버스·지하철 켜고 캡처만 하면 응모. 경품 61명.</p>
                   </div>
-                  <div class="link-side">
-                    <span class="link-value">~12/31</span>
-                    <span class="link-arrow" aria-hidden="true">↗</span>
+                </a>
+              </li>
+              <li data-no="07" data-tags="혜택 건강보험 본인부담상한액 초과금 환급 신청 국민건강보험공단">
+                <a
+                  class="link-row"
+                  href="https://www.nhis.or.kr/nhis/minwon/minwonServiceBoard.do?articleNo=10945830&amp;mode=view"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="link-thumb">
+                    <img
+                      src="https://i.ytimg.com/vi/0Mbk5yzmShs/mqdefault.jpg"
+                      alt=""
+                      width="320"
+                      height="180"
+                      loading="lazy"
+                      onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/0Mbk5yzmShs/hqdefault.jpg';"
+                    />
+                  </span>
+                  <div class="link-body">
+                    <div class="link-head">
+                      <span class="link-no">[07번]</span>
+                      <span class="link-tag is-benefit">혜택</span>
+                      <span class="link-arrow" aria-hidden="true">↗</span>
+                    </div>
+                    <div class="link-title">건강보험 본인부담상한액 초과금 조회·신청</div>
+                    <p class="link-desc">1인당 평균 136만 원, 3년 지나면 소멸. 안내문을 받았으면 직접 신청해야 들어옵니다.</p>
                   </div>
                 </a>
               </li>
-            </ul>
-          </div>
-        </div>
+              <li data-no="06" data-tags="혜택 건강보험 보험료 환급금 조회 신청 국민건강보험공단">
+                <a
+                  class="link-row"
+                  href="https://www.nhis.or.kr/nhis/minwon/minwonServiceBoard.do?articleNo=10945831&amp;mode=view"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="link-thumb">
+                    <img
+                      src="https://i.ytimg.com/vi/0Mbk5yzmShs/mqdefault.jpg"
+                      alt=""
+                      width="320"
+                      height="180"
+                      loading="lazy"
+                      onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/0Mbk5yzmShs/hqdefault.jpg';"
+                    />
+                  </span>
+                  <div class="link-body">
+                    <div class="link-head">
+                      <span class="link-no">[06번]</span>
+                      <span class="link-tag is-benefit">혜택</span>
+                      <span class="link-arrow" aria-hidden="true">↗</span>
+                    </div>
+                    <div class="link-title">건강보험 보험료 환급금 조회·신청</div>
+                    <p class="link-desc">보험료를 더 냈거나 돌려받을 돈이 있으면 여기서 바로 확인합니다.</p>
+                  </div>
+                </a>
+              </li>
+              <li data-no="05" data-tags="꿀템 전기매트 탄소매트 온수매트 한일의료기 싱글 난방">
+                <a
+                  class="link-row"
+                  href="https://link.coupang.com/a/jgWN4i7JqS"
+                  target="_blank"
+                  rel="noopener noreferrer sponsored"
+                >
+                  <span class="link-thumb">
+                    <img
+                      src="https://i.ytimg.com/vi/65w8d4GLm7o/mqdefault.jpg"
+                      alt=""
+                      width="320"
+                      height="180"
+                      loading="lazy"
+                      onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/65w8d4GLm7o/hqdefault.jpg';"
+                    />
+                  </span>
+                  <div class="link-body">
+                    <div class="link-head">
+                      <span class="link-no">[05번]</span>
+                      <span class="link-tag is-item">꿀템</span>
+                      <span class="link-value">79,800원</span>
+                      <span class="link-arrow" aria-hidden="true">↗</span>
+                    </div>
+                    <div class="link-title">한일의료기 헤리티지 EMF 탄소매트 HI-601 (싱글)</div>
+                    <p class="link-desc">95×180 · 190W 워셔블. 소비자원 시험 기준 월 전기료 2,200~4,300원.</p>
+                  </div>
+                </a>
+              </li>
+              <li data-no="04" data-tags="꿀템 전기매트 카본매트 한일의료기 슈퍼싱글 난방 보일러">
+                <a
+                  class="link-row"
+                  href="https://link.coupang.com/a/jgWPiT2jJc"
+                  target="_blank"
+                  rel="noopener noreferrer sponsored"
+                >
+                  <span class="link-thumb">
+                    <img
+                      src="https://i.ytimg.com/vi/65w8d4GLm7o/mqdefault.jpg"
+                      alt=""
+                      width="320"
+                      height="180"
+                      loading="lazy"
+                      onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/65w8d4GLm7o/hqdefault.jpg';"
+                    />
+                  </span>
+                  <div class="link-body">
+                    <div class="link-head">
+                      <span class="link-no">[04번]</span>
+                      <span class="link-tag is-item">꿀템</span>
+                      <span class="link-value">75,900원</span>
+                      <span class="link-arrow" aria-hidden="true">↗</span>
+                    </div>
+                    <div class="link-title">일신한일의료기 워셔블 카본매트 HI-401 (슈퍼싱글)</div>
+                    <p class="link-desc">100×200 · 130~200W · 3cm 두께. 보일러 대신 내 자리만 데우는 매트.</p>
+                  </div>
+                </a>
+              </li>
+              <li data-no="03" data-tags="꿀템 미니 온풍기 사무실 책상 발밑 카프 PTC 휴대용">
+                <a
+                  class="link-row"
+                  href="https://link.coupang.com/a/jeTXad36yq"
+                  target="_blank"
+                  rel="noopener noreferrer sponsored"
+                >
+                  <span class="link-thumb">
+                    <img
+                      src="https://i.ytimg.com/vi/uS9VsmBbNxQ/mqdefault.jpg"
+                      alt=""
+                      width="320"
+                      height="180"
+                      loading="lazy"
+                      onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/uS9VsmBbNxQ/hqdefault.jpg';"
+                    />
+                  </span>
+                  <div class="link-body">
+                    <div class="link-head">
+                      <span class="link-no">[03번]</span>
+                      <span class="link-tag is-item">꿀템</span>
+                      <span class="link-value">22,510원</span>
+                      <span class="link-arrow" aria-hidden="true">↗</span>
+                    </div>
+                    <div class="link-title">카프 PTC 미니 온풍기 KF-FH01</div>
+                    <p class="link-desc">450W · 37.5dB · 521g 손바닥 크기. 책상 밑 발밑만 데우는 사무실용.</p>
+                  </div>
+                </a>
+              </li>
+              <li data-no="02" data-tags="꿀템 발열 방석 온열 방석 USB 한경희 사무실 책상 겨울">
+                <a
+                  class="link-row"
+                  href="https://link.coupang.com/a/jeTV1Yx4TY"
+                  target="_blank"
+                  rel="noopener noreferrer sponsored"
+                >
+                  <span class="link-thumb">
+                    <img
+                      src="https://i.ytimg.com/vi/uS9VsmBbNxQ/mqdefault.jpg"
+                      alt=""
+                      width="320"
+                      height="180"
+                      loading="lazy"
+                      onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/uS9VsmBbNxQ/hqdefault.jpg';"
+                    />
+                  </span>
+                  <div class="link-body">
+                    <div class="link-head">
+                      <span class="link-no">[02번]</span>
+                      <span class="link-tag is-item">꿀템</span>
+                      <span class="link-value">29,900원</span>
+                      <span class="link-arrow" aria-hidden="true">↗</span>
+                    </div>
+                    <div class="link-title">한경희 실리콘 양면 발열 USB 온열 방석 HP-400R</div>
+                    <p class="link-desc">USB 5V·10W · 온도조절. 콘센트 없이 책상에서 쓰는 발열 방석.</p>
+                  </div>
+                </a>
+              </li>
+              <li data-no="01" data-tags="혜택 정부24 미환급금 환급금 찾기 국세 지방세 건강보험">
+                <a
+                  class="link-row"
+                  href="https://www.gov.kr/mw/hconfRefundCert.do"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="link-thumb">
+                    <img
+                      src="https://i.ytimg.com/vi/-BBwaPaLYVE/mqdefault.jpg"
+                      alt=""
+                      width="320"
+                      height="180"
+                      loading="lazy"
+                      onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/-BBwaPaLYVE/hqdefault.jpg';"
+                    />
+                  </span>
+                  <div class="link-body">
+                    <div class="link-head">
+                      <span class="link-no">[01번]</span>
+                      <span class="link-tag is-benefit">혜택</span>
+                      <span class="link-arrow" aria-hidden="true">↗</span>
+                    </div>
+                    <div class="link-title">정부24 미환급금 찾기</div>
+                    <p class="link-desc">국세·지방세·건강보험 환급금을 한 번에 조회. 1분이면 끝납니다.</p>
+                  </div>
+                </a>
+              </li>
+        </ul>
+
+        <p class="link-empty" id="linkEmpty" hidden>
+          ‘<strong id="linkEmptyQuery"></strong>’에 맞는 링크가 없습니다. 번호(예: 10)나 제품명 일부(예: 온풍기, 환급)로 다시 찾아보세요.
+        </p>
 
         <div class="links-foot">
           <p class="links-disclosure">
             이 페이지의 쿠팡 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
             가격과 조건은 2026년 12월 12일 확인 기준이며, 판매처 사정에 따라 바뀔 수 있습니다. 결제 전 금액을 다시 확인하세요.
           </p>
-          <span>최근 영상 기준 최신순 · 매주 갱신</span>
+          <span>최근 영상 기준 최신순 · 번호 고정 · 매주 갱신</span>
         </div>
       </div>
     </section>
@@ -2162,6 +2425,57 @@
         });
       });
     });
+
+    // Links hub: number / keyword filter
+    (function () {
+      const input = document.getElementById('linkSearch');
+      if (!input) return;
+      const clearBtn = document.getElementById('linkSearchClear');
+      const list = document.getElementById('linkList');
+      const rows = Array.prototype.slice.call(list.querySelectorAll('li'));
+      const countEl = document.getElementById('linkSearchCount');
+      const emptyEl = document.getElementById('linkEmpty');
+      const emptyQuery = document.getElementById('linkEmptyQuery');
+      const total = rows.length;
+
+      const texts = rows.map(function (li) {
+        const title = li.querySelector('.link-title');
+        const desc = li.querySelector('.link-desc');
+        const raw = li.dataset.tags + ' ' + (title ? title.textContent : '') + ' ' +
+          (desc ? desc.textContent : '') + ' [' + li.dataset.no + '\uBC88]';
+        return raw.toLowerCase().replace(/\s+/g, '');
+      });
+
+      function apply() {
+        const raw = input.value.trim();
+        const q = raw.toLowerCase().replace(/[\[\]#\s]/g, '').replace(/\uBC88/g, '');
+        let shown = 0;
+        rows.forEach(function (li, i) {
+          const hit = !q || texts[i].indexOf(q) !== -1;
+          li.hidden = !hit;
+          if (hit) shown++;
+        });
+        countEl.textContent = q ? '검색 결과 ' + shown + '개' : '전체 ' + total + '개';
+        emptyEl.hidden = shown !== 0;
+        if (emptyQuery) emptyQuery.textContent = raw;
+        clearBtn.hidden = raw.length === 0;
+      }
+
+      input.addEventListener('input', apply);
+      input.addEventListener('search', apply);
+      input.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          input.value = '';
+          apply();
+        }
+      });
+      clearBtn.addEventListener('click', function () {
+        input.value = '';
+        apply();
+        input.focus();
+      });
+      apply();
+    })();
 
     // Email Copy Helper
     const copyBtn = document.getElementById('copy-btn');
